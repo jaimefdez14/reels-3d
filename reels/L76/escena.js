@@ -32,8 +32,8 @@ const TX = 230;
 E.figura('yo', { t0: 0, t1: w(1, 0), sale: 0.25, x: -340, cara: true,
   poses: [[0, 'pensar'], [w(0, 1), 'senalar'], [w(0, 5), 'pensar'], [w(0, 8), 'encoger'], [w(0, 10), 'senalar']],
   sonrisa: [[0, 0.6], [w(0, 5), 0.2], [w(0, 8), -0.6], [w(0, 12), 0.4]] });
-E.obj('bocaH', 'bocadillo', { t0: 0, t1: w(0, 9), sale: 0.2, x: -60, y: -490, w: 440, h: 80, texto: 'El barato, que es lo mismo.', size: 32,
-  on: [[0, 0.3], [0.5, 1]], caja: [-220, -40, 440, 106] });
+E.obj('bocaH', 'bocadillo', { t0: 0, t1: w(0, 9), sale: 0.2, x: -70, y: -490, w: 400, h: 78, texto: 'El barato, que es lo mismo.', size: 30,
+  on: [[0, 0.3], [0.5, 1]], caja: [-200, -39, 400, 104] });
 E.obj('t200', 'etiqueta', { t0: 0, t1: w(1, 0), sale: 0.25, x: TX, y: -360, w: 280, h: 120, miles: false,
   v: [[0, 200]], on: [[0, 0.25], [w(0, 3) - 0.1, 0.25], [w(0, 3) + 0.2, 1, 'out']],
   rot: [[0, -0.06], [0.8, 0.05, 'inout'], [1.6, -0.04, 'inout'], [2.4, 0.03, 'inout'], [w(0, 8), 0]],
