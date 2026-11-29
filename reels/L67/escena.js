@@ -126,7 +126,7 @@ E.destello(w(5, 10) + 0.3, 0.1);
 // 6: La(0) segunda(1) discúlpate(2) una(3) sola(4) vez(5)
 // 7: Con(0) una(1) disculpa(2) basta(3) Las(4) demás(5) solo(6) sirven(7) para(8) recordarlo(9)
 E.numero(2, N[1].T, N[1].S, { desde: 'cree', hacia: 'veces' });
-E.figura('yoP2', { t0: N[1].S - 0.1, t1: fin(2), x: -355, cara: true,
+E.figura('yoP2', { t0: N[1].S - 0.1, t1: fin(2), x: -355, talla: 340, cara: true,
   poses: [[0, 'de_pie'], [w(6, 2), 'ofrecer'], [w(6, 5), 'senalar'], [w(7, 0), 'ofrecer'], [w(7, 3), 'celebrar'], [w(7, 4), 'ofrecer'], [w(7, 9), 'encoger']],
   sonrisa: [[0, 0.2], [w(6, 2), 0.4], [w(6, 5), 0.9], [w(7, 3), 1.4], [w(7, 4), 0.3], [w(7, 9), -0.6]] });
 E.figura('comp2', { t0: N[1].S, t1: fin(2), x: 390, talla: 300, color: 'gris', dir: -1, cara: true,
@@ -149,7 +149,7 @@ E.temblor(w(7, 9), 10, 0.35);
 // 8: La(0) tercera(1) pregúntate(2) si(3) tú(4) te(5) acordarías(6)
 // 9: Recuerdas(0) el(1) fallo(2) de(3) un(4) compañero(5) en(6) la(7) reunión(8) del(9) mes(10) pasado(11)
 E.numero(3, N[2].T, N[2].S, { desde: 'veces', hacia: 'preg' });
-E.figura('yoP3', { t0: N[2].S - 0.1, t1: TC, x: -355, cara: true,
+E.figura('yoP3', { t0: N[2].S - 0.1, t1: TC, x: -355, talla: 340, cara: true,
   poses: [[0, 'de_pie'], [w(8, 2), 'pensar'], [w(8, 4), 'senalar'], [w(8, 6), 'pensar'], [w(9, 2), 'senalar'], [w(9, 9), 'pensar'], [wf(9, -1), 'encoger']],
   sonrisa: [[0, 0.2], [w(8, 2), 0], [w(8, 4), 0.6], [w(9, 2), 0.3], [w(9, 9), 0], [wf(9, -1), 0.9]] });
 E.obj('preg', 'relleno', { t0: N[2].S - 0.1, t1: TC, x: 110, y: -440, w: 340, h: 44, pop: true, r: 60,
