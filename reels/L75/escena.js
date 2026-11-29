@@ -32,7 +32,7 @@ const PA = 40, PB = 320;
 E.figura('yo', { t0: 0, t1: w(1, 0), sale: 0.25, x: -340, cara: true,
   poses: [[0, 'senalar'], [w(0, 3), 'pensar'], [w(0, 6), 'celebrar'], [w(0, 8), 'de_pie'], [w(0, 10), 'senalar'], [w(0, 13), 'manos_cabeza']],
   sonrisa: [[0, 0.8], [w(0, 6), 1.5], [w(0, 10), 0.2], [w(0, 13), -1.2]] });
-E.obj('bocaH', 'bocadillo', { t0: 0.2, t1: w(0, 10), sale: 0.2, x: -150, y: -490, w: 310, h: 76, texto: 'No llega ni a diez.', size: 28, pop: true,
+E.obj('bocaH', 'bocadillo', { t0: 0.2, t1: w(0, 10), sale: 0.2, x: -90, y: -490, w: 310, h: 76, texto: 'No llega ni a diez.', size: 28, pop: true,
   on: [[0.2, 0], [0.7, 1]], caja: [-155, -38, 310, 102] });
 E.obj('precioA', 'rotulo', { t0: 0, t1: w(1, 0), sale: 0.25, x: PA, y: -330, texto: '9,99 €', size: 56, col: AM, peso: 700, caja: [-110, -30, 220, 60] });
 E.obj('precioB', 'rotulo', { t0: w(0, 6) - 0.15, t1: w(1, 0), sale: 0.25, x: PB, y: -330, texto: '10 €', size: 56, col: GRIS, peso: 700, pop: true, caja: [-80, -30, 160, 60] });
@@ -49,13 +49,13 @@ E.golpe(w(0, 13), 0.05); E.destello(w(0, 13), 0.15); E.sfx(w(0, 13), 'thud');
 
 // 1: Se(0) llama(1) efecto(2) del(3) dígito(4) izquierdo(5) leemos(6) de(7) izquierda(8) a(9) derecha(10) y(11) nos(12) quedamos(13) con(14) la(15) primera(16) cifra(17)
 // el 9,99 en fichas: se encienden de izquierda a derecha y solo la primera se queda encendida (y crece)
-E.figura('yo1', { t0: w(1, 0) - 0.05, t1: w(2, 0), sale: 0.25, x: -360, cara: true,
+E.figura('yo1', { t0: w(1, 0) - 0.05, t1: w(2, 0), sale: 0.25, x: -330, cara: true,
   poses: [[0, 'de_pie'], [w(1, 1), 'senalar'], [w(1, 6), 'pensar'], [w(1, 8), 'senalar'], [w(1, 12), 'encoger'], [w(1, 16), 'senalar']],
   sonrisa: [[0, 0.3], [w(1, 2), 0.8], [w(1, 6), 0.2], [w(1, 12), -0.4], [w(1, 16), 0.6]] });
 E.obj('rotEfecto', 'rotulo', { t0: w(1, 2) - 0.1, t1: w(2, 0), sale: 0.25, x: 120, y: -470, texto: 'EFECTO DEL DÍGITO IZQUIERDO', size: 28, col: AM, peso: 700, pop: true, caja: [-250, -18, 500, 36] });
 E.obj('chEf', 'chispas', { t0: w(1, 5), t1: w(1, 5) + 0.8, x: 120, y: -470, r0: 150, r1: 260, inspeccion: false });
 E.golpe(w(1, 5), 0.04);
-const FX = [-70, 70, 210], FY = -250;
+const FX = [-95, 70, 210], FY = -250;
 const barre = w(1, 8);
 [0, 1, 2].forEach(i => {
   const a = barre + i * 0.28;
@@ -67,8 +67,8 @@ const barre = w(1, 8);
 E.obj('coma', 'rotulo', { t0: w(1, 0) + 0.2, t1: w(2, 0), sale: 0.25, x: 0, y: FY + 40, texto: ',', size: 60, col: GRIS, peso: 700, caja: [-10, -20, 20, 40] });
 E.obj('flechaL', 'flecha', { t0: barre - 0.1, t1: w(2, 0), sale: 0.25, de: [-130, -150], hasta: [270, -150], curva: 0, p: [[barre - 0.1, 0], [barre + 0.7, 1, 'inout']], caja: [-130, -175, 400, 50] });
 E.sfx(barre, 'whoosh');
-E.obj('primera', 'rotulo', { t0: w(1, 16) - 0.05, t1: w(2, 0), sale: 0.2, x: -70, y: -365, texto: 'LA PRIMERA', size: 24, col: AM, pop: true, caja: [-85, -14, 170, 28] });
-E.obj('pulsoF', 'pulso', { t0: w(1, 16) + 0.3, t1: w(1, 16) + 0.9, x: -70, y: FY, r0: 60, r1: 150, inspeccion: false });
+E.obj('primera', 'rotulo', { t0: w(1, 16) - 0.05, t1: w(2, 0), sale: 0.2, x: -95, y: -365, texto: 'LA PRIMERA', size: 24, col: AM, pop: true, caja: [-85, -14, 170, 28] });
+E.obj('pulsoF', 'pulso', { t0: w(1, 16) + 0.3, t1: w(1, 16) + 0.9, x: -95, y: FY, r0: 60, r1: 150, inspeccion: false });
 E.temblor(w(1, 17), 8, 0.3);
 
 // 2: Por(0) eso(1) casi(2) nada(3) cuesta(4) veinte(5) euros(6) y(7) casi(8) todo(9) cuesta(10) 19,95(11)
@@ -84,7 +84,7 @@ SX.forEach((x, i) => {
     texto: i === 1 ? [[0, '20 €'], [a, '19,95 €']] : '19,95 €', col: AM, luz: i === 1 ? [[0, 0.5], [a, 0.5], [a + 0.1, 1]] : 1, caja: [-70, -18, 140, 36] });
 });
 E.obj('casiNada', 'rotulo', { t0: w(2, 3) - 0.1, t1: w(2, 8), sale: 0.2, x: 130, y: -470, texto: 'CASI NADA', size: 28, col: GRIS, pop: true, caja: [-90, -16, 180, 32] });
-E.obj('casiTodo', 'rotulo', { t0: w(2, 9) - 0.1, t1: w(3, 0) + 0.1, sale: 0.2, x: 130, y: -470, texto: 'CASI TODO', size: 28, col: AM, pop: true, caja: [-90, -16, 180, 32] });
+E.obj('casiTodo', 'rotulo', { t0: w(2, 9) - 0.1, t1: w(3, 0) - 0.1, sale: 0.2, x: 130, y: -470, texto: 'CASI TODO', size: 28, col: AM, pop: true, caja: [-90, -16, 180, 32] });
 E.temblor(w(2, 11), 10, 0.35); E.destello(w(2, 11), 0.1);
 
 // 3: Tres(0) reglas(1) para(2) que(3) la(4) etiqueta(5) no(6) te(7) engañe(8)
@@ -110,14 +110,14 @@ E.obj('arriba', 'relleno', { t0: N[0].S - 0.1, t1: fin(1), x: 130, y: -120, w: 3
   f: [[w(4, 3), 0], [wf(4, -1) + 0.2, 1, 'out']], barrido: [wf(4, -1) + 0.25], caja: [-170, -56, 340, 78] });
 E.sfx(w(4, 3), 'fill');
 E.obj('p1950', 'rotulo', { t0: w(5, 0) - 0.1, t1: fin(1), x: 130, y: -240, texto: '19,95 €', size: 40, col: GRIS, peso: 700, pop: true, caja: [-90, -24, 180, 48] });
-E.obj('flechaA', 'flecha', { t0: w(5, 0), t1: fin(1), de: [250, -240], hasta: [250, -420], curva: -0.35, p: [[w(5, 0), 0], [w(5, 2), 1, 'inout']], caja: [200, -425, 90, 190] });
+E.obj('flechaA', 'flecha', { t0: w(5, 0), t1: fin(1), de: [290, -240], hasta: [290, -420], curva: 0.35, p: [[w(5, 0), 0], [w(5, 2), 1, 'inout']], caja: [268, -425, 100, 190] });
 E.obj('veinte', 'contador', { t0: w(5, 1) - 0.05, t1: fin(1), x: 110, y: -440, size: 90, suf: ' €', miles: false, pop: true, sobrevive: true, r: 70,
   v: [[w(5, 1), 0], [w(5, 2) + 0.4, 20, 'out']], barrido: [w(5, 2) + 0.45], caja: [-110, -50, 220, 100] });
 E.obj('chV', 'chispas', { t0: w(5, 2) + 0.4, t1: w(5, 2) + 1.2, x: 110, y: -440, r0: 100, r1: 190, inspeccion: false });
 E.golpe(w(5, 2) + 0.4, 0.04);
-// «Dilo así antes de decidir»: el muñeco lo dice (bocadillo sin texto) y se marca una casilla
-E.obj('bocaP1', 'bocadillo', { t0: w(5, 3), t1: fin(1) - 0.1, sale: 0.2, x: -230, y: -480, w: 130, h: 64, on: 1, pop: true, caja: [-65, -32, 130, 90] });
-E.obj('decide', 'lista', { t0: w(5, 5) - 0.1, t1: fin(1), x: 380, y: -240, n: 1, w: 150, gap: 70, pop: true, p: [[wf(5, -1) - 0.2, 0], [wf(5, -1) + 0.2, 1, 'out']], brillo: [[wf(5, -1) - 0.2, 0], [wf(5, -1) + 0.3, 1]], caja: [-75, -20, 150, 40] });
+// «Dilo así antes de decidir»: el muñeco lo dice (bocadillo sin texto) y el 20 € late
+E.obj('bocaP1', 'bocadillo', { t0: w(5, 3), t1: fin(1) - 0.1, sale: 0.2, x: -170, y: -480, w: 130, h: 64, on: 1, pop: true, caja: [-65, -32, 130, 90] });
+E.obj('pulsoD', 'pulso', { t0: wf(5, -1) - 0.1, t1: wf(5, -1) + 0.6, x: 110, y: -440, r0: 80, r1: 180, inspeccion: false }); E.golpe(wf(5, -1) - 0.1, 0.03);
 E.destello(wf(5, -1) + 0.1, 0.1);
 
 // ---------- 2 · suma el total ----------
@@ -153,7 +153,7 @@ E.figura('yoP3', { t0: N[2].S - 0.1, t1: TC, x: -370, cara: true,
   sonrisa: [[0, 0.2], [w(8, 5), 0.8], [w(9, 3), 0.1], [w(9, 5), 0.8], [wf(9, -1), 1.5]] });
 // coche: carrocería y cabina en gris, ruedas amarillas
 E.obj('carro', 'bloques', { t0: w(8, 2) - 0.1, t1: TC, x: 110, y: -62, n: 1, w: 320, h: 80, pop: true, refl: true, caja: [-160, -40, 320, 80] });
-E.obj('cabina', 'bloques', { t0: w(8, 2), t1: TC, x: 100, y: -142, n: 1, w: 180, h: 80, pop: true, caja: [-90, -40, 180, 80] });
+E.obj('cabina', 'bloques', { t0: w(8, 2), t1: TC, x: 100, y: -152, n: 1, w: 180, h: 80, pop: true, caja: [-90, -40, 180, 80] });
 [0, 1].forEach(i => E.obj('rueda' + i, 'bola', { t0: w(8, 2) + 0.1, t1: TC, x: i ? 210 : 10, y: -24, r: 26, inspeccion: false }));
 E.obj('caro', 'rotulo', { t0: w(8, 3), t1: w(9, 0), sale: 0.2, x: 110, y: -235, texto: 'LO CARO', size: 28, col: GRIS, pop: true, caja: [-70, -16, 140, 32] });
 E.obj('millar', 'relleno', { t0: N[2].S - 0.05, t1: TC, x: 110, y: -330, w: 360, h: 44, pop: true, rotulo: 'AL MILLAR',
