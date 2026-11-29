@@ -31,7 +31,7 @@ E.camara([
 // 1: Al(0) 3(1) %(2) y(3) a(4) treinta(5) años(6) pagas(7) unos(8) 103.000(9) euros(10) de(11) intereses(12)
 // 2: Y(0) con(1) el(2) sistema(3) francés(4) el(5) habitual(6) en(7) España(8) los(9) primeros(10) años(11) pagas(12) sobre(13) todo(14) intereses(15)
 // 3: Tres(0) reglas(1) para(2) pagar(3) menos(4)
-E.figura('yo', { t0: 0, t1: fin(0), x: -380, cara: true,
+E.figura('yo', { t0: 0, t1: fin(0), x: -360, cara: true,
   poses: [[0, 'celebrar'], [w(0, 3), 'senalar'], [w(0, 6), 'encoger'], [w(0, 10), 'manos_cabeza'], [w(1, 0), 'senalar'], [w(1, 7), 'encoger'], [w(1, 9), 'manos_cabeza'],
     [w(2, 0), 'de_pie'], [w(2, 3), 'senalar'], [w(2, 10), 'ofrecer'], [w(2, 15), 'triste'], [w(3, 0), 'senalar'], [w(3, 3), 'celebrar']],
   sonrisa: [[0, 1.4], [w(0, 6), 0.2], [w(0, 10), -1.3], [w(1, 0), 0], [w(1, 9), -1.4], [w(2, 3), 0.2], [w(2, 15), -1.2], [w(3, 0), 0.4], [w(3, 3), 1.5]] });
@@ -39,8 +39,8 @@ E.figura('yo', { t0: 0, t1: fin(0), x: -380, cara: true,
 E.figura('banco', { t0: 0, t1: w(3, 0), sale: 0.25, x: 420, talla: 330, color: 'gris', dir: -1, cara: true,
   poses: [[0, 'ofrecer'], [w(0, 5), 'de_pie'], [w(1, 9), 'celebrar'], [w(2, 0), 'de_pie'], [w(2, 12), 'coger'], [wf(2, -1), 'celebrar']], sonrisa: 1.2 });
 // regla 20: la duda del muñeco va en bocadillo, sin voz
-E.obj('bocaH', 'bocadillo', { t0: 0.3, t1: w(0, 10), sale: 0.2, x: -170, y: -480, w: 320, h: 76, texto: 'Si solo es un 3 %.', size: 30, pop: true,
-  on: [[0.3, 0], [0.8, 1]], caja: [-160, -38, 320, 102] });
+E.obj('bocaH', 'bocadillo', { t0: 0.3, t1: w(0, 10), sale: 0.2, x: -130, y: -490, w: 300, h: 76, texto: 'Si solo es un 3 %.', size: 30, pop: true,
+  on: [[0.3, 0], [0.8, 1]], caja: [-150, -38, 300, 102] });
 // etiqueta de la hipoteca: 200.000 € que rueda a 300.000 €
 E.obj('precio', 'etiqueta', { t0: 0, t1: w(1, 0), sale: 0.25, x: 110, y: -320, w: 380, h: 130, size: 58,
   v: [[0, 200000], [w(0, 6), 200000], [w(0, 10) + 0.5, 300000, 'inout']], s: [[0, 1], [w(0, 3), 1], [w(0, 3) + 0.15, 1.08], [w(0, 3) + 0.35, 1]],
@@ -67,7 +67,7 @@ E.obj('ch103', 'chispas', { t0: w(1, 9) + 0.5, t1: w(1, 9) + 1.3, x: 80, y: -110
 E.golpe(w(1, 9) + 0.5, 0.04);
 
 // 2: sistema francés: las monedas de la cuota caen casi todas en el tarro de los intereses
-E.obj('rotFr', 'rotulo', { t0: w(2, 3) - 0.1, t1: w(3, 0) - 0.05, sale: 0.2, x: 60, y: -470, texto: 'SISTEMA FRANCÉS', size: 34, col: AM, peso: 700, pop: true, caja: [-200, -20, 400, 40] });
+E.obj('rotFr', 'rotulo', { t0: w(2, 1), t1: w(3, 0) - 0.05, sale: 0.2, x: 60, y: -470, texto: 'SISTEMA FRANCÉS', size: 34, col: AM, peso: 700, pop: true, caja: [-200, -20, 400, 40] });
 E.obj('chFr', 'chispas', { t0: w(2, 4), t1: w(2, 4) + 0.8, x: 60, y: -470, r0: 120, r1: 230, inspeccion: false });
 E.golpe(w(2, 4), 0.04);
 E.obj('rotEs', 'rotulo', { t0: w(2, 5) - 0.1, t1: w(3, 0) - 0.05, sale: 0.2, x: 60, y: -415, texto: 'EL HABITUAL EN ESPAÑA', size: 24, col: GRIS, pop: true, caja: [-180, -15, 360, 30] });
@@ -94,7 +94,7 @@ E.destello(w(3, 3), 0.12);
 // 4: La(0) primera(1) si(2) puedes(3) devolver(4) dinero(5) antes(6) de(7) tiempo(8) hazlo(9) cuanto(10) antes(11)
 // 5: Lo(0) que(1) devuelves(2) al(3) principio(4) quita(5) muchos(6) más(7) intereses(8) que(9) al(10) final(11)
 E.numero(1, N[0].T, N[0].S, { desde: 'r1', hacia: 'hipo' });
-E.figura('yoP1', { t0: N[0].S - 0.1, t1: fin(1), x: -380, cara: true,
+E.figura('yoP1', { t0: N[0].S - 0.1, t1: fin(1), x: -360, cara: true,
   poses: [[0, 'de_pie'], [w(4, 2), 'pensar'], [w(4, 4), 'ofrecer'], [w(4, 9), 'senalar'], [w(4, 10), 'ofrecer'], [w(5, 0), 'de_pie'], [w(5, 2), 'senalar'], [w(5, 8), 'celebrar'], [w(5, 10), 'encoger']],
   sonrisa: [[0, 0.2], [w(4, 2), 0], [w(4, 4), 0.6], [w(4, 10), 1], [w(5, 2), 0.6], [w(5, 8), 1.5], [w(5, 10), 0]] });
 // la barra de la hipoteca baja cada vez que devuelve dinero
@@ -123,7 +123,7 @@ E.golpe(w(5, 8) + 0.3, 0.04); E.destello(w(5, 8) + 0.3, 0.1);
 // 6: La(0) segunda(1) cuando(2) devuelvas(3) dinero(4) antes(5) de(6) tiempo(7) pídele(8) al(9) banco(10) quitar(11) años(12) no(13) bajar(14) la(15) cuota(16)
 // 7: Bajar(0) la(1) cuota(2) te(3) alivia(4) el(5) mes(6) Quitar(7) años(8) ahorra(9) más(10) intereses(11)
 E.numero(2, N[1].T, N[1].S, { desde: 'principio', hacia: 'anios' });
-E.figura('yoP2', { t0: N[1].S - 0.1, t1: fin(2), x: -380, cara: true,
+E.figura('yoP2', { t0: N[1].S - 0.1, t1: fin(2), x: -360, cara: true,
   poses: [[0, 'de_pie'], [w(6, 2), 'pensar'], [w(6, 3), 'ofrecer'], [w(6, 8), 'senalar'], [w(6, 13), 'apartarse'], [w(7, 0), 'de_pie'], [w(7, 4), 'celebrar'], [w(7, 7), 'senalar'], [w(7, 9), 'celebrar']],
   sonrisa: [[0, 0.2], [w(6, 3), 0.5], [w(6, 8), 0.8], [w(6, 13), -0.3], [w(7, 4), 0.7], [w(7, 7), 0.6], [w(7, 9), 1.5]] });
 E.figura('banco2', { t0: w(6, 8) - 0.2, t1: fin(2), x: 420, talla: 320, color: 'gris', dir: -1, cara: true,
@@ -140,8 +140,8 @@ E.sfx(w(6, 12) + 0.4, 'thud'); E.golpe(w(6, 12) + 0.4, 0.03);
 // la cuota: no se baja (rótulo rojo); al bajarla alivia el mes, pero se apaga
 E.obj('cuota', 'relleno', { t0: w(6, 13) - 0.15, t1: fin(2), x: 70, y: -330, w: 360, h: 44, pop: true, rotulo: 'CUOTA',
   f: [[0, 1], [w(7, 0), 1], [w(7, 2) + 0.3, 0.72, 'out']], luz: [[0, 1], [w(7, 7), 1], [w(7, 7) + 0.3, 0.45]], caja: [-180, -56, 360, 78] });
-E.obj('noBajar', 'rotulo', { t0: w(6, 13), t1: w(7, 0), sale: 0.15, x: 160, y: -385, texto: 'NO BAJAR', size: 26, col: ROJO, peso: 700, pop: true, caja: [-75, -16, 150, 32] });
-E.obj('rotMes', 'rotulo', { t0: w(7, 4) - 0.1, t1: w(7, 7), sale: 0.15, x: 160, y: -385, texto: 'ALIVIA EL MES', size: 24, col: GRIS, pop: true, caja: [-100, -15, 200, 30] });
+E.obj('noBajar', 'rotulo', { t0: w(6, 13), t1: w(7, 0), sale: 0.15, x: 70, y: -272, texto: 'NO BAJAR', size: 26, col: ROJO, peso: 700, pop: true, caja: [-75, -16, 150, 32] });
+E.obj('rotMes', 'rotulo', { t0: w(7, 4) - 0.1, t1: w(7, 7), sale: 0.15, x: 70, y: -272, texto: 'ALIVIA EL MES', size: 24, col: GRIS, pop: true, caja: [-100, -15, 200, 30] });
 E.sfx(w(7, 0), 'fill');
 // quitar años ahorra más intereses: crece la pila de lo ahorrado
 E.obj('ahorro', 'pila', { t0: w(7, 7) - 0.1, t1: fin(2), x: 70, n: 6, w: 150, hh: 24, pop: true, sobrevive: true, refl: true,
@@ -155,7 +155,7 @@ E.golpe(w(7, 11) + 0.3, 0.04); E.destello(w(7, 11) + 0.3, 0.12);
 // 8: La(0) tercera(1) antes(2) de(3) firmar(4) compara(5) los(6) bancos(7) por(8) la(9) TAE(10) no(11) por(12) el(13) interés(14) que(15) anuncian(16)
 // 9: La(0) TAE(1) es(2) el(3) coste(4) real(5) al(6) año(7) con(8) comisiones(9) y(10) gastos(11) incluidos(12)
 E.numero(3, N[2].T, N[2].S, { desde: 'ahorro', hacia: 'tae' });
-E.figura('yoP3', { t0: N[2].S - 0.1, t1: TC, x: -380, cara: true,
+E.figura('yoP3', { t0: N[2].S - 0.1, t1: TC, x: -360, cara: true,
   poses: [[0, 'de_pie'], [w(8, 2), 'pensar'], [w(8, 5), 'senalar'], [w(8, 10), 'celebrar'], [w(8, 11), 'encoger'], [w(9, 0), 'senalar'], [w(9, 9), 'ofrecer'], [wf(9, -1), 'celebrar']],
   sonrisa: [[0, 0.2], [w(8, 5), 0.5], [w(8, 10), 1.2], [w(8, 11), -0.2], [w(9, 0), 0.6], [wf(9, -1), 1.5]] });
 // el bloque TAE (lo que hay que mirar); luego se parte en interés, comisiones y gastos
