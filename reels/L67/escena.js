@@ -70,11 +70,11 @@ E.temblor(w(1, 11), 8, 0.3);
 E.figura('yo2', { t0: w(2, 0) - 0.05, t1: w(3, 0), sale: 0.25, x: -355, talla: 320, cara: true,
   poses: [[0, 'de_pie'], [w(2, 1), 'senalar'], [w(2, 8), 'celebrar'], [w(2, 12), 'encoger'], [w(2, 13), 'manos_cabeza'], [w(2, 19), 'de_pie'], [w(2, 23), 'celebrar']],
   sonrisa: [[0, 0.3], [w(2, 1), 0.8], [w(2, 8), 1.4], [w(2, 13), -1.2], [w(2, 19), 0], [w(2, 23), 1.3]] });
-E.obj('anio', 'contador', { t0: w(2, 1), t1: w(2, 7) + 0.2, sale: 0.2, x: 100, y: -400, size: 120, miles: false, pop: true,
+E.obj('anio', 'contador', { t0: w(2, 1), t1: w(2, 7) + 0.05, sale: 0.15, x: 100, y: -400, size: 120, miles: false, pop: true,
   v: [[w(2, 2), 0], [w(2, 5) + 0.3, 2000, 'out']], barrido: [w(2, 5) + 0.35], caja: [-170, -60, 340, 120] });
-E.obj('chAnio', 'chispas', { t0: w(2, 5) + 0.3, t1: w(2, 5) + 1.1, x: 100, y: -400, r0: 150, r1: 250, inspeccion: false });
+E.obj('chAnio', 'chispas', { t0: w(2, 5) + 0.3, t1: w(2, 5) + 1.1, x: 100, y: -400, r0: 130, r1: 200, inspeccion: false });
 E.golpe(w(2, 5) + 0.3, 0.04);
-E.obj('rotCam', 'rotulo', { t0: w(2, 9) - 0.1, t1: w(3, 0), sale: 0.25, x: 100, y: -450, texto: 'CAMISETA RIDÍCULA', size: 30, col: AM, pop: true, caja: [-185, -17, 370, 34] });
+E.obj('rotCam', 'rotulo', { t0: w(2, 8), t1: w(3, 0), sale: 0.25, x: 100, y: -450, texto: 'CAMISETA RIDÍCULA', size: 30, col: AM, pop: true, caja: [-185, -17, 370, 34] });
 E.obj('pulsoCam', 'pulso', { t0: w(2, 9), t1: w(2, 9) + 0.7, x: -355, y: -170, r0: 50, r1: 180, inspeccion: false });
 E.destello(w(2, 9), 0.08);
 // la clase: cuatro compañeros grises; «media clase»: la barra se llena a la mitad; «uno de cada cuatro»: baja a un cuarto,
@@ -139,9 +139,8 @@ E.obj('veces', 'lista', { t0: N[1].S - 0.1, t1: fin(2), x: 110, y: -320, n: 3, w
 E.sfx(w(6, 3), 'fill');
 E.obj('chVez', 'chispas', { t0: w(7, 3), t1: w(7, 3) + 0.8, x: 110, y: -384, r0: 40, r1: 130, inspeccion: false });
 E.golpe(w(7, 3), 0.04);
-// «Las demás solo sirven para recordarlo»: dos bocadillos grises más y al compañero se le enreda la cabeza
+// «Las demás solo sirven para recordarlo»: otro bocadillo gris y al compañero se le enreda la cabeza
 E.obj('bocaD2', 'bocadillo', { t0: w(7, 4), t1: fin(2), sale: 0.2, x: -330, y: -450, w: 120, h: 60, on: 0, pop: true, caja: [-60, -30, 120, 86] });
-E.obj('bocaD3', 'bocadillo', { t0: w(7, 5) + 0.1, t1: fin(2), sale: 0.2, x: -170, y: -480, w: 120, h: 60, on: 0, pop: true, caja: [-60, -30, 120, 86] });
 E.obj('maraña2', 'maraña', { t0: w(7, 8), t1: fin(2), sale: 0.2, x: 390, y: -390, r: 40, p: [[w(7, 8), 0], [wf(7, -1) + 0.2, 1, 'out']], rot: [[w(7, 8), 0], [fin(2), 0.6, 'lin']], caja: [-55, -32, 110, 64] });
 E.temblor(w(7, 9), 10, 0.35);
 
