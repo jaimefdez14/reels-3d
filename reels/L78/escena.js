@@ -41,7 +41,7 @@ E.figura('yo', { t0: 0, t1: w(1, 0), sale: 0.25, x: -340, talla: 420, cara: true
 E.obj('pila0', 'pila', { t0: 0, t1: w(1, 0), sale: 0.25, x: PX, n: 13, w: 160, hh: 22, refl: true,
   k: [[0, 6], [0.6, 10, 'lin'], [w(0, 12), 10], [w(0, 13) + 0.35, 13, 'out']], barrido: [w(0, 13) + 0.4], caja: [-80, -250, 160, 250] });
 [0, 1, 2, 3].forEach(i => vuela('m0_' + i, 0.02 + i * 0.14, [PX + 220, -470], [PX, -130 - i * 18], 0.38));
-E.obj('c0', 'contador', { t0: w(0, 2) - 0.15, t1: w(1, 0), sale: 0.25, x: PX, y: -330, size: 84, suf: ' €', pop: true,
+E.obj('c0', 'contador', { t0: w(0, 2) - 0.15, t1: w(1, 0), sale: 0.25, x: PX, y: -348, size: 84, suf: ' €', pop: true,
   v: [[w(0, 2) - 0.1, 0], [w(0, 2) + 0.45, 2000, 'out'], [w(0, 12), 2000], [w(0, 13) + 0.4, 2600, 'out']], barrido: [w(0, 13) + 0.45], caja: [-165, -48, 330, 96] });
 E.golpe(w(0, 2) + 0.45, 0.03);
 E.figura('jefe0', { t0: w(0, 9) - 0.25, t1: w(1, 0), sale: 0.25, x: 395, talla: 300, color: 'gris', dir: -1, cara: true,
@@ -49,7 +49,7 @@ E.figura('jefe0', { t0: w(0, 9) - 0.25, t1: w(1, 0), sale: 0.25, x: 395, talla: 
 [0, 1, 2].forEach(i => vuela('mj_' + i, w(0, 12) - 0.05 + i * 0.13, [360, -200], [PX, -200 - i * 18], 0.38));
 E.obj('bocaH', 'bocadillo', { t0: w(0, 7), t1: w(1, 0) + 0.1, sale: 0.2, x: -60, y: -465, w: 470, h: 76, texto: '¿Y a mí por qué me llegan 1.600?', size: 28, pop: true,
   on: [[w(0, 7), 0], [w(0, 7) + 0.3, 1]], caja: [-235, -38, 470, 102] });
-E.obj('chC0', 'chispas', { t0: w(0, 13) + 0.4, t1: w(0, 13) + 1.2, x: PX, y: -330, r0: 160, r1: 260, inspeccion: false });
+E.obj('chC0', 'chispas', { t0: w(0, 13) + 0.4, t1: w(0, 13) + 1.2, x: PX, y: -348, r0: 160, r1: 260, inspeccion: false });
 E.temblor(w(0, 13) + 0.4, 14, 0.45); E.golpe(w(0, 13) + 0.4, 0.05); E.destello(w(0, 13) + 0.4, 0.12);
 
 // 1: Se(0) llama(1) coste(2) laboral(3) tu(4) sueldo(5) bruto(6) más(7) las(8) cotizaciones(9) que(10) la(11) empresa(12) paga(13) por(14) ti(15)
