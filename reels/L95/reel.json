@@ -12,7 +12,7 @@
    "bocadillo": "Lo he hecho yo."
   },
   {
-   "show": "Se llama efecto IKEA. / *En un experimento publicado en 2012,* / *la gente pagaba más por las cajas que había montado ella.*",
+   "show": "Se llama efecto IKEA. / *En un experimento publicado en 2012,* / *la gente pagaba más por una caja que había montado ella* / *que por la misma ya montada.*",
    "pause": 0.3
   },
   {
@@ -63,11 +63,18 @@
    "cambios": []
   }
  ],
- "puntuacion": {
-  "nota_juez": 6,
-  "elegido": true,
-  "fecha": "04-12-2026"
- },
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 8,
+   "cambios": [
+    {
+     "antes": "*la gente pagaba más por las cajas que había montado ella.*",
+     "despues": "*la gente pagaba más por una caja que había montado ella* / *que por la misma ya montada.*"
+    }
+   ]
+  }
+ ],
  "datos": {
   "fecha": "04-12-2026",
   "nota": "nombres, años y cifras comprobados con búsqueda web",
@@ -77,5 +84,10 @@
     "despues": "*En un experimento publicado en 2012,*"
    }
   ]
+ },
+ "puntuacion": {
+  "nota_juez": 6,
+  "elegido": true,
+  "fecha": "04-12-2026"
  }
 }

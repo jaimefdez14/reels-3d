@@ -12,11 +12,15 @@
    "bocadillo": "Pero si es facilísimo."
   },
   {
-   "show": "Se llama maldición del conocimiento. / *En 1990, en Stanford, unos voluntarios* / *tamborileaban canciones con los dedos.*",
+   "show": "Se llama maldición del conocimiento. / *En 1990, en Stanford, unos voluntarios* / *marcaban con los dedos el ritmo de canciones* / *para que otros las adivinaran.*",
    "pause": 0.3
   },
   {
-   "show": "Creían que los oyentes acertarían la mitad. / *Acertaron tres de 120.* / *Tres reglas para explicar mejor.*",
+   "show": "Creían que los otros adivinarían la mitad. / *Acertaron tres de 120.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Ellos oían la melodía en la cabeza; / *los demás, solo golpes.* / *Tres reglas para explicar mejor.*",
    "pause": 0.3
   },
   {
@@ -72,14 +76,45 @@
    ]
   }
  ],
- "puntuacion": {
-  "nota_juez": 8,
-  "elegido": true,
-  "fecha": "04-12-2026"
- },
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 7,
+   "cambios": [
+    {
+     "antes": "*tamborileaban canciones con los dedos.*",
+     "despues": "*tamborileaban canciones con los dedos* / *para que otros las adivinaran.*"
+    },
+    {
+     "antes": "Creían que los oyentes acertarían la mitad. / *Acertaron tres de 120.* / *Tres reglas para explicar mejor.*",
+     "despues": "Creían que adivinarían la mitad. / *Adivinaron tres de 120.*\",\n \"Ellos oían la melodía en la cabeza; / *los demás, solo golpes.* / *Tres reglas para explicar mejor.*"
+    }
+   ]
+  },
+  {
+   "ronda": 2,
+   "nota_lector": 8,
+   "nota": "lector nuevo; cambios de lo que no se entiende, más el corrector de lo cambiado",
+   "cambios": [
+    {
+     "antes": "*tamborileaban canciones con los dedos* / *para que otros las adivinaran.*",
+     "despues": "*marcaban con los dedos el ritmo de canciones* / *para que otros las adivinaran.*"
+    },
+    {
+     "antes": "Creían que adivinarían la mitad. / *Adivinaron tres de 120.*",
+     "despues": "Creían que los otros adivinarían la mitad. / *Acertaron tres de 120.*"
+    }
+   ]
+  }
+ ],
  "datos": {
   "fecha": "04-12-2026",
   "nota": "nombres, años y cifras comprobados con búsqueda web",
   "cambios": []
+ },
+ "puntuacion": {
+  "nota_juez": 8,
+  "elegido": true,
+  "fecha": "04-12-2026"
  }
 }

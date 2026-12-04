@@ -31,3 +31,33 @@ Hacia el segundo 30-35, en «Pregunta en dos entrevistas / la conversación es o
 
 ## 6. Nota
 7/10. Se entiende la idea y la estructura; fallan los remates de las tres preguntas, que es justo lo que uno se guardaría.
+
+## Segunda lectura, otro lector (04-12-2026)
+
+Nota: 8/10.
+
+1. **De qué va:** de que muchos siguen en su trabajo por pura inercia (el sesgo del statu quo) y de tres preguntas para hacerse cada año y saber si te quedas por elección o por pereza. Me llevo las tres preguntas, sobre todo la de pedir la cifra fuera para negociar.
+
+2. **Frase a frase:**
+- «Te quedas en un trabajo solo porque cambiar da pereza.» Claro. Suena a acusación; si no es mi caso, puedo pasar.
+- Bocadillo «Mejor lo malo conocido»: lo leo y encaja.
+- «Se llama sesgo del statu quo. Lo midieron dos economistas en 1988…» Se entiende. «Lo midieron» queda vago (¿cómo?), pero no me pierdo; la explicación siguiente es buena.
+- «Tres preguntas para hacerte cada año.» Claro.
+- «¿Volvería a elegirlo hoy? Si no, te quedas por pereza.» Paso de «te» a «volvería» (primera persona) sin aviso; lo saco por contexto. «Elegirlo» = el trabajo, se entiende.
+- «¿Qué he aprendido este año? Si no has aprendido nada, ese año lo has perdido.» Claro y duro.
+- «¿Cuánto me pagarían fuera? Haz dos entrevistas y pregunta la cifra.» «Fuera» se entiende (otra empresa). «Pregunta la cifra»: ¿a quién?, ¿en la entrevista? Me chirría; en una entrevista te la dicen o la negocias.
+- «Con ella, hablas con tu jefe de otra manera.» «Ella» tarda en asociarse a «la cifra»; oyéndolo una vez dudo medio segundo.
+- «Quedarte también es una decisión.» Buen cierre, vuelve al gancho.
+- Envío: claro y reconocible.
+
+3. **Gancho:** funciona a medias: tensión por la acusación y el nombre del sesgo llega pronto (segundo 4-5). Sé a quién va: gente con años en el mismo trabajo. Cumple lo que promete.
+
+4. **Abandono:** si me voy, en el segundo 2-3, si no me siento aludido. Después, el nombre del sesgo y la cifra 1988 me retienen.
+
+5. **Frases que más fallan:**
+- «Haz dos entrevistas y pregunta la cifra.» No se sabe a quién se pregunta. Propuesta: «Haz dos entrevistas y entérate de cuánto te ofrecen.»
+- «Con ella, hablas con tu jefe de otra manera.» Referente lejano. Propuesta: «Con esa cifra, hablas con tu jefe de otra manera.»
+- «¿Volvería a elegirlo hoy?» Salto de persona y «lo» poco anclado. Propuesta: «¿Volvería a elegir este trabajo hoy?»
+- «Lo midieron dos economistas en 1988» (menor): «lo» y «midieron» vagos; no es un error, solo pierde fuerza.
+
+6. **Nota:** 8/10.

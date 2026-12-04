@@ -16,7 +16,7 @@
    "pause": 0.3
   },
   {
-   "show": "El rendimiento sube con la presión, / *hasta que esta pasa de cierto punto* / *y entonces se hunde.* / *Tres reglas para quedarte en ese punto.*",
+   "show": "El rendimiento sube con la presión, / *hasta que esta pasa de cierto punto* / *y entonces se hunde.* / *Tres reglas para quedarte en el punto justo.*",
    "pause": 0.3
   },
   {
@@ -72,11 +72,18 @@
    ]
   }
  ],
- "puntuacion": {
-  "nota_juez": 7,
-  "elegido": true,
-  "fecha": "04-12-2026"
- },
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 8,
+   "cambios": [
+    {
+     "antes": "*Tres reglas para quedarte en ese punto.*",
+     "despues": "*Tres reglas para quedarte en el punto justo.*"
+    }
+   ]
+  }
+ ],
  "datos": {
   "fecha": "04-12-2026",
   "nota": "nombres, años y cifras comprobados con búsqueda web",
@@ -90,5 +97,10 @@
     "despues": "Se llama ley de Yerkes-Dodson y se vio por primera vez en 1908, con ratones."
    }
   ]
+ },
+ "puntuacion": {
+  "nota_juez": 7,
+  "elegido": true,
+  "fecha": "04-12-2026"
  }
 }

@@ -7,7 +7,7 @@
  "situacion": "Al principio nadie arreglaba los detalles y ahora en la oficina todo se hace de cualquier manera.",
  "lines": [
   {
-   "show": "Una ventana rota sin arreglar / *acaba llenando la calle de cristales.*",
+   "show": "Una ventana rota sin arreglar / *acaba llenando la calle de ventanas rotas.*",
    "pause": 0.45,
    "bocadillo": "Total, ya está así."
   },
@@ -16,7 +16,7 @@
    "pause": 0.3
   },
   {
-   "show": "En un equipo pasa lo mismo. / *Tres reglas para que no empiece.*",
+   "show": "En un equipo pasa lo mismo. / *Tres reglas para que el desorden no empiece en el tuyo.*",
    "pause": 0.3
   },
   {
@@ -34,7 +34,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Cambiar costumbres / *cuesta más que ponerlas.*",
+   "show": "Cambiar una costumbre / *cuesta más que poner una norma.*",
    "pause": 0.3
   },
   {
@@ -47,7 +47,7 @@
    "pause": 0.3
   },
   {
-   "show": "Los detalles no son pequeños: / *son el principio.*",
+   "show": "Los detalles no son pequeños: / *por ellos empieza todo.*",
    "pause": 0.3
   },
   {
@@ -68,11 +68,49 @@
    ]
   }
  ],
- "puntuacion": {
-  "nota_juez": 7,
-  "elegido": true,
-  "fecha": "04-12-2026"
- },
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 7,
+   "cambios": [
+    {
+     "antes": "*acaba llenando la calle de cristales.*",
+     "despues": "*acaba con toda la calle llena de ventanas rotas.*"
+    },
+    {
+     "antes": "*Tres reglas para que no empiece.*",
+     "despues": "*Tres reglas para que no empiece en el tuyo.*"
+    },
+    {
+     "antes": "Cambiar costumbres / *cuesta más que ponerlas.*",
+     "despues": "Cambiar una costumbre / *cuesta más que poner una norma.*"
+    },
+    {
+     "antes": "Los detalles no son pequeños: / *son el principio.*",
+     "despues": "Los detalles no son pequeños: / *son por donde empieza todo.*"
+    }
+   ]
+  },
+  {
+   "ronda": 2,
+   "nota_lector": 8,
+   "nota": "lector nuevo; cambios de lo que no se entiende, más el corrector de lo cambiado",
+   "cambios": [
+    {
+     "antes": "*acaba con toda la calle llena de ventanas rotas.*",
+     "despues": "*acaba llenando la calle de ventanas rotas.*"
+    },
+    {
+     "antes": "*Tres reglas para que no empiece en el tuyo.*",
+     "despues": "*Tres reglas para que el desorden no empiece en el tuyo.*"
+    },
+    {
+     "antes": "Los detalles no son pequeños: / *son por donde empieza todo.*",
+     "despues": "Los detalles no son pequeños: / *por ellos empieza todo.*"
+    }
+   ]
+  }
+ ],
  "datos": {
   "fecha": "04-12-2026",
   "nota": "nombres, años y cifras comprobados con búsqueda web",
@@ -82,5 +120,10 @@
     "despues": "*La propusieron un politólogo y un criminólogo en 1982:*"
    }
   ]
+ },
+ "puntuacion": {
+  "nota_juez": 7,
+  "elegido": true,
+  "fecha": "04-12-2026"
  }
 }

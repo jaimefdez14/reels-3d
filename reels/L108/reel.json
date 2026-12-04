@@ -20,12 +20,12 @@
    "pause": 0.3
   },
   {
-   "show": "La primera: // *¿volvería a elegirlo hoy?*",
+   "show": "La primera: // *¿volvería a elegir este trabajo hoy?*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Si no, / *ya tienes una respuesta.*",
+   "show": "Si no, / *te quedas por pereza.*",
    "pause": 0.3
   },
   {
@@ -34,7 +34,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Si no has aprendido nada, / *estás perdiendo tiempo, no solo sueldo.*",
+   "show": "Si no has aprendido nada, / *ese año lo has perdido.*",
    "pause": 0.3
   },
   {
@@ -43,7 +43,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Pregunta en dos entrevistas. / *Con esa cifra, la conversación es otra.*",
+   "show": "Haz dos entrevistas y entérate de cuánto te ofrecen. / *Con esa cifra, hablas con tu jefe de otra manera.*",
    "pause": 0.3
   },
   {
@@ -76,14 +76,49 @@
    ]
   }
  ],
- "puntuacion": {
-  "nota_juez": 7,
-  "elegido": true,
-  "fecha": "04-12-2026"
- },
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 7,
+   "cambios": [
+    {
+     "antes": "Si no, / *ya tienes una respuesta.*",
+     "despues": "Si no, / *te quedas por pereza.*"
+    },
+    {
+     "antes": "Si no has aprendido nada, / *estás perdiendo tiempo, no solo sueldo.*",
+     "despues": "Si no has aprendido nada, / *ese año lo has perdido.*"
+    },
+    {
+     "antes": "Pregunta en dos entrevistas. / *Con esa cifra, la conversación es otra.*",
+     "despues": "Haz dos entrevistas y pregunta la cifra. / *Con ella, hablas con tu jefe de otra manera.*"
+    }
+   ]
+  },
+  {
+   "ronda": 2,
+   "nota_lector": 8,
+   "nota": "lector nuevo; cambios de lo que no se entiende, más el corrector de lo cambiado",
+   "cambios": [
+    {
+     "antes": "La primera: // *¿volvería a elegirlo hoy?*",
+     "despues": "La primera: // *¿volvería a elegir este trabajo hoy?*"
+    },
+    {
+     "antes": "Haz dos entrevistas y pregunta la cifra. / *Con ella, hablas con tu jefe de otra manera.*",
+     "despues": "Haz dos entrevistas y entérate de cuánto te ofrecen. / *Con esa cifra, hablas con tu jefe de otra manera.*"
+    }
+   ]
+  }
+ ],
  "datos": {
   "fecha": "04-12-2026",
   "nota": "nombres, años y cifras comprobados con búsqueda web",
   "cambios": []
+ },
+ "puntuacion": {
+  "nota_juez": 7,
+  "elegido": true,
+  "fecha": "04-12-2026"
  }
 }

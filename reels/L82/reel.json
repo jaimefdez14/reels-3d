@@ -12,7 +12,7 @@
    "bocadillo": "Por mí, bien."
   },
   {
-   "show": "Se llama paradoja de Abilene. / *Una familia de Texas hizo 85 kilómetros con calor* / *y luego resultó que nadie quería ir.*",
+   "show": "Se llama paradoja de Abilene. / Una familia de Texas hizo 85 kilómetros con calor hasta Abilene / *porque cada uno creía que los demás querían ir.*",
    "pause": 0.3
   },
   {
@@ -29,7 +29,7 @@
    "pause": 0.3
   },
   {
-   "show": "La segunda: // *pregunta qué pasa si no lo hacemos.*",
+   "show": "La segunda: // *pregunta qué pasa si no se hace nada.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
@@ -68,14 +68,45 @@
    ]
   }
  ],
- "puntuacion": {
-  "nota_juez": 7,
-  "elegido": true,
-  "fecha": "04-12-2026"
- },
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 7,
+   "cambios": [
+    {
+     "antes": "*Una familia de Texas hizo 85 kilómetros con calor* / *y luego resultó que nadie quería ir.*",
+     "despues": "Una familia de Texas hizo 85 kilómetros con calor / *porque cada uno creía que los demás querían ir.*"
+    },
+    {
+     "antes": "La segunda: // *pregunta qué pasa si no lo hacemos.*",
+     "despues": "La segunda: // *pregunta qué pasa si no se hace.*"
+    }
+   ]
+  },
+  {
+   "ronda": 2,
+   "nota_lector": 8,
+   "nota": "lector nuevo; cambios de lo que no se entiende, más el corrector de lo cambiado",
+   "cambios": [
+    {
+     "antes": "Una familia de Texas hizo 85 kilómetros con calor / *porque cada uno creía que los demás querían ir.*",
+     "despues": "Una familia de Texas hizo 85 kilómetros con calor hasta Abilene / *porque cada uno creía que los demás querían ir.*"
+    },
+    {
+     "antes": "*pregunta qué pasa si no se hace.*",
+     "despues": "*pregunta qué pasa si no se hace nada.*"
+    }
+   ]
+  }
+ ],
  "datos": {
   "fecha": "04-12-2026",
   "nota": "nombres, años y cifras comprobados con búsqueda web",
   "cambios": []
+ },
+ "puntuacion": {
+  "nota_juez": 7,
+  "elegido": true,
+  "fecha": "04-12-2026"
  }
 }

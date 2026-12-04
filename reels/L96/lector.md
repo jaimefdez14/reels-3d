@@ -31,3 +31,32 @@ Hacia el segundo 3-4, si la primera frase no me engancha: suena a dato de urbani
 
 ## 6. Nota
 7/10: se entiende entero solo oyéndolo, pero el arranque es flojo y confuso, y hay dos referentes que cojean.
+
+## Segunda lectura, otro lector (04-12-2026)
+
+Nota: 8/10.
+
+1. **De qué va y qué me llevo.** Si en un equipo dejas pasar lo pequeño (un plazo saltado, un jefe que llega tarde), el desorden crece; tres reglas para evitarlo: arreglar lo pequeño enseguida, poner normas desde el primer día y que el jefe dé ejemplo.
+
+2. **Frase a frase.**
+- «Una ventana rota sin arreglar acaba con toda la calle llena de ventanas rotas.» Se entiende a la primera; imagen clara.
+- Bocadillo «Total, ya está así.»: lo leo como la excusa de quien no arregla. Bien, aunque no es imprescindible.
+- «Se llama teoría de las ventanas rotas… en 1982: el desorden pequeño invita al grande.» Claro. El dato da autoridad.
+- «En un equipo pasa lo mismo.» Salto correcto: ya sé que va de trabajo.
+- «Tres reglas para que no empiece en el tuyo.» «Que no empiece» ¿el qué? El sujeto (el desorden) queda dos frases atrás; con voz plana se pierde un poco. Lo reconstruyo, pero tardo medio segundo.
+- La primera y su ejemplo del plazo: muy claro, la mejor parte.
+- «La segunda: las normas, desde el primer día. Cambiar una costumbre cuesta más que poner una norma.» Se entiende, pero hay un salto: no se dice que, sin norma, lo que se instala es una mala costumbre. La frase llega como un dato suelto.
+- La tercera: clarísima.
+- «Los detalles no son pequeños: son por donde empieza todo.» «Todo» es vago; vuelve al gancho solo de forma implícita (no nombra las ventanas ni el desorden).
+- Envío al jefe: claro y reconocible.
+
+3. **Gancho.** Me quedo: la imagen es concreta y un poco sorprendente. No sé a quién va dirigido hasta «En un equipo» (unos 8 s), pero no molesta. Cumple lo que promete.
+
+4. **Dónde lo dejaría.** Hacia el segundo 15, en «Tres reglas para que no empiece en el tuyo», si no tengo equipo. Si lo tengo, lo veo entero.
+
+5. **Frases que fallan.**
+- «Tres reglas para que no empiece en el tuyo.» Sujeto lejano. Propuesta: «Tres reglas para que el desorden no empiece en el tuyo.»
+- «Cambiar una costumbre cuesta más que poner una norma.» Falta el eslabón. Propuesta: «Si no la pones, se instala una costumbre, y cambiarla cuesta mucho más.»
+- «Los detalles no son pequeños: son por donde empieza todo.» «Todo» no tiene referente y no cierra el gancho. Propuesta: «Los detalles no son pequeños: son la primera ventana rota.»
+
+6. **Nota a «lo entendería alguien que solo oye la voz»:** 8/10.

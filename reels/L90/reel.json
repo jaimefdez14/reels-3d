@@ -16,7 +16,7 @@
    "pause": 0.3
   },
   {
-   "show": "Y separa las decisiones en dos tipos. / *Tres reglas para decidir antes.*",
+   "show": "Y las separa en dos: / *las que tienen vuelta atrás y las que no.* / *Tres reglas para decidir más rápido.*",
    "pause": 0.3
   },
   {
@@ -25,16 +25,16 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Si se puede, es una puerta de ida y vuelta. / *Decide rápido.*",
+   "show": "Si tiene vuelta atrás, / *decide rápido.*",
    "pause": 0.3
   },
   {
-   "show": "La segunda: // *si no se puede, tómate tu tiempo.*",
+   "show": "La segunda: // *si no tiene vuelta atrás,* / *tómate tu tiempo.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Una puerta sin vuelta atrás / *merece calma.*",
+   "show": "Esas decisiones, / *y solo esas, merecen calma.*",
    "pause": 0.3
   },
   {
@@ -43,7 +43,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Esperar al 90 % / *casi siempre sale más caro que equivocarse.*",
+   "show": "Esperar a saberlo casi todo / *casi siempre sale más caro que equivocarse.*",
    "pause": 0.3
   },
   {
@@ -72,11 +72,41 @@
    ]
   }
  ],
- "puntuacion": {
-  "nota_juez": 6,
-  "elegido": true,
-  "fecha": "04-12-2026"
- },
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 7,
+   "cambios": [
+    {
+     "antes": "Y separa las decisiones en dos tipos. / *Tres reglas para decidir antes.*",
+     "despues": "Y las separa en dos: / *las que tienen vuelta atrás y las que no.* / *Tres reglas para decidir más rápido.*"
+    },
+    {
+     "antes": "Si se puede, es una puerta de ida y vuelta. / *Decide rápido.*",
+     "despues": "Si tiene vuelta atrás, / *decide rápido.*"
+    },
+    {
+     "antes": "La segunda: // *si no se puede, tómate tu tiempo.*",
+     "despues": "La segunda: // *si no tiene vuelta atrás,* / *tómate tu tiempo.*"
+    },
+    {
+     "antes": "Una puerta sin vuelta atrás / *merece calma.*",
+     "despues": "Esas decisiones, / *y solo esas, merecen calma.*"
+    }
+   ]
+  },
+  {
+   "ronda": 2,
+   "nota_lector": 8,
+   "nota": "lector nuevo; cambios de lo que no se entiende, más el corrector de lo cambiado",
+   "cambios": [
+    {
+     "antes": "Esperar al 90 % / *casi siempre sale más caro que equivocarse.*",
+     "despues": "Esperar a saberlo casi todo / *casi siempre sale más caro que equivocarse.*"
+    }
+   ]
+  }
+ ],
  "datos": {
   "fecha": "04-12-2026",
   "nota": "nombres, años y cifras comprobados con búsqueda web",
@@ -90,5 +120,10 @@
     "despues": "la mayoría de las decisiones deberían tomarse con un 70 % de la información que te gustaría tener."
    }
   ]
+ },
+ "puntuacion": {
+  "nota_juez": 6,
+  "elegido": true,
+  "fecha": "04-12-2026"
  }
 }

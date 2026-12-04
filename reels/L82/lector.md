@@ -31,3 +31,32 @@ Hacia el segundo 8-10, tras «La contó un profesor en 1974»: la historia no se
 
 ## 6. Nota
 7/10 a «lo entendería alguien que solo oye la voz».
+
+## Segunda lectura, otro lector (04-12-2026)
+
+Nota: 8/10.
+
+1. **De qué va:** un grupo puede acabar haciendo algo que nadie quería porque cada uno cree que los demás sí lo quieren (paradoja de Abilene); me llevo tres trucos para evitarlo en el trabajo: que el jefe hable el último, plantear la opción de no hacer nada y votar en secreto.
+
+2. **Frase a frase:**
+- «Un grupo entero puede acabar haciendo algo que no quería ninguno.» Se entiende y pica. El bocadillo «Por mí, bien.» encaja aunque no lo vea.
+- «Se llama paradoja de Abilene.» Entiendo que es un nombre; no sé qué es Abilene (¿una persona, un sitio?). Hasta la frase siguiente no lo uno, y ni siquiera ahí: la historia nunca dice que Abilene sea el pueblo al que fueron.
+- «Una familia de Texas hizo 85 kilómetros con calor porque cada uno creía que los demás querían ir.» ¿Ir adónde? Falta el destino. Se entiende el mecanismo, pero la historia queda coja y el nombre de la paradoja sin explicar.
+- «La contó un profesor en 1974.» ¿La historia o la paradoja? Se deduce. Aporta poco oyéndolo; un profesor anónimo no da autoridad.
+- «Tres reglas para evitarla en tu equipo.» Claro.
+- Primera regla y su porqué: perfecto.
+- «La segunda: pregunta qué pasa si no se hace.» ¿Si no se hace el qué? Oyéndolo, el sujeto se pierde; la frase siguiente lo salva a medias.
+- Tercera regla: clara y buena.
+- «Que nadie se queje no quiere decir que todos estén de acuerdo.» Buen cierre, vuelve al gancho.
+- Envío: claro y reconocible.
+
+3. **Gancho:** sí me quedo; contradice algo que creo (si nadie protesta, todos quieren). Va a quien trabaja en equipo o tiene reuniones. Cumple lo que promete.
+
+4. **Abandono:** quizá hacia el segundo 8-10, en «La contó un profesor en 1974»: es un dato muerto justo después de una historia a medias.
+
+5. **Lo que más falla:**
+- «Una familia de Texas hizo 85 kilómetros… querían ir.» No dice adónde; el nombre «Abilene» queda sin referente. Propuesta: «…hizo 85 kilómetros con calor hasta Abilene porque cada uno creía que los demás querían ir.»
+- «La contó un profesor en 1974.» Ambiguo y flojo. Propuesta: «La contó un profesor de gestión en 1974.» o quitarla.
+- «La segunda: pregunta qué pasa si no se hace.» Falta el sujeto. Propuesta: «La segunda: pregunta qué pasa si no se hace nada.»
+
+6. **Nota:** 8/10.

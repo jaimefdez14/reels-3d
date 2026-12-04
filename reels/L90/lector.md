@@ -37,3 +37,30 @@ Hacia el segundo 12-15, en «dos tipos… tres reglas»: el lío de números me 
 ## 6. Nota
 
 7/10. Se entiende casi todo solo oyéndolo; falla el arranque de la lista (dos tipos que no se nombran y tres reglas que no cuadran con ellos).
+
+## Segunda lectura, otro lector (04-12-2026)
+
+Nota: 8/10.
+
+1. **De qué va:** si esperas a tener toda la información para decidir, llegas tarde; según Bezos, decide con el 70 %, rápido si la decisión se puede deshacer y con calma solo si no.
+
+2. **Frase a frase:**
+- «Si esperas a tenerlo todo claro, ya llegas tarde.» Claro. El bocadillo «Necesito más datos» encaja.
+- «Jeff Bezos lo explicó en 2016… 70 %…» Se entiende y da autoridad. «Lo explicó» apunta a algo que aún no se ha dicho, pero la frase lo resuelve al momento.
+- «Y las separa en dos…» Se entiende (las decisiones).
+- Reglas 1 y 2: son las dos mitades de la misma idea (se deshace / no se deshace). Al oírlas parece que la segunda repite la primera; la sensación de «tres reglas» se pierde.
+- Regla 3: «con el 70 %, decide.» ¿Vale también para las que no tienen vuelta atrás, a las que acabas de decir que les dediques calma? Hay una pequeña contradicción sin resolver.
+- «Esperar al 90 %…» Se entiende, pero el 90 % sale de la nada; nadie lo ha nombrado antes.
+- «No decidir también es una decisión.» Buen cierre, aunque no vuelve de forma explícita a «llegas tarde».
+- Envío: claro y reconocible.
+
+3. **Gancho:** funciona: contradice la intuición de esperar a tenerlo claro. Va para quien le da vueltas a todo. Cumple lo que promete.
+
+4. **Abandono:** hacia el segundo 25-30, en la regla 2, porque suena a repetición de la 1.
+
+5. **Frases que fallan:**
+- «La segunda: si no tiene vuelta atrás, tómate tu tiempo.» Es la otra cara de la regla 1, no una regla nueva. Propuesta: unir 1 y 2 en una sola regla y buscar una segunda distinta, o anunciar «dos casos» en lugar de reglas.
+- «La tercera: con el 70 %, decide.» Choca con «tómate tu tiempo». Propuesta: «La tercera: aunque no tenga vuelta atrás, con el 70 %, decide.»
+- «Esperar al 90 % casi siempre sale más caro que equivocarse.» El 90 % aparece sin presentarlo. Propuesta: «Esperar a saberlo casi todo sale más caro que equivocarse.»
+
+6. **Nota:** 8/10.

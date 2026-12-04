@@ -16,7 +16,7 @@
    "pause": 0.3
   },
   {
-   "show": "Lo llamaron Proyecto Aristóteles. / *Tres reglas para conseguirlo en tu equipo.*",
+   "show": "El estudio se llamó Proyecto Aristóteles. / *Tres reglas para tenerla en tu equipo.*",
    "pause": 0.3
   },
   {
@@ -38,7 +38,7 @@
    "pause": 0.3
   },
   {
-   "show": "La tercera: // *cierra con una pregunta.*",
+   "show": "La tercera: // *cierra cada reunión con una pregunta.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
@@ -72,14 +72,30 @@
    ]
   }
  ],
- "puntuacion": {
-  "nota_juez": 8,
-  "elegido": true,
-  "fecha": "04-12-2026"
- },
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 8,
+   "cambios": [
+    {
+     "antes": "Lo llamaron Proyecto Aristóteles. / *Tres reglas para conseguirlo en tu equipo.*",
+     "despues": "El estudio se llamó Proyecto Aristóteles. / *Tres reglas para tenerla en tu equipo.*"
+    },
+    {
+     "antes": "La tercera: // *cierra con una pregunta.*",
+     "despues": "La tercera: // *cierra cada reunión con una pregunta.*"
+    }
+   ]
+  }
+ ],
  "datos": {
   "fecha": "04-12-2026",
   "nota": "nombres, años y cifras comprobados con búsqueda web",
   "cambios": []
+ },
+ "puntuacion": {
+  "nota_juez": 8,
+  "elegido": true,
+  "fecha": "04-12-2026"
  }
 }

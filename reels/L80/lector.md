@@ -31,3 +31,30 @@ Quizá hacia el segundo 30, en «abre tú y cierra tú», si no soy jefe y sient
 
 ## 6. Nota
 7/10. Se entiende casi todo solo oyendo. Fallan el envío final y la regla de las reuniones.
+
+## Segunda lectura, otro lector (04-12-2026)
+
+Nota: 7/10.
+
+1. **De qué va:** una sola persona negativa puede hundir el rendimiento de un equipo (el «efecto manzana podrida»), y hay tres reglas para frenarla: hablar con ella pronto y en privado, no dejar que marque el tono en las reuniones y, si no cambia, apartarla.
+
+2. **Frase a frase:**
+- El gancho y el nombre del efecto se entienden. El bocadillo («Esto no va a funcionar.») no hace falta para entenderlo, pero ayuda.
+- El dato de 2006 se entiende: el rendimiento baja entre un 30 y un 40 %. «Un solo miembro negativo» es algo abstracto, pero se sigue.
+- «Tres reglas para que no se contagie»: se intuye que lo que se contagia es la negatividad, pero el sujeto no aparece.
+- La primera regla: «la primera semana»… ¿de qué? ¿Desde que llega? ¿Desde que lo notas? No queda claro.
+- La segunda regla: «él» viene después de «esa persona», así que se pasa del femenino al masculino. «Habla tú el primero y el último» da por hecho que yo dirijo las reuniones. Ahí me doy cuenta de que el vídeo va dirigido al jefe, aunque el gancho no lo dice.
+- La tercera regla: «sepáralo. Otro proyecto u otro equipo». Esto solo lo puede hacer un jefe.
+- El cierre retoma bien el gancho. El envío, en cambio, va a «ese compañero que aguanta», que es un igual: no puede cambiar a nadie de equipo ni lleva las reuniones. Choca con las tres reglas.
+
+3. **Gancho:** engancha, porque la cifra y la idea son claras. No se sabe a quién va dirigido hasta la segunda regla. El vídeo cumple lo que promete.
+
+4. **Abandono:** hacia el segundo 30, en «habla tú el primero y el último», si no soy jefe.
+
+5. **Frases que fallan:**
+- «Habla con esa persona en privado la primera semana»: falta el referente temporal. Propuesta: «en cuanto lo notes, no al cabo de un año».
+- «que no sea él quien marque el tono»: «él» después de «esa persona». Propuesta: «que no sea esa persona quien marque el tono».
+- «Mándaselo a ese compañero que aguanta a alguien que lo amarga todo»: las reglas son para quien manda. Propuesta: «Mándaselo a quien dirige un equipo con alguien que lo amarga todo».
+- «Tres reglas para que no se contagie»: el sujeto está implícito. Propuesta: «Tres reglas para que no contagie al resto».
+
+6. **Nota:** 7/10.

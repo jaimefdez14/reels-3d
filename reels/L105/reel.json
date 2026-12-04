@@ -16,7 +16,7 @@
    "pause": 0.3
   },
   {
-   "show": "Una pequeña ventaja al principio / *se hace enorme con los años.* / *Tres reglas para entrar en esa rueda.*",
+   "show": "Una pequeña ventaja al principio / *se hace enorme con los años.* / *Tres reglas para que esa ventaja juegue a tu favor.*",
    "pause": 0.3
   },
   {
@@ -68,14 +68,26 @@
    ]
   }
  ],
- "puntuacion": {
-  "nota_juez": 7,
-  "elegido": true,
-  "fecha": "04-12-2026"
- },
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 8,
+   "cambios": [
+    {
+     "antes": "*Tres reglas para entrar en esa rueda.*",
+     "despues": "*Tres reglas para que esa ventaja juegue a tu favor.*"
+    }
+   ]
+  }
+ ],
  "datos": {
   "fecha": "04-12-2026",
   "nota": "nombres, años y cifras comprobados con búsqueda web",
   "cambios": []
+ },
+ "puntuacion": {
+  "nota_juez": 7,
+  "elegido": true,
+  "fecha": "04-12-2026"
  }
 }

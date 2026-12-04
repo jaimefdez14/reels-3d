@@ -31,3 +31,30 @@ Hacia el segundo 12-15, en «Acertaron tres de 120»: si no entiendo por qué fa
 
 ## 6. Nota
 7/10. Se entiende casi todo solo oyéndolo; el experimento, que es lo que da autoridad, queda sin su explicación.
+
+## Segunda lectura, otro lector (04-12-2026)
+
+Nota: 8/10.
+
+**1. De qué va.** Cuanto más dominas algo, peor lo explicas porque olvidas lo que el otro no sabe (la maldición del conocimiento); me llevo tres trucos: empezar por un ejemplo, quitar siglas y pedir que me lo repitan con sus palabras.
+
+**2. Frase a frase.**
+- Gancho: claro, contradice lo que creo. El bocadillo «Pero si es facilísimo» no lo oigo, pero no me hace falta.
+- «Se llama maldición del conocimiento»: entendido; el nombre se queda.
+- Stanford: entiendo el juego (unos tamborilean, otros adivinan). **Me pierdo en «Creían que adivinarían la mitad»**: ¿quién creía? Oyéndolo de corrido parece que los mismos que tamborileaban iban a adivinar. Y «Adivinaron tres de 120»: ¿quiénes, los oyentes? Lo deduzco con un segundo de retraso.
+- «Ellos oían la melodía…; los demás, solo golpes»: aquí se aclara todo, pero llega tarde; «ellos» depende de la frase de antes.
+- Salto: del experimento paso a «Tres reglas para explicar mejor» sin un «por eso»; funciona, pero falta el puente.
+- Las tres reglas: claras, cortas, aplicables. «Con sus palabras» suelto se entiende.
+- Cierre: vuelve al gancho. El envío al «jefe que lo explica todo una sola vez» se entiende, aunque apunta más a la paciencia que a la maldición del conocimiento.
+
+**3. Gancho.** Me quedo: afirmación que contradice. Va a cualquiera que explica cosas en el trabajo. Cumple lo que promete.
+
+**4. Abandono.** Hacia el segundo 10-12, si el lío de «creían / adivinaron» me hace perder el hilo del experimento; si lo paso, llego al final.
+
+**5. Frases que más fallan.**
+1. «Creían que adivinarían la mitad.» Sujeto ambiguo. Propuesta: «Los que tamborileaban creían que los otros acertarían la mitad.»
+2. «Adivinaron tres de 120.» Falta quién. Propuesta: «Acertaron tres de 120.» (con el sujeto ya fijado en la anterior).
+3. «Tres reglas para explicar mejor.» Salto sin causa. Propuesta: «Por eso, tres reglas para explicar mejor.»
+4. «Mándaselo a ese jefe que lo explica todo una sola vez.» Encaja a medias con la idea. Propuesta: «Mándaselo a ese jefe que dice "si es facilísimo".»
+
+**6. Nota:** 8/10 a «lo entendería alguien que solo oye la voz».
