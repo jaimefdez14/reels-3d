@@ -12,7 +12,7 @@
    "bocadillo": "Necesito más datos."
   },
   {
-   "show": "Jeff Bezos lo explicó en 2016: / *la mayoría de las decisiones* / *se toman con un 70 % de la información.*",
+   "show": "Jeff Bezos lo explicó en 2016: / *la mayoría de las decisiones deberían tomarse* / *con un 70 % de la información que te gustaría tener.*",
    "pause": 0.3
   },
   {
@@ -25,7 +25,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Si se puede, es una puerta de dos sentidos. / *Decide rápido.*",
+   "show": "Si se puede, es una puerta de ida y vuelta. / *Decide rápido.*",
    "pause": 0.3
   },
   {
@@ -34,7 +34,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Una puerta de un solo sentido / *merece calma.*",
+   "show": "Una puerta sin vuelta atrás / *merece calma.*",
    "pause": 0.3
   },
   {
@@ -55,10 +55,40 @@
    "pause": 0.3
   }
  ],
- "texto_publicacion": "Si esperas a tenerlo todo claro, ya llegas tarde. Jeff Bezos lo explicó en 2016: la mayoría de las decisiones se toman con un 70 % de la información. Tres reglas para decidir antes.\n\n#decisiones #trabajo #liderazgo #negocios",
+ "texto_publicacion": "Si esperas a tenerlo todo claro, ya llegas tarde. Jeff Bezos lo explicó en 2016: la mayoría de las decisiones deberían tomarse con un 70 % de la información que te gustaría tener. Tres reglas para decidir antes.\n\n#decisiones #trabajo #liderazgo #negocios",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": [
+    {
+     "antes": "Si se puede, es una puerta de dos sentidos. / *Decide rápido.*",
+     "despues": "Si se puede, es una puerta de ida y vuelta. / *Decide rápido.*"
+    },
+    {
+     "antes": "Una puerta de un solo sentido / *merece calma.*",
+     "despues": "Una puerta sin vuelta atrás / *merece calma.*"
+    }
+   ]
+  }
+ ],
  "puntuacion": {
   "nota_juez": 6,
   "elegido": true,
   "fecha": "04-12-2026"
+ },
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": [
+   {
+    "antes": "Jeff Bezos lo explicó en 2016: / *la mayoría de las decisiones* / *se toman con un 70 % de la información.*",
+    "despues": "Jeff Bezos lo explicó en 2016: / *la mayoría de las decisiones deberían tomarse* / *con un 70 % de la información que te gustaría tener.*"
+   },
+   {
+    "antes": "la mayoría de las decisiones se toman con un 70 % de la información.",
+    "despues": "la mayoría de las decisiones deberían tomarse con un 70 % de la información que te gustaría tener."
+   }
+  ]
  }
 }

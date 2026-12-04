@@ -12,7 +12,7 @@
    "bocadillo": "Total, ya está así."
   },
   {
-   "show": "Se llama teoría de las ventanas rotas. / *La propusieron dos criminólogos en 1982:* / *el desorden pequeño invita al grande.*",
+   "show": "Se llama teoría de las ventanas rotas. / *La propusieron un politólogo y un criminólogo en 1982:* / *el desorden pequeño invita al grande.*",
    "pause": 0.3
   },
   {
@@ -25,7 +25,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Un plazo que se salta / *y nadie dice nada es una ventana rota.*",
+   "show": "Un plazo que alguien se salta sin que nadie diga nada / *es una ventana rota.*",
    "pause": 0.3
   },
   {
@@ -56,9 +56,31 @@
   }
  ],
  "texto_publicacion": "Una ventana rota sin arreglar acaba llenando la calle de cristales. Se llama teoría de las ventanas rotas. Tres reglas para que no empiece en tu equipo.\n\n#trabajo #liderazgo #equipo #organizacion",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": [
+    {
+     "antes": "Un plazo que se salta / *y nadie dice nada es una ventana rota.*",
+     "despues": "Un plazo que alguien se salta sin que nadie diga nada / *es una ventana rota.*"
+    }
+   ]
+  }
+ ],
  "puntuacion": {
   "nota_juez": 7,
   "elegido": true,
   "fecha": "04-12-2026"
+ },
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": [
+   {
+    "antes": "*La propusieron dos criminólogos en 1982:*",
+    "despues": "*La propusieron un politólogo y un criminólogo en 1982:*"
+   }
+  ]
  }
 }

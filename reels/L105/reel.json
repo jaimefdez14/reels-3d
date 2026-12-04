@@ -43,7 +43,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Una victoria pide otra. / *Dos seguidas ya son una fama.*",
+   "show": "Una victoria pide otra. / *Dos seguidas ya te dan fama.*",
    "pause": 0.3
   },
   {
@@ -56,9 +56,26 @@
   }
  ],
  "texto_publicacion": "Al que ya destaca le llegan cada vez más oportunidades. Se llama efecto Mateo. Tres reglas para entrar en esa rueda.\n\n#trabajo #carrera #crecimientopersonal #liderazgo",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": [
+    {
+     "antes": "Una victoria pide otra. / *Dos seguidas ya son una fama.*",
+     "despues": "Una victoria pide otra. / *Dos seguidas ya te dan fama.*"
+    }
+   ]
+  }
+ ],
  "puntuacion": {
   "nota_juez": 7,
   "elegido": true,
   "fecha": "04-12-2026"
+ },
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": []
  }
 }

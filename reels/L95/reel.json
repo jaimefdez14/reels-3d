@@ -12,7 +12,7 @@
    "bocadillo": "Lo he hecho yo."
   },
   {
-   "show": "Se llama efecto IKEA. / *En un experimento de 2011,* / *la gente pagaba más por las cajas que había montado ella.*",
+   "show": "Se llama efecto IKEA. / *En un experimento publicado en 2012,* / *la gente pagaba más por las cajas que había montado ella.*",
    "pause": 0.3
   },
   {
@@ -56,9 +56,26 @@
   }
  ],
  "texto_publicacion": "Valoras más lo que has hecho tú, aunque esté peor hecho. Se llama efecto IKEA. Tres reglas para usarlo a tu favor.\n\n#psicologia #trabajo #equipo #liderazgo",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": []
+  }
+ ],
  "puntuacion": {
   "nota_juez": 6,
   "elegido": true,
   "fecha": "04-12-2026"
+ },
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": [
+   {
+    "antes": "*En un experimento de 2011,*",
+    "despues": "*En un experimento publicado en 2012,*"
+   }
+  ]
  }
 }

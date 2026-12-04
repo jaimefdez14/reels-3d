@@ -12,11 +12,11 @@
    "bocadillo": "Lo necesito ya."
   },
   {
-   "show": "Se llama ley de Yerkes-Dodson, / *por los dos psicólogos* / *que lo midieron en 1908.*",
+   "show": "Se llama ley de Yerkes-Dodson. / *Dos psicólogos lo vieron en 1908 con ratones:* / *con algo de presión aprendían mejor;* / *con demasiada, peor.*",
    "pause": 0.3
   },
   {
-   "show": "El rendimiento sube con la presión, / *hasta que pasa de un punto y se hunde.* / *Tres reglas para quedarte en ese punto.*",
+   "show": "El rendimiento sube con la presión, / *hasta que esta pasa de cierto punto* / *y entonces se hunde.* / *Tres reglas para quedarte en ese punto.*",
    "pause": 0.3
   },
   {
@@ -55,10 +55,40 @@
    "pause": 0.3
   }
  ],
- "texto_publicacion": "Un poco de presión te hace rendir más. Demasiada, te bloquea. Se llama ley de Yerkes-Dodson y se midió en 1908. Tres reglas para quedarte en el punto justo.\n\n#trabajo #productividad #psicologia #estres",
+ "texto_publicacion": "Un poco de presión te hace rendir más. Demasiada, te bloquea. Se llama ley de Yerkes-Dodson y se vio por primera vez en 1908, con ratones. Tres reglas para quedarte en el punto justo.\n\n#trabajo #productividad #psicologia #estres",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": [
+    {
+     "antes": "*por los dos psicólogos* / *que lo midieron en 1908.*",
+     "despues": "*por los dos psicólogos* / *que la formularon en 1908.*"
+    },
+    {
+     "antes": "El rendimiento sube con la presión, / *hasta que pasa de un punto y se hunde.*",
+     "despues": "El rendimiento sube con la presión, / *hasta que esta pasa de cierto punto* / *y entonces se hunde.*"
+    }
+   ]
+  }
+ ],
  "puntuacion": {
   "nota_juez": 7,
   "elegido": true,
   "fecha": "04-12-2026"
+ },
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": [
+   {
+    "antes": "Se llama ley de Yerkes-Dodson, / *por los dos psicólogos* / *que la formularon en 1908.*",
+    "despues": "Se llama ley de Yerkes-Dodson. / *Dos psicólogos lo vieron en 1908 con ratones:* / *con algo de presión aprendían mejor;* / *con demasiada, peor.*"
+   },
+   {
+    "antes": "Se llama ley de Yerkes-Dodson y se midió en 1908.",
+    "despues": "Se llama ley de Yerkes-Dodson y se vio por primera vez en 1908, con ratones."
+   }
+  ]
  }
 }

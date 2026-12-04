@@ -43,7 +43,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Un papel en blanco / *se atreve a decir lo que nadie dice en voz alta.*",
+   "show": "En un papel sin nombre, la gente se atreve / *a decir lo que no dice en voz alta.*",
    "pause": 0.3
   },
   {
@@ -56,9 +56,26 @@
   }
  ],
  "texto_publicacion": "Un grupo entero puede acabar haciendo algo que no quería ninguno. Se llama paradoja de Abilene y la contó un profesor en 1974. Tres reglas para evitarla en tu equipo.\n\n#trabajo #reuniones #equipo #liderazgo",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": [
+    {
+     "antes": "Un papel en blanco / *se atreve a decir lo que nadie dice en voz alta.*",
+     "despues": "En un papel sin nombre, la gente se atreve / *a decir lo que no dice en voz alta.*"
+    }
+   ]
+  }
+ ],
  "puntuacion": {
   "nota_juez": 7,
   "elegido": true,
   "fecha": "04-12-2026"
+ },
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": []
  }
 }

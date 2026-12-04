@@ -20,7 +20,7 @@
    "pause": 0.3
   },
   {
-   "show": "La primera: // *el jefe reconoce sus errores primero.*",
+   "show": "La primera: // *el jefe es el primero* / *en reconocer sus errores.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
@@ -51,14 +51,35 @@
    "pause": 0.3
   },
   {
-   "show": "Mándaselo a ese jefe / *con el que nadie se atreve a decir nada.*",
+   "show": "Mándaselo a ese jefe / *al que nadie se atreve a decirle nada.*",
    "pause": 0.3
   }
  ],
  "texto_publicacion": "Google estudió 180 equipos y lo que más importaba no era el talento: era poder equivocarte sin miedo a quedar mal. Lo llamaron Proyecto Aristóteles. Tres reglas para conseguirlo en tu equipo.\n\n#trabajo #equipo #liderazgo #empresa",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": [
+    {
+     "antes": "La primera: // *el jefe reconoce sus errores primero.*",
+     "despues": "La primera: // *el jefe es el primero* / *en reconocer sus errores.*"
+    },
+    {
+     "antes": "Mándaselo a ese jefe / *con el que nadie se atreve a decir nada.*",
+     "despues": "Mándaselo a ese jefe / *al que nadie se atreve a decirle nada.*"
+    }
+   ]
+  }
+ ],
  "puntuacion": {
   "nota_juez": 8,
   "elegido": true,
   "fecha": "04-12-2026"
+ },
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": []
  }
 }

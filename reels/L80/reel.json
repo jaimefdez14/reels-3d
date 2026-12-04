@@ -56,9 +56,21 @@
   }
  ],
  "texto_publicacion": "Una sola persona negativa puede hundir a todo un equipo. En un experimento de 2006, un solo miembro negativo bajó el rendimiento entre un 30 y un 40 %. Tres reglas para que no se contagie.\n\n#trabajo #equipo #liderazgo #psicologia",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": []
+  }
+ ],
  "puntuacion": {
   "nota_juez": 8,
   "elegido": true,
   "fecha": "04-12-2026"
+ },
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": []
  }
 }

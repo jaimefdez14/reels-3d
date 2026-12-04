@@ -16,7 +16,7 @@
    "pause": 0.3
   },
   {
-   "show": "Tres preguntas para hacértelas cada año.",
+   "show": "Tres preguntas para hacerte cada año.",
    "pause": 0.3
   },
   {
@@ -34,7 +34,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Si es nada, / *estás perdiendo tiempo, no solo sueldo.*",
+   "show": "Si no has aprendido nada, / *estás perdiendo tiempo, no solo sueldo.*",
    "pause": 0.3
   },
   {
@@ -43,7 +43,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Pregunta en dos entrevistas. / *El dato cambia la conversación.*",
+   "show": "Pregunta en dos entrevistas. / *Con esa cifra, la conversación es otra.*",
    "pause": 0.3
   },
   {
@@ -56,9 +56,34 @@
   }
  ],
  "texto_publicacion": "Te quedas en un trabajo solo porque cambiar da pereza. Se llama sesgo del statu quo. Tres preguntas para hacértelas cada año.\n\n#trabajo #carrera #decisiones #crecimientopersonal",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": [
+    {
+     "antes": "Tres preguntas para hacértelas cada año.",
+     "despues": "Tres preguntas para hacerte cada año."
+    },
+    {
+     "antes": "Si es nada, / *estás perdiendo tiempo, no solo sueldo.*",
+     "despues": "Si no has aprendido nada, / *estás perdiendo tiempo, no solo sueldo.*"
+    },
+    {
+     "antes": "Pregunta en dos entrevistas. / *El dato cambia la conversación.*",
+     "despues": "Pregunta en dos entrevistas. / *Con esa cifra, la conversación es otra.*"
+    }
+   ]
+  }
+ ],
  "puntuacion": {
   "nota_juez": 7,
   "elegido": true,
   "fecha": "04-12-2026"
+ },
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": []
  }
 }

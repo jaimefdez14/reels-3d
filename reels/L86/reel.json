@@ -16,7 +16,7 @@
    "pause": 0.3
   },
   {
-   "show": "Creían que se acertaría la mitad. / *Se acertaron tres de 120.* / *Tres reglas para explicar mejor.*",
+   "show": "Creían que los oyentes acertarían la mitad. / *Acertaron tres de 120.* / *Tres reglas para explicar mejor.*",
    "pause": 0.3
   },
   {
@@ -34,7 +34,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Lo que para ti es evidente / *para el otro es una palabra que no conoce.*",
+   "show": "Una sigla que para ti es evidente, / *para el otro es una palabra que no conoce.*",
    "pause": 0.3
   },
   {
@@ -56,9 +56,30 @@
   }
  ],
  "texto_publicacion": "Cuanto mejor sabes algo, peor lo explicas. Se llama maldición del conocimiento y se midió en Stanford con canciones tamborileadas. Tres reglas para explicar mejor.\n\n#trabajo #comunicacion #liderazgo #psicologia",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": [
+    {
+     "antes": "Creían que se acertaría la mitad. / *Se acertaron tres de 120.* / *Tres reglas para explicar mejor.*",
+     "despues": "Creían que los oyentes acertarían la mitad. / *Acertaron tres de 120.* / *Tres reglas para explicar mejor.*"
+    },
+    {
+     "antes": "Lo que para ti es evidente / *para el otro es una palabra que no conoce.*",
+     "despues": "Una sigla que para ti es evidente, / *para el otro es una palabra que no conoce.*"
+    }
+   ]
+  }
+ ],
  "puntuacion": {
   "nota_juez": 8,
   "elegido": true,
   "fecha": "04-12-2026"
+ },
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": []
  }
 }
