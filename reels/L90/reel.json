@@ -1,0 +1,64 @@
+{
+ "id": "L90",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "Las puertas de un sentido",
+ "tema": "Trabajo",
+ "idea": "L90, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Llevas semanas sin decidir algo porque te falta información.",
+ "lines": [
+  {
+   "show": "Si esperas a tenerlo todo claro, / *ya llegas tarde.*",
+   "pause": 0.45,
+   "bocadillo": "Necesito más datos."
+  },
+  {
+   "show": "Jeff Bezos lo explicó en 2016: / *la mayoría de las decisiones* / *se toman con un 70 % de la información.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Y separa las decisiones en dos tipos. / *Tres reglas para decidir antes.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *¿se puede deshacer?*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si se puede, es una puerta de dos sentidos. / *Decide rápido.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *si no se puede, tómate tu tiempo.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Una puerta de un solo sentido / *merece calma.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *con el 70 %, decide.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Esperar al 90 % / *casi siempre sale más caro que equivocarse.*",
+   "pause": 0.3
+  },
+  {
+   "show": "No decidir / *también es una decisión.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que lleva un mes sin decidir nada.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Si esperas a tenerlo todo claro, ya llegas tarde. Jeff Bezos lo explicó en 2016: la mayoría de las decisiones se toman con un 70 % de la información. Tres reglas para decidir antes.\n\n#decisiones #trabajo #liderazgo #negocios",
+ "puntuacion": {
+  "nota_juez": 6,
+  "elegido": true,
+  "fecha": "04-12-2026"
+ }
+}

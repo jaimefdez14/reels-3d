@@ -1,0 +1,68 @@
+{
+ "id": "L79",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El efecto Golem",
+ "tema": "Trabajo",
+ "idea": "L79, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Tu jefe da por hecho que no vales y nunca te encarga nada importante.",
+ "lines": [
+  {
+   "show": "Si tu jefe no espera nada de ti, / *acabas rindiendo menos.*",
+   "pause": 0.45,
+   "bocadillo": "A este, lo fácil."
+  },
+  {
+   "show": "Se llama efecto Golem, / *lo contrario del efecto Pigmalión:* / *las expectativas bajas empeoran el trabajo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Lo describieron tres investigadores en 1982 / *estudiando a profesores y alumnos.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres reglas si te pasa a ti.",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *pide un encargo concreto.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Con fecha y con un resultado / *que se pueda comprobar.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *enseña resultados, no esfuerzo.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Las horas no se ven. / *Un trabajo terminado, sí.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *pregunta qué haría falta.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "¿Qué tendría que pasar / *para que me dieras algo más importante?*",
+   "pause": 0.3
+  },
+  {
+   "show": "Nadie rinde más / *de lo que le dejan rendir.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese compañero / *al que nunca le dan nada importante.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Si tu jefe no espera nada de ti, acabas rindiendo menos. Se llama efecto Golem, lo contrario del efecto Pigmalión. Tres reglas si te pasa a ti.\n\n#trabajo #liderazgo #psicologia #carrera",
+ "puntuacion": {
+  "nota_juez": 6,
+  "elegido": false,
+  "fecha": "04-12-2026"
+ }
+}

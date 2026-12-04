@@ -1,0 +1,68 @@
+{
+ "id": "L87",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El efecto cobra",
+ "tema": "Negocio",
+ "idea": "L87, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Pones un incentivo para arreglar algo y la gente encuentra la forma de cobrarlo sin arreglar nada.",
+ "lines": [
+  {
+   "show": "Pagar por resolver un problema / *puede hacerlo más grande.*",
+   "pause": 0.45,
+   "bocadillo": "Pagamos por cada cobra."
+  },
+  {
+   "show": "Se cuenta que en Delhi, / el gobierno británico pagaba por cada cobra muerta. / *Y la gente empezó a criar cobras.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Cuando dejaron de pagar, / *las soltaron.* / *Se llama efecto cobra.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres preguntas antes de poner un incentivo.",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *¿cómo se podría hacer trampa?*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si a ti se te ocurre, / *a alguien también.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *¿premia el resultado o el número?*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Paga por el problema resuelto, / *no por las cobras.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *¿qué pasará cuando lo quites?*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Revísalo a los tres meses / *y mira qué ha cambiado de verdad.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La gente hace lo que le pagas, / *no lo que querías que hiciera.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese jefe / *que acaba de poner un nuevo objetivo con premio.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Pagar por resolver un problema puede hacerlo más grande. Se llama efecto cobra. Tres preguntas antes de poner un incentivo.\n\n#negocios #liderazgo #trabajo #empresa",
+ "puntuacion": {
+  "nota_juez": 5,
+  "elegido": false,
+  "fecha": "04-12-2026"
+ }
+}

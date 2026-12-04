@@ -1,0 +1,64 @@
+{
+ "id": "L103",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La navaja de Ockham",
+ "tema": "Trabajo",
+ "idea": "L103, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Ante un problema montas una teoría complicada y la causa era una tontería.",
+ "lines": [
+  {
+   "show": "Ante un problema, / *la explicación más sencilla suele ser la buena.*",
+   "pause": 0.45,
+   "bocadillo": "Esto es un fallo del sistema."
+  },
+  {
+   "show": "Se llama navaja de Ockham, / *por un fraile inglés del siglo XIV.* / *Corta todo lo que sobra.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres preguntas antes de complicarte.",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *¿qué ha cambiado?*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si ayer funcionaba y hoy no, / *empieza por lo último que se tocó.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *¿cuál es la causa más simple?*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Mira si está enchufado / *antes de llamar al técnico.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *¿puedes comprobarlo en cinco minutos?*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Descarta primero / *lo que se comprueba rápido.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Lo complicado impresiona. / *Lo simple suele ser lo cierto.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que convierte cualquier fallo en un drama.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Ante un problema, la explicación más sencilla suele ser la buena. Se llama navaja de Ockham. Tres preguntas antes de complicarte.\n\n#trabajo #decisiones #productividad #pensamiento",
+ "puntuacion": {
+  "nota_juez": 5,
+  "elegido": false,
+  "fecha": "04-12-2026"
+ }
+}

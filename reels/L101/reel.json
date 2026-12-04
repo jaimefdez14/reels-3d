@@ -1,0 +1,64 @@
+{
+ "id": "L101",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La primera oferta",
+ "tema": "Trabajo",
+ "idea": "L101, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "En la entrevista te preguntan cuánto quieres cobrar y esperas a que digan ellos.",
+ "lines": [
+  {
+   "show": "En una negociación, / *el primero que dice una cifra* / *suele salir ganando.*",
+   "pause": 0.45,
+   "bocadillo": "¿Cuánto pedías?"
+  },
+  {
+   "show": "Lo midieron en 2001 / *dos investigadores con negociaciones simuladas:* / *la primera cifra hace de ancla.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Todo lo que viene después / *se negocia alrededor de ella.* / *Tres reglas para tu próxima negociación.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *di tú la cifra.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si sabes lo que vale, / *no esperes a que la digan ellos.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *empieza un poco por encima.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Lo justo, más un margen / *que te puedas permitir ceder.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *explica de dónde sale.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Una cifra con motivo / *se discute menos que una cifra suelta.*",
+   "pause": 0.3
+  },
+  {
+   "show": "El que calla / *negocia con la cifra del otro.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese amigo / *que tiene una entrevista esta semana.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "En una negociación, el primero que dice una cifra suele salir ganando: la primera cifra hace de ancla. Tres reglas para tu próxima negociación.\n\n#trabajo #negociacion #sueldo #carrera",
+ "puntuacion": {
+  "nota_juez": 5,
+  "elegido": false,
+  "fecha": "04-12-2026"
+ }
+}

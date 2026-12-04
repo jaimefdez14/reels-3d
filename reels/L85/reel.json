@@ -1,0 +1,64 @@
+{
+ "id": "L85",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El número de Dunbar",
+ "tema": "Crecimiento",
+ "idea": "L85, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Tienes cientos de contactos y no sabrías a quién llamar si necesitaras algo.",
+ "lines": [
+  {
+   "show": "Puedes tener mil contactos, / *pero solo mantienes unos 150.*",
+   "pause": 0.45,
+   "bocadillo": "Tengo 800 contactos."
+  },
+  {
+   "show": "Se llama número de Dunbar, / *por el antropólogo que lo calculó en los años noventa.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Y dentro de esos 150, / *solo unos cinco son de verdad cercanos.* / *Tres reglas para cuidarlos.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *haz la lista de tus cinco.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Los que llamarías / *si te quedaras sin trabajo mañana.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *a esos, una llamada al mes.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Sin pedir nada. / *Solo para saber cómo están.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *ayuda antes de necesitar ayuda.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "El que solo aparece para pedir / *acaba sin nadie a quien pedir.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tener muchos contactos / *no es tener a quién llamar.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese amigo / *que solo te escribe cuando necesita algo.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Puedes tener mil contactos, pero solo mantienes unos 150. Se llama número de Dunbar. Tres reglas para cuidar a los que importan.\n\n#relaciones #crecimientopersonal #trabajo #carrera",
+ "puntuacion": {
+  "nota_juez": 4,
+  "elegido": false,
+  "fecha": "04-12-2026"
+ }
+}
