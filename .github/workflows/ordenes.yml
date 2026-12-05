@@ -30,6 +30,8 @@ jobs:
       - if: steps.o.outputs.accion == 'previa'
         env: { ID: '${{ steps.o.outputs.id }}' }
         run: python herramientas/pipeline.py previa "$ID"
+      - if: always() && steps.o.outputs.accion == 'final'
+        run: python3 herramientas/metricas.py --eleven || true
       - if: always() && steps.o.outputs.accion != ''
         run: python3 herramientas/pipeline.py panel
       - if: always() && steps.o.outputs.accion != ''

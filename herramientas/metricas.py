@@ -2,6 +2,7 @@
 
 python3 herramientas/metricas.py            # lee la API de Meta (META_PAGE_TOKEN_3D) y actualiza docs/metricas.json
 python3 herramientas/metricas.py --semilla  # sin API: crea docs/metricas.json con la tabla de docs/METRICAS-2026-11-24.md
+python3 herramientas/metricas.py --eleven   # créditos de ElevenLabs (ELEVENLABS_API_KEY) → docs/eleven.json
 
 Por reel publicado (publicados.jsonl → media_id): vistas, alcance, me gusta, comentarios, guardados, compartidos,
 interacciones, tiempo medio visto y tiempo total. Por cuenta: seguidores y, si la API los da, seguidores nuevos por día.
@@ -144,5 +145,33 @@ def medir():
     guardar(d, 'API de Meta')
 
 
+def eleven():
+    """Caracteres usados y restantes del plan de ElevenLabs. La clave no sale de Actions: el panel solo lee el resultado."""
+    out = os.path.join(ROOT, 'docs', 'eleven.json'); key = os.environ.get('ELEVENLABS_API_KEY')
+    d = {'consultado': ahora()}
+    if not key: d['error'] = 'falta el secreto ELEVENLABS_API_KEY'
+    else:
+        req = urllib.request.Request('https://api.elevenlabs.io/v1/user/subscription', headers={'xi-api-key': key})
+        try:
+            s = json.load(urllib.request.urlopen(req, timeout=30))
+            usados, limite = s.get('character_count'), s.get('character_limit')
+            reset = s.get('next_character_count_reset_unix')
+            d.update(plan=s.get('tier'), estado=s.get('status'), usados=usados, limite=limite,
+                     restantes=None if usados is None or limite is None else max(0, limite - usados),
+                     renueva=dt.datetime.fromtimestamp(reset, TZ).isoformat(timespec='minutes') if reset else None,
+                     extra=s.get('can_extend_character_limit'))
+        except urllib.error.HTTPError as e:
+            d['error'] = f'ElevenLabs {e.code}: ' + ('la clave no tiene el permiso «User: read» (elevenlabs.io → Developers → API Keys → editar la clave)' if e.code in (401, 403) else e.read().decode(errors='replace')[:200])
+        except Exception as e: d['error'] = str(e)[:200]
+    previo = json.load(open(out)) if os.path.exists(out) else {}
+    serie = [x for x in previo.get('serie', []) if x['t'][:10] != d['consultado'][:10]]
+    if d.get('restantes') is not None: serie.append({'t': d['consultado'], 'usados': d['usados'], 'restantes': d['restantes']})
+    d['serie'] = serie[-90:]
+    if 'error' in d and previo.get('restantes') is not None:  # se conserva el último dato bueno
+        d = {**{k: v for k, v in previo.items() if k != 'error'}, 'error': d['error'], 'consultado_error': d['consultado'], 'serie': d['serie']}
+    json.dump(d, open(out, 'w'), ensure_ascii=False, indent=1)
+    print('docs/eleven.json:', d.get('restantes'), 'restantes de', d.get('limite'), d.get('error', ''))
+
+
 if __name__ == '__main__':
-    semilla() if '--semilla' in sys.argv else medir()
+    eleven() if '--eleven' in sys.argv else semilla() if '--semilla' in sys.argv else medir()

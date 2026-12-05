@@ -397,7 +397,7 @@ def panel_json(rs, cola):
                   'texto': pie(g), 'guion': [L.get('show', '') for L in g.get('lines', [])], 'idea': g.get('idea', ''),
                   'cambios': s.get('cambios', [])[-3:], 'historial': s.get('historial', [])[-6:], 'ig': s.get('ig'),
                   'aprobado_en': s.get('aprobado_en'), 'errores': s.get('errores', [])[-2:], 'duracion': _dur(r),
-                  'texto_publicado': PUB.get(r, {}).get('texto'),
+                  'texto_publicado': PUB.get(r, {}).get('texto'), 'poster': poster(r),
                   'video_publicado': f'https://raw.githubusercontent.com/{REPO}/main/publicados/{r}.mp4'
                   if os.path.exists(os.path.join(ROOT, 'publicados', f'{r}.mp4')) else None})
     publicadas = {s.get('ig', {}).get('franja') for s in rs.values()}
@@ -407,6 +407,15 @@ def panel_json(rs, cola):
          'ideas': ideas(), 'gasto_mes': {'mes': mes, 'caracteres': gasto},
          'frenos': {'max_en_curso': CFG['max_en_curso'], 'colchon_aprobados': CFG['colchon_aprobados']}}
     json.dump(d, open(os.path.join(ROOT, 'docs', 'panel.json'), 'w'), ensure_ascii=False, indent=1)
+
+
+def poster(r):
+    """Miniatura del vídeo publicado (publicados/poster/ID.jpg) para el panel; se hace una vez, si hay ffmpeg."""
+    mp4 = os.path.join(ROOT, 'publicados', f'{r}.mp4'); jpg = os.path.join(ROOT, 'publicados', 'poster', f'{r}.jpg')
+    if not os.path.exists(jpg) and os.path.exists(mp4) and shutil.which('ffmpeg'):
+        os.makedirs(os.path.dirname(jpg), exist_ok=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '1.2', '-i', mp4, '-frames:v', '1', '-vf', 'scale=270:-2', '-q:v', '5', jpg], check=False)
+    return f'https://raw.githubusercontent.com/{REPO}/main/publicados/poster/{r}.jpg' if os.path.exists(jpg) else None
 
 
 def _dur(r):

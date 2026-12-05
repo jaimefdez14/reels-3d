@@ -81,6 +81,8 @@ tarjetas de lo que funciona y lo que conviene evitar; cada una dice con cuántos
 (cadena, ideas, actividad y acciones: publicar ya, rehacer previas, medir).
 Las métricas salen de `herramientas/metricas.py` → `docs/metricas.json` (workflow `metricas.yml`, cada día a las
 08:40 de Madrid o con «Medir»).
+Los créditos de ElevenLabs que quedan salen de `metricas.py --eleven` → `docs/eleven.json` (misma pasada de las 08:40,
+«Consultar ahora» en el panel y tras cada voz de pago). La clave necesita el permiso «User: read».
 
 ## Archivos
 

@@ -3,279 +3,373 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Panel fase.zer0</title>
+<meta name="theme-color" content="#0d0d0e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>fase.zer0 · panel</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='8' fill='%23ffd21f'/%3E%3Ccircle cx='15' cy='8.5' r='3.6' fill='%23151514'/%3E%3Cpath d='M15 12.5v8.5M15 21l-4 5M15 21l4 5M9.5 15.5h11' stroke='%23151514' stroke-width='2.4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-/* Panel de una cuenta de reels: arriba lo que espera una decisión de Jaime (con el vídeo), luego el calendario de
-   franjas, la cadena por estados, ideas, publicados y la actividad de los workflows. Negro + amarillo del muñeco. */
+/* Panel de @fase.zer0. Negro + amarillo del muñeco. Cinco vistas: Hoy, Vídeos, Datos, Insights, Cadena.
+   Lee docs/panel.json (estado de la cadena), docs/metricas.json (Instagram) y docs/eleven.json (créditos de voz). */
 :root{
-  --bg:#f5f4ef; --surface:#ffffff; --surface-2:#ecebe4; --line:#dcdad1;
-  --fg:#151514; --muted:#6b6960; --accent:#ffd21f; --accent-ink:#151514; --accent-text:#8a6d00;
-  --ok:#1f8a3b; --warn:#b06a00; --bad:#c9353a; --info:#2f64c9;
+  --bg:#f4f3ee; --surface:#ffffff; --surface-2:#eceae3; --line:#dedbd2; --line-2:#cfccc2;
+  --fg:#151514; --muted:#6b6960; --accent:#ffd21f; --accent-ink:#151514; --accent-text:#7a6000;
+  --ok:#1d7f37; --warn:#a35f00; --bad:#c42f35; --info:#2b5fc0; --hero:#151514; --hero-fg:#f5f3ec;
   --display:"Archivo Black","Arial Black",Impact,sans-serif;
   --body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --r:14px; color-scheme:light;
+  --r:16px; --r-s:10px; --shadow:0 1px 2px rgba(0,0,0,.04),0 4px 16px rgba(0,0,0,.04); color-scheme:light;
+  --nav-h:0px;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0d0d0e; --surface:#161618; --surface-2:#202023; --line:#2c2c30;
-  --fg:#f2f0ea; --muted:#9a978f; --accent:#ffd21f; --accent-ink:#121212; --accent-text:#ffd21f;
-  --ok:#3fb950; --warn:#e3a008; --bad:#ff6369; --info:#6ea8ff; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0d0d0e; --surface:#161618; --surface-2:#202023; --line:#2c2c30;
+  --bg:#0c0c0d; --surface:#151517; --surface-2:#1f1f22; --line:#29292d; --line-2:#36363b;
   --fg:#f2f0ea; --muted:#9a978f; --accent:#ffd21f; --accent-ink:#121212; --accent-text:#ffd21f;
-  --ok:#3fb950; --warn:#e3a008; --bad:#ff6369; --info:#6ea8ff; color-scheme:dark}
+  --ok:#3fb950; --warn:#e3a008; --bad:#ff6369; --info:#6ea8ff; --hero:#1b1b1e; --hero-fg:#f5f3ec; --shadow:none; color-scheme:dark}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--fg);font:15px/1.5 var(--body);-webkit-font-smoothing:antialiased;
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 48px}
-.wrap{max-width:1080px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+  padding:0 max(16px,env(safe-area-inset-left,0px)) calc(56px + var(--nav-h)) max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1120px;margin:0 auto}
 a{color:inherit}
-button,textarea,input{font:inherit;color:inherit}
+button,textarea,input,select{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-h1,h2,h3{margin:0;text-wrap:balance}
-h2{font:400 1.05rem/1.2 var(--display);letter-spacing:.01em;text-transform:uppercase}
-.sub{color:var(--muted);font-size:.85rem}
+h1,h2,h3,h4{margin:0;text-wrap:balance}
+.h2{font:400 .95rem/1.2 var(--display);letter-spacing:.02em;text-transform:uppercase}
+.sub{color:var(--muted);font-size:.84rem}
 .num{font-variant-numeric:tabular-nums}
+.hide{display:none!important}
+svg.i{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-/* cabecera */
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:14px 12px;border-bottom:1px solid var(--line);
-  display:flex;align-items:center;gap:12px}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+/* cabecera y navegación */
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  margin:0 calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:calc(10px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 0;border-bottom:1px solid var(--line)}
+.bar{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:10px}
 .brand{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
-.brand svg{flex:none}
-.brand h1{font:400 1.25rem/1 var(--display)}
-.brand .sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.iconbtn{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 12px;cursor:pointer;font-size:.85rem;font-weight:600}
-.iconbtn:hover{border-color:var(--fg)}
+.brand h1{font:400 1.15rem/1 var(--display)}
+.brand .sub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.78rem}
+.ib{border:1px solid var(--line);background:var(--surface);border-radius:999px;height:36px;min-width:36px;padding:0 10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;font-size:.84rem;font-weight:600}
+.ib:hover{border-color:var(--fg)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--muted);flex:none}
+.dot.on{background:var(--ok)} .dot.off{background:var(--warn)}
+nav.tabs{max-width:1120px;margin:6px auto 0;display:flex;gap:2px}
+nav.tabs a{padding:10px 14px 11px;text-decoration:none;font-weight:600;font-size:.9rem;color:var(--muted);border-bottom:3px solid transparent;display:flex;gap:7px;align-items:center}
+nav.tabs a:hover{color:var(--fg)}
+nav.tabs a[aria-current="page"]{color:var(--fg);border-bottom-color:var(--accent)}
+.badge{background:var(--accent);color:var(--accent-ink);border-radius:999px;font-size:.7rem;font-weight:700;padding:0 6px;line-height:1.55;min-width:18px;text-align:center}
+nav.bottom{display:none}
+@media (max-width:720px){
+  :root{--nav-h:64px}
+  nav.tabs{display:none}
+  header.top{padding-bottom:10px}
+  nav.bottom{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:25;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
+  nav.bottom a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:.68rem;font-weight:600;text-decoration:none;color:var(--muted);padding:4px 0;position:relative;border-radius:12px}
+  nav.bottom a svg{width:22px;height:22px}
+  nav.bottom a[aria-current="page"]{color:var(--fg)}
+  nav.bottom a[aria-current="page"] svg{stroke:var(--fg);fill:var(--accent)}
+  nav.bottom .badge{position:absolute;top:0;left:calc(50% + 6px)}
+  .ib .lbl{display:none}
+}
 
-/* resumen */
-.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
-.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
-.stat b{font:400 1.8rem/1.1 var(--display)}
-.stat span{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
-.stat.hot{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.stat.hot span{color:var(--accent-ink);opacity:.75}
-@media (max-width:720px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:first-child{grid-column:1/-1}}
+main{display:flex;flex-direction:column;gap:22px;margin-top:18px}
+.vista{display:flex;flex-direction:column;gap:22px}
+.vista[hidden]{display:none}
+.sec{display:flex;flex-direction:column;gap:10px;min-width:0}
+.sec-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);min-width:0}
+.pad{padding:14px 16px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cols3{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+@media (max-width:860px){.cols,.cols3{grid-template-columns:1fr}}
 
-.section{display:flex;flex-direction:column;gap:12px}
-.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+/* héroe */
+.hero{background:var(--hero);color:var(--hero-fg);border-radius:20px;padding:20px 22px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;background:var(--accent);opacity:.12}
+.hero .k{font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;opacity:.65;font-weight:600}
+.hero h2{font:400 clamp(1.25rem,3.4vw,1.75rem)/1.2 var(--display);max-width:30ch}
+.hero h2 em{font-style:normal;color:var(--accent)}
+.todo{display:flex;flex-direction:column;gap:8px;position:relative;z-index:1}
+.ti{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:10px 12px}
+.ti .ico{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;flex:none;background:rgba(255,255,255,.08)}
+.ti.urg .ico{background:var(--accent);color:var(--accent-ink)}
+.ti.bad .ico{background:#ff636933;color:#ff8a8f}
+.ti .t{flex:1;min-width:0;font-size:.9rem}
+.ti .t small{display:block;opacity:.65;font-size:.8rem}
+.ti .go{border:0;background:var(--accent);color:var(--accent-ink);border-radius:10px;padding:8px 12px;font-weight:700;font-size:.82rem;cursor:pointer;white-space:nowrap}
+.ti .go.sec2{background:rgba(255,255,255,.12);color:var(--hero-fg)}
+.ok-all{display:flex;gap:10px;align-items:center;opacity:.85}
 
-/* decisiones */
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;min-width:0}
-.card.urgente{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
-.video{background:#000;aspect-ratio:9/16;max-height:62vh;width:100%;display:block}
-.card-body{padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.card h3{font-size:1.02rem;line-height:1.3}
-.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:2px 9px;font-size:.75rem;font-weight:600;background:var(--surface-2);white-space:nowrap}
+/* cifras */
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;flex-direction:column;gap:3px;min-width:0;box-shadow:var(--shadow)}
+.kpi .l{color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+.kpi b{font:400 1.65rem/1.1 var(--display);font-variant-numeric:tabular-nums}
+.kpi small{color:var(--muted);font-size:.78rem}
+.up{color:var(--ok)} .down{color:var(--bad)}
+.meter{height:6px;border-radius:3px;background:var(--surface-2);overflow:hidden;margin-top:4px}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:3px}
+.meter.warn i{background:var(--warn)} .meter.bad i{background:var(--bad)}
+
+/* píldoras y botones */
+.pill{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:2px 9px;font-size:.74rem;font-weight:600;background:var(--surface-2);white-space:nowrap}
 .pill i{width:7px;height:7px;border-radius:50%;background:currentColor}
-.e-guion{color:var(--muted)} .e-previa,.e-final{color:var(--accent-text)} .e-voz_ok{color:var(--info)} .e-aprobado{color:var(--ok)}
-.e-publicado{color:var(--ok)} .e-fallo,.e-cambios{color:var(--warn)} .e-descartado,.e-pausado{color:var(--muted)}
-.coste{border:1px dashed var(--line);border-radius:10px;padding:8px 10px;font-size:.88rem}
-.coste b{font-variant-numeric:tabular-nums}
-.texto{background:var(--surface-2);border-radius:10px;padding:9px 11px;font-size:.88rem;white-space:pre-wrap;overflow-wrap:anywhere}
-details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
-details ol{margin:8px 0 0;padding-left:22px;font-size:.88rem;display:flex;flex-direction:column;gap:2px}
-.acciones{display:flex;flex-wrap:wrap;gap:8px}
-.btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 13px;font-weight:600;font-size:.88rem;cursor:pointer}
+.e-guion,.e-pausado,.e-descartado{color:var(--muted)} .e-previa,.e-final{color:var(--accent-text)} .e-voz_ok{color:var(--info)}
+.e-aprobado,.e-publicado{color:var(--ok)} .e-fallo,.e-cambios{color:var(--warn)}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:var(--r-s);padding:9px 13px;font-weight:600;font-size:.86rem;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .btn:hover{border-color:var(--fg)}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.btn.primary:hover{filter:brightness(.95)}
+.btn.primary:hover{filter:brightness(.96)}
 .btn.danger{color:var(--bad)}
+.btn.sm{padding:6px 10px;font-size:.8rem}
 .btn[disabled]{opacity:.5;cursor:not-allowed}
-.confirm{border:1px solid var(--accent);border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:8px;font-size:.88rem}
-textarea{width:100%;min-height:84px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px;resize:vertical}
-.aviso{border-left:3px solid var(--warn);padding:6px 10px;background:var(--surface-2);border-radius:0 8px 8px 0;font-size:.85rem;overflow-wrap:anywhere}
-.aviso.bad{border-left-color:var(--bad)}
-.procesando{display:flex;gap:8px;align-items:center;font-size:.88rem;color:var(--info)}
-.spin{width:14px;height:14px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:g 1s linear infinite}
+.acciones{display:flex;flex-wrap:wrap;gap:8px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:.82rem;font-weight:600;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.chip .c{opacity:.6;margin-left:3px;font-weight:500}
+.scrollx{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.scrollx::-webkit-scrollbar{display:none}
+.search{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:0 12px;min-width:180px;flex:1;max-width:340px}
+.search input{border:0;background:none;padding:8px 0;flex:1;min-width:0;outline:none}
+select{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-weight:600;font-size:.84rem}
+.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+/* tarjetas de decisión */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--accent);box-shadow:0 0 0 1px var(--accent);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.card video{background:#000;aspect-ratio:9/16;max-height:60vh;width:100%;display:block}
+.card-b{padding:14px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:1.02rem;line-height:1.3}
+.coste{border:1px dashed var(--line-2);border-radius:var(--r-s);padding:8px 10px;font-size:.86rem}
+.texto{background:var(--surface-2);border-radius:var(--r-s);padding:9px 11px;font-size:.86rem;white-space:pre-wrap;overflow-wrap:anywhere}
+details summary{cursor:pointer;color:var(--muted);font-size:.84rem}
+details ol{margin:8px 0 0;padding-left:22px;font-size:.86rem;display:flex;flex-direction:column;gap:2px}
+.confirm{border:1px solid var(--accent);border-radius:var(--r-s);padding:10px;display:flex;flex-direction:column;gap:8px;font-size:.86rem;background:color-mix(in srgb,var(--accent) 7%,var(--surface))}
+textarea{width:100%;min-height:84px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r-s);padding:9px;resize:vertical}
+.aviso{border-left:3px solid var(--warn);padding:7px 10px;background:var(--surface-2);border-radius:0 8px 8px 0;font-size:.84rem;overflow-wrap:anywhere}
+.aviso.bad{border-left-color:var(--bad)} .aviso.ok{border-left-color:var(--ok)}
+.procesando{display:flex;gap:8px;align-items:center;font-size:.86rem;color:var(--info)}
+.spin{width:14px;height:14px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:g 1s linear infinite;flex:none}
 @keyframes g{to{transform:rotate(1turn)}}
 @media (prefers-reduced-motion:reduce){.spin{animation:none}}
-.vacio{background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:18px;color:var(--muted);font-size:.9rem}
-
-/* calendario */
-.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
-@media (max-width:720px){.cal{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.dia{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.dia h4{margin:0;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.slot{border-radius:8px;padding:6px 8px;font-size:.82rem;display:flex;gap:6px;align-items:baseline;min-width:0}
-.slot b{font-variant-numeric:tabular-nums;flex:none}
-.slot span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
-.slot.lleno{background:var(--accent);color:var(--accent-ink)}
-.slot.libre{background:var(--surface-2);color:var(--muted)}
-
-/* cadena */
-.flujo{display:grid;grid-template-columns:repeat(6,minmax(140px,1fr));gap:8px;overflow-x:auto;padding-bottom:4px}
-.col{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.col h4{margin:0;display:flex;justify-content:space-between;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
-.chip{border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:.82rem;background:var(--bg);overflow-wrap:anywhere}
-.chip small{display:block;color:var(--muted)}
-.chip.alerta{border-color:var(--warn)}
-.flujo-wrap{overflow-x:auto}
+.vacio{background:var(--surface);border:1px dashed var(--line-2);border-radius:var(--r);padding:18px;color:var(--muted);font-size:.9rem}
 
 /* listas */
-.lista{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);display:flex;flex-direction:column}
-.fila{display:flex;gap:10px;align-items:center;padding:10px 14px;border-top:1px solid var(--line);min-width:0;flex-wrap:wrap}
+.lista{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.fila{display:flex;gap:10px;align-items:center;padding:11px 14px;border-top:1px solid var(--line);min-width:0;flex-wrap:wrap}
 .fila:first-child{border-top:0}
 .fila .t{flex:1;min-width:180px}
 .fila .t small{display:block;color:var(--muted)}
-.dos{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-@media (max-width:820px){.dos{grid-template-columns:1fr}}
 
-/* ajustes y avisos */
-dialog{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);color:var(--fg);max-width:min(520px,calc(100vw - 32px));padding:18px}
-dialog::backdrop{background:rgba(0,0,0,.5)}
-dialog form{display:flex;flex-direction:column;gap:12px}
-dialog input{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px}
-dialog ol{padding-left:20px;margin:0;font-size:.88rem;display:flex;flex-direction:column;gap:4px}
-.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--fg);color:var(--bg);
-  padding:10px 16px;border-radius:12px;font-size:.9rem;max-width:calc(100vw - 32px);z-index:20;box-shadow:0 6px 24px rgba(0,0,0,.25)}
-.banner{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:.9rem}
-.banner .t{flex:1;min-width:200px}
+/* línea de 14 días */
+.dias{display:grid;grid-template-columns:repeat(14,minmax(74px,1fr));gap:6px;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x mandatory}
+.dia{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:5px;min-width:0;scroll-snap-align:start}
+.dia.hoy{border-color:var(--fg)}
+.dia.pasado{background:transparent}
+.dia h4{font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+.dia.hoy h4{color:var(--fg)}
+.slot{border-radius:8px;padding:5px 7px;font-size:.76rem;line-height:1.3;min-width:0;cursor:default}
+.slot b{display:block;font-variant-numeric:tabular-nums}
+.slot span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.slot.pub{background:var(--surface-2);cursor:pointer}
+.slot.cola{background:var(--accent);color:var(--accent-ink)}
+.slot.libre{border:1px dashed var(--line-2);color:var(--muted)}
 
-/* ---- v2: pestañas, biblioteca, estadísticas, insights ---- */
-nav.tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);margin-top:4px;position:sticky;top:calc(env(safe-area-inset-top,0px) + 60px);z-index:4;background:var(--bg)}
-nav.tabs::-webkit-scrollbar{display:none}
-nav.tabs a{padding:10px 14px;text-decoration:none;font-weight:600;font-size:.9rem;color:var(--muted);border-bottom:3px solid transparent;white-space:nowrap;display:flex;gap:6px;align-items:center}
-nav.tabs a[aria-current="page"]{color:var(--fg);border-bottom-color:var(--accent)}
-nav.tabs a .n{background:var(--accent);color:var(--accent-ink);border-radius:999px;font-size:.72rem;padding:0 7px;line-height:1.5}
-.vista[hidden]{display:none!important}
-.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-.kpi{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
-.kpi b{font:400 1.7rem/1.1 var(--display);font-variant-numeric:tabular-nums}
-.kpi span{color:var(--muted);font-size:.74rem;text-transform:uppercase;letter-spacing:.06em}
-.kpi small{color:var(--muted);font-size:.78rem}
-.kpi.hot{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.kpi.hot span,.kpi.hot small{color:var(--accent-ink);opacity:.8}
-.up{color:var(--ok)} .down{color:var(--bad)}
-.filtros{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.fchip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:.84rem;font-weight:600;cursor:pointer}
-.fchip[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
-.buscar{flex:1;min-width:160px;max-width:320px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
-.vcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;flex-direction:column;gap:8px;cursor:pointer;text-align:left;min-width:0}
-.vcard:hover{border-color:var(--fg)}
-.vcard h3{font-size:.98rem;line-height:1.3}
-.vcard .mini{display:flex;gap:12px;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
-.vcard .mini b{color:var(--fg);font-variant-numeric:tabular-nums}
-.bar-in{height:4px;border-radius:2px;background:var(--surface-2);overflow:hidden}
-.bar-in i{display:block;height:100%;background:var(--accent);border-radius:2px}
-dialog.ficha{max-width:min(980px,calc(100vw - 24px));width:100%;padding:0}
-.ficha-in{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:0}
-@media (max-width:760px){.ficha-in{grid-template-columns:1fr}dialog.ficha{max-height:92vh;overflow:auto}.ficha-v video{max-height:55vh;width:auto;max-width:100%}.ficha-b{max-height:none;overflow:visible}}
+/* biblioteca */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,168px),1fr));gap:12px}
+.tile{display:flex;flex-direction:column;gap:7px;cursor:pointer;text-align:left;background:none;border:0;padding:0;min-width:0}
+.thumb{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#0c0c0d;border:1px solid var(--line)}
+.thumb img,.thumb video{width:100%;height:100%;object-fit:cover;display:block}
+.thumb .ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;padding:14px;text-align:center;color:#f5f3ec}
+.thumb .ph b{font:400 1.6rem/1 var(--display);color:var(--accent)}
+.thumb .ph span{font-size:.78rem;opacity:.7;line-height:1.3}
+.thumb .tl{position:absolute;left:8px;top:8px;right:8px;display:flex;justify-content:space-between;gap:4px}
+.thumb .tl .pill{background:rgba(0,0,0,.62);color:#fff;backdrop-filter:blur(4px)}
+.thumb .tl .pill.e-publicado i{background:#3fb950} .thumb .tl .pill.e-previa i,.thumb .tl .pill.e-final i{background:#ffd21f}
+.thumb .bl{position:absolute;left:0;right:0;bottom:0;padding:22px 9px 8px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff;display:flex;gap:10px;font-size:.78rem;font-weight:600}
+.thumb .bl span{display:flex;align-items:center;gap:3px}
+.thumb .bl svg{width:14px;height:14px}
+.tile:hover .thumb{border-color:var(--fg)}
+.tile h3{font-size:.86rem;line-height:1.3;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile .sub{font-size:.76rem;margin-top:-4px}
+.flag{position:absolute;right:8px;bottom:8px;font-size:.7rem;font-weight:700;border-radius:6px;padding:2px 6px}
+.flag.top{background:var(--accent);color:var(--accent-ink)} .flag.lo{background:rgba(255,99,105,.9);color:#fff}
+
+/* ficha */
+dialog{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);color:var(--fg);padding:0;max-width:min(1000px,calc(100vw - 24px));width:100%}
+dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(2px)}
+.ficha-in{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr)}
 .ficha-v{background:#000;display:flex;align-items:center;justify-content:center;min-height:200px}
-.ficha-v video{width:100%;max-height:80vh;aspect-ratio:9/16;display:block}
-.ficha-b{padding:16px;display:flex;flex-direction:column;gap:12px;max-height:86vh;overflow:auto}
-.ficha-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px}
-.mgrid div{background:var(--surface-2);border-radius:10px;padding:8px 10px}
+.ficha-v video{width:100%;max-height:84vh;aspect-ratio:9/16;display:block}
+.ficha-b{padding:16px 18px;display:flex;flex-direction:column;gap:12px;max-height:88vh;overflow:auto}
+.ficha-top{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;position:sticky;top:-16px;background:var(--surface);padding:6px 0;margin-top:-6px;z-index:2}
+.ficha-top .acciones{flex-wrap:nowrap;margin-left:auto}
+.gancho{font:400 1.15rem/1.3 var(--display);border-left:4px solid var(--accent);padding-left:10px}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.mgrid div{background:var(--surface-2);border-radius:var(--r-s);padding:8px 10px}
 .mgrid b{display:block;font:400 1.15rem/1.2 var(--display);font-variant-numeric:tabular-nums}
-.mgrid span{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.mgrid span{font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.mgrid small{font-size:.74rem}
 .hist{font-size:.84rem;display:flex;flex-direction:column;gap:4px;margin:0;padding-left:18px}
-.chart{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px;min-width:0}
-.chart h3{font-size:.95rem;margin-bottom:2px}
-.chart .sub{margin-bottom:8px}
+@media (max-width:760px){.ficha-in{grid-template-columns:1fr}dialog.ficha{max-height:94vh;overflow:auto}.ficha-v video{max-height:58vh;width:auto;max-width:100%}.ficha-b{max-height:none;overflow:visible}.ficha-top{top:0}}
+dialog.small{max-width:min(520px,calc(100vw - 32px));padding:18px}
+dialog.small form{display:flex;flex-direction:column;gap:12px}
+dialog.small input{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:var(--r-s);padding:9px}
+dialog.small ol{padding-left:20px;margin:0;font-size:.88rem;display:flex;flex-direction:column;gap:4px}
+
+/* gráficas */
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;min-width:0;box-shadow:var(--shadow)}
+.chart h3{font-size:.95rem}
+.chart .sub{margin:2px 0 8px}
 .chart svg{width:100%;height:auto;display:block;overflow:visible}
 .chart svg text{fill:var(--muted);font:11px var(--body)}
 .chart svg .lbl{fill:var(--fg);font-weight:600}
 .ax{stroke:var(--line);stroke-width:1}
-.mk{fill:var(--fg)} .mk.hl{fill:var(--accent-text)} .mk.lo{fill:var(--muted);opacity:.55}
-:root[data-theme="dark"] .mk.hl{fill:var(--accent)}
+.mk{fill:var(--fg)} .mk.hl{fill:var(--accent-text)} .mk.lo{fill:var(--muted);opacity:.5}
 .mk:hover{opacity:.75}
 .med{stroke:var(--accent-text);stroke-width:2;stroke-dasharray:4 3}
-.charts2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media (max-width:820px){.charts2{grid-template-columns:1fr}}
-.tip{position:fixed;pointer-events:none;background:var(--fg);color:var(--bg);font-size:.8rem;padding:7px 10px;border-radius:8px;z-index:30;max-width:260px;line-height:1.35;box-shadow:0 4px 16px rgba(0,0,0,.2)}
-.tabla-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
-table{border-collapse:collapse;width:100%;font-size:.85rem}
+.tip{position:fixed;pointer-events:none;background:var(--fg);color:var(--bg);font-size:.8rem;padding:7px 10px;border-radius:8px;z-index:60;max-width:270px;line-height:1.35;white-space:pre-line;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.tabla-wrap{overflow:auto;max-height:70vh;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+table{border-collapse:collapse;width:100%;font-size:.84rem}
 th,td{padding:8px 10px;text-align:right;border-top:1px solid var(--line);white-space:nowrap}
-th{position:sticky;top:0;background:var(--surface);cursor:pointer;font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-top:0;user-select:none}
+th{position:sticky;top:0;background:var(--surface);cursor:pointer;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-top:0;user-select:none;z-index:1}
 th[aria-sort]{color:var(--fg)}
-td:first-child,th:first-child,td.l,th.l{text-align:left}
-td.l{white-space:normal;min-width:220px}
+td.l,th.l{text-align:left}
+td.l{white-space:normal;min-width:200px}
 tbody tr{cursor:pointer} tbody tr:hover{background:var(--surface-2)}
+
+/* insights */
 .ins{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:12px}
-.icard{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:var(--r);padding:14px;display:flex;flex-direction:column;gap:6px}
-.icard.funciona{border-left-color:var(--ok)} .icard.evitar{border-left-color:var(--bad)} .icard.accion{border-left-color:var(--accent)} .icard.dato{border-left-color:var(--info)}
-.icard .tag{font-size:.7rem;text-transform:uppercase;letter-spacing:.07em;font-weight:700;color:var(--muted)}
+.icard{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line);border-radius:var(--r);padding:14px 16px;display:flex;flex-direction:column;gap:6px;box-shadow:var(--shadow)}
+.icard.funciona{border-top-color:var(--ok)} .icard.evitar{border-top-color:var(--bad)} .icard.accion{border-top-color:var(--accent)} .icard.dato{border-top-color:var(--info)}
+.icard .tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--muted)}
 .icard h3{font-size:1rem;line-height:1.3}
-.icard p{margin:0;font-size:.9rem}
-.icard .ev{font-size:.8rem;color:var(--muted)}
-.receta{background:var(--accent);color:var(--accent-ink);border-radius:var(--r);padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.icard p{margin:0;font-size:.88rem}
+.icard .ev{font-size:.78rem;color:var(--muted)}
+.icard .ids{display:flex;flex-wrap:wrap;gap:4px}
+.icard .ids button{border:1px solid var(--line);background:var(--surface-2);border-radius:6px;font-size:.72rem;font-weight:600;padding:1px 6px;cursor:pointer}
+.receta{background:var(--accent);color:var(--accent-ink);border-radius:20px;padding:18px 20px;display:flex;flex-direction:column;gap:10px}
 .receta h3{font:400 1.1rem/1.2 var(--display);text-transform:uppercase}
-.receta ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:3px}
-.nota{font-size:.8rem;color:var(--muted)}
+.receta dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0;font-size:.92rem}
+.receta dt{font-weight:700}
+.receta dd{margin:0}
+.nota{font-size:.78rem;color:var(--muted)}
+
+/* cadena */
+.flujo{display:grid;grid-template-columns:repeat(6,minmax(150px,1fr));gap:8px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.col{background:var(--surface-2);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:6px;min-width:0;scroll-snap-align:start;max-height:520px;overflow:auto}
+.col h4{display:flex;justify-content:space-between;font-size:.72rem;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);position:sticky;top:-10px;background:var(--surface-2);padding:4px 0}
+.kc{border:1px solid var(--line);border-radius:10px;padding:7px 9px;font-size:.8rem;background:var(--surface);overflow-wrap:anywhere;cursor:pointer;text-align:left}
+.kc:hover{border-color:var(--fg)}
+.kc small{display:block;color:var(--muted)}
+.kc.alerta{border-color:var(--warn)}
+@media (max-width:720px){.flujo{grid-template-columns:repeat(6,78%)}}
+
+/* créditos */
+.voz b.big{font:400 2rem/1 var(--display);font-variant-numeric:tabular-nums}
+
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + var(--nav-h) + env(safe-area-inset-bottom,0px));background:var(--fg);color:var(--bg);
+  padding:10px 16px;border-radius:12px;font-size:.88rem;max-width:calc(100vw - 32px);z-index:70;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.banner{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:.88rem}
+.banner .t{flex:1;min-width:200px}
+.pie{color:var(--muted);font-size:.76rem;text-align:center;margin-top:10px}
+kbd{font:600 .72rem var(--body);border:1px solid var(--line-2);border-bottom-width:2px;border-radius:4px;padding:0 4px}
+.skel{background:linear-gradient(90deg,var(--surface-2),var(--surface),var(--surface-2));background-size:200% 100%;animation:sk 1.2s infinite;border-radius:var(--r);height:120px}
+@keyframes sk{to{background-position:-200% 0}}
 </style>
 </head>
 <body>
-<header>
-  <div class="brand">
-    <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="var(--accent)"/><circle cx="15" cy="8.5" r="3.6" fill="var(--accent-ink)"/><path d="M15 12.5v8.5M15 21l-4 5M15 21l4 5M9.5 15.5h11" stroke="var(--accent-ink)" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
-    <div style="min-width:0"><h1>fase.zer0</h1><div class="sub" id="act">Cargando…</div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-hoy" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-vid" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="3"/><path d="m10 9 5 3-5 3z"/></symbol>
+  <symbol id="i-dat" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+  <symbol id="i-ins" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z"/></symbol>
+  <symbol id="i-cad" viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1.5"/><rect x="10" y="4" width="5" height="10" rx="1.5"/><rect x="17" y="4" width="4" height="6" rx="1.5"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-bm" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+  <symbol id="i-ref" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M7 15l4-4 3 3 5-6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+  <symbol id="i-dl" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="m22 2-11 11M22 2l-7 20-4-9-9-4z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+</svg>
+<header class="top">
+  <div class="bar">
+    <div class="brand">
+      <svg width="32" height="32" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="var(--accent)"/><circle cx="15" cy="8.5" r="3.6" fill="var(--accent-ink)"/><path d="M15 12.5v8.5M15 21l-4 5M15 21l4 5M9.5 15.5h11" stroke="var(--accent-ink)" stroke-width="2.4" stroke-linecap="round" fill="none"/></svg>
+      <div style="min-width:0"><h1>fase.zer0</h1><div class="sub" id="act">Cargando…</div></div>
+    </div>
+    <button class="ib" id="conn" type="button" title="Conexión con GitHub"><span class="dot" id="conn-dot"></span><span class="lbl" id="conn-t">Conectar</span></button>
+    <button class="ib" id="refrescar" type="button" title="Actualizar (R)" aria-label="Actualizar"><svg class="i"><use href="#i-ref"/></svg></button>
+    <button class="ib" id="tema" type="button" title="Tema claro u oscuro" aria-label="Cambiar tema"><svg class="i"><use href="#i-moon"/></svg></button>
   </div>
-  <button class="iconbtn" id="tema" type="button" aria-label="Cambiar tema">◐</button>
-  <button class="iconbtn" id="refrescar" type="button">Actualizar</button>
-  <button class="iconbtn" id="ajustes" type="button">GitHub</button>
+  <nav class="tabs" aria-label="Secciones" id="tabs"></nav>
 </header>
-<nav class="tabs" aria-label="Secciones">
-  <a href="#inicio">Inicio</a>
-  <a href="#videos">Vídeos</a>
-  <a href="#estadisticas">Estadísticas</a>
-  <a href="#insights">Insights</a>
-  <a href="#produccion">Producción</a>
-</nav>
+<nav class="bottom" aria-label="Secciones" id="bnav"></nav>
 
-<main class="wrap" style="margin-top:18px">
+<main class="wrap">
   <div id="conexion"></div>
 
-  <!-- INICIO -->
-  <div class="vista" id="v-inicio">
-    <section class="section"><div class="kpis" id="kpis"></div></section>
-    <section class="section" id="alertas-s"><div class="section-head"><h2>Avisos</h2></div><div id="alertas" class="lista"></div></section>
-    <section class="section">
-      <div class="section-head"><h2>Te toca decidir</h2><span class="sub">Previas y finales que esperan tu orden</span></div>
-      <div id="decidir" class="cards"></div>
-    </section>
-    <section class="section">
-      <div class="section-head"><h2>Lo más importante de tus datos</h2><a class="sub" href="#insights">Todos los insights →</a></div>
-      <div id="ins-top" class="ins"></div>
-    </section>
-    <section class="section">
-      <div class="section-head"><h2>Próximas franjas</h2><span class="sub" id="cal-sub"></span></div>
-      <div id="cal" class="cal"></div>
-    </section>
+  <!-- HOY -->
+  <div class="vista" id="v-hoy">
+    <section class="hero" id="hero"><div class="skel" style="opacity:.2"></div></section>
+    <div class="kpis" id="kpis"></div>
+    <section class="sec" id="decidir-s"><div class="sec-h"><h2 class="h2">Te toca decidir</h2><span class="sub">Mira el vídeo y da la orden aquí mismo</span></div><div id="decidir" class="cards"></div></section>
+    <section class="sec"><div class="sec-h"><h2 class="h2">Calendario</h2><span class="sub" id="cal-sub"></span></div><div class="dias" id="dias"></div></section>
+    <div class="cols">
+      <section class="sec"><div class="sec-h"><h2 class="h2">Último publicado</h2><a class="sub" href="#videos">Ver todos →</a></div><div id="ultimo"></div></section>
+      <section class="sec"><div class="sec-h"><h2 class="h2">Voz de ElevenLabs</h2><span class="sub">Créditos del plan</span></div><div id="voz"></div></section>
+    </div>
+    <section class="sec"><div class="sec-h"><h2 class="h2">Lo más importante de tus datos</h2><a class="sub" href="#insights">Todos los insights →</a></div><div id="ins-top" class="ins"></div></section>
   </div>
 
   <!-- VÍDEOS -->
   <div class="vista" id="v-videos" hidden>
-    <section class="section">
-      <div class="section-head"><h2>Todos los vídeos</h2><span class="sub" id="vid-sub"></span></div>
-      <div class="filtros" id="filtros"></div>
+    <section class="sec">
+      <div class="sec-h"><h2 class="h2">Vídeos</h2><span class="sub" id="vid-sub"></span></div>
+      <div class="scrollx" id="filtros"></div>
+      <div class="toolbar">
+        <label class="search"><svg class="i"><use href="#i-search"/></svg><input id="buscar" type="search" placeholder="Buscar por título, ID o texto  ( / )" autocomplete="off"></label>
+        <select id="orden" aria-label="Ordenar"><option value="estado">Primero lo pendiente</option><option value="reciente">Más recientes</option><option value="vistas">Más vistas</option><option value="ret">Mejor retención</option><option value="guaR">Más guardados / 1.000</option><option value="comR">Más compartidos / 1.000</option></select>
+      </div>
       <div id="biblio" class="grid"></div>
     </section>
   </div>
 
-  <!-- ESTADÍSTICAS -->
-  <div class="vista" id="v-estadisticas" hidden>
+  <!-- DATOS -->
+  <div class="vista" id="v-datos" hidden>
     <div id="est-aviso"></div>
-    <section class="section"><div class="kpis" id="kpis-est"></div></section>
-    <section class="chart"><h3>Vistas por reel</h3><div class="sub">En orden de publicación. La línea es la mediana; en gris, los que no llegan a la mitad de la mediana.</div><div id="g-vistas"></div></section>
-    <div class="charts2">
-      <section class="chart"><h3>Retención y vistas</h3><div class="sub">Cada punto es un reel. Retención = tiempo medio visto / duración.</div><div id="g-scatter"></div></section>
-      <section class="chart"><h3>Guardados por cada 1.000 vistas</h3><div class="sub">El indicador de valor percibido: lo que se guarda es lo que la gente quiere volver a ver.</div><div id="g-guardados"></div></section>
+    <div class="toolbar"><span class="sub">Periodo</span><div class="chips" id="periodo"></div></div>
+    <div class="kpis" id="kpis-est"></div>
+    <section class="chart"><div class="sec-h"><h3 id="g1-t">Vistas por reel</h3><div class="chips" id="metrica"></div></div><div class="sub" id="g1-s"></div><div id="g-main"></div></section>
+    <div class="cols">
+      <section class="chart"><h3>Retención y vistas</h3><div class="sub">Cada punto es un reel. Retención = tiempo medio visto / duración. Pulsa un punto para abrirlo.</div><div id="g-scatter"></div></section>
+      <section class="chart"><h3>Guardados por cada 1.000 vistas</h3><div class="sub">Valor percibido: lo que la gente quiere volver a ver.</div><div id="g-guardados"></div></section>
     </div>
-    <section class="section">
-      <div class="section-head"><h2>Qué tiene en común lo que funciona</h2><span class="sub">Mediana de vistas por grupo · n = reels del grupo</span></div>
-      <div class="filtros" id="dim-f"></div>
-      <div class="charts2"><section class="chart"><h3 id="dim-t1">Vistas</h3><div class="sub">Mediana del grupo; la línea es la mediana de la cuenta.</div><div id="g-dim-v"></div></section>
-      <section class="chart"><h3>Guardados / 1.000 vistas</h3><div class="sub">Mediana del grupo.</div><div id="g-dim-g"></div></section></div>
+    <section class="sec">
+      <div class="sec-h"><h2 class="h2">Qué tiene en común lo que funciona</h2><span class="sub">Mediana por grupo · entre paréntesis, cuántos reels</span></div>
+      <div class="scrollx" id="dim-f"></div>
+      <div class="cols"><section class="chart"><h3 id="dim-t1">Vistas</h3><div class="sub">La línea es la mediana de la cuenta.</div><div id="g-dim-v"></div></section>
+      <section class="chart"><h3>Guardados / 1.000 vistas</h3><div class="sub">La línea es la mediana de la cuenta.</div><div id="g-dim-g"></div></section></div>
     </section>
-    <section class="chart" id="seg-s"><h3>Seguidores</h3><div class="sub" id="seg-sub"></div><div id="g-seg"></div></section>
-    <section class="section">
-      <div class="section-head"><h2>Tabla completa</h2><span class="sub">Pulsa una columna para ordenar; una fila para abrir el reel</span></div>
+    <section class="chart"><h3>Seguidores</h3><div class="sub" id="seg-sub"></div><div id="g-seg"></div></section>
+    <section class="sec">
+      <div class="sec-h"><h2 class="h2">Tabla completa</h2><div class="acciones"><span class="sub">Pulsa una columna para ordenar</span><button class="btn sm" id="csv" type="button"><svg class="i"><use href="#i-dl"/></svg>CSV</button></div></div>
       <div class="tabla-wrap"><table id="tabla"></table></div>
     </section>
   </div>
@@ -283,42 +377,34 @@ tbody tr{cursor:pointer} tbody tr:hover{background:var(--surface-2)}
   <!-- INSIGHTS -->
   <div class="vista" id="v-insights" hidden>
     <div id="receta"></div>
-    <section class="section"><div class="section-head"><h2>Insights estratégicos</h2><span class="sub" id="ins-sub"></span></div><div id="ins-all" class="ins"></div></section>
-    <p class="nota">Los insights se calculan en tu navegador con las métricas de Instagram de cada reel (docs/metricas.json, se actualizan cada mañana). Con pocos reels por grupo son pistas, no leyes: cada tarjeta dice con cuántos reels se ha calculado. Correlación no es causa.</p>
+    <div id="ins-grupos" style="display:flex;flex-direction:column;gap:22px"></div>
+    <p class="nota">Se calculan en tu navegador con las métricas de Instagram (se actualizan cada mañana). Con pocos reels por grupo son pistas, no leyes: cada tarjeta dice con cuántos reels se ha calculado, y correlación no es causa. Pulsa un ID para abrir ese reel.</p>
   </div>
 
-  <!-- PRODUCCIÓN -->
-  <div class="vista" id="v-produccion" hidden>
-    <section class="section">
-      <div class="section-head"><h2>La cadena</h2><span class="sub">De la idea a Instagram · pulsa un reel para abrirlo</span></div>
-      <div class="flujo-wrap"><div id="flujo" class="flujo"></div></div>
-    </section>
-    <div class="dos">
-      <section class="section">
-        <div class="section-head"><h2>Ideas</h2><span class="sub">Ninguna se produce sin tu sí</span></div>
-        <div id="ideas"></div>
-      </section>
-      <section class="section">
-        <div class="section-head"><h2>Acciones</h2></div>
+  <!-- CADENA -->
+  <div class="vista" id="v-cadena" hidden>
+    <section class="sec"><div class="sec-h"><h2 class="h2">La cadena</h2><span class="sub">De la idea a Instagram · pulsa un reel para abrirlo</span></div><div id="flujo" class="flujo"></div></section>
+    <div class="cols">
+      <section class="sec" id="ideas-s"><div class="sec-h"><h2 class="h2">Ideas</h2><span class="sub">Ninguna se produce sin tu sí</span></div><div id="ideas"></div></section>
+      <section class="sec"><div class="sec-h"><h2 class="h2">Acciones</h2></div>
         <div class="lista">
-          <div class="fila"><div class="t">Publicar ya el siguiente de la cola<small>Sin esperar a la franja de las 13:00 o las 20:00</small></div><button class="btn" id="ya" type="button">Publicar ya</button></div>
+          <div class="fila"><div class="t">Publicar ya el siguiente de la cola<small id="ya-sub">Sin esperar a la franja</small></div><button class="btn" id="ya" type="button">Publicar ya</button></div>
           <div class="fila"><div class="t">Rehacer previas pendientes<small>Vuelve a lanzar la cadena para los reels en «guion»</small></div><button class="btn" id="rehacer" type="button">Lanzar</button></div>
-          <div class="fila"><div class="t">Actualizar estadísticas ahora<small>Lee Instagram sin esperar a la pasada de las 08:40</small></div><button class="btn" id="medir" type="button">Medir</button></div>
+          <div class="fila"><div class="t">Actualizar estadísticas y créditos<small>Instagram y ElevenLabs, sin esperar a las 08:40</small></div><button class="btn" id="medir" type="button">Medir</button></div>
           <div class="fila"><div class="t">Ver todo en GitHub<small>Issues, vídeos (releases) y workflows</small></div><a class="btn" id="enlace-repo" href="#" target="_blank" rel="noopener">Abrir</a></div>
         </div>
         <div id="confirm-accion"></div>
+        <div id="voz2"></div>
       </section>
     </div>
-    <section class="section">
-      <div class="section-head"><h2>Actividad</h2><span class="sub">Lo que ha hecho la cadena</span></div>
-      <div id="runs"></div>
-    </section>
+    <section class="sec"><div class="sec-h"><h2 class="h2">Actividad</h2><span class="sub">Lo que ha hecho la cadena</span></div><div id="runs"></div></section>
   </div>
+  <p class="pie">Atajos: <kbd>1</kbd>–<kbd>5</kbd> secciones · <kbd>/</kbd> buscar · <kbd>R</kbd> actualizar · <kbd>←</kbd> <kbd>→</kbd> en la ficha</p>
 </main>
 
-<dialog id="dlg">
-  <form method="dialog" id="dlg-form">
-    <h2>Conectar con GitHub</h2>
+<dialog id="dlg" class="small">
+  <form method="dialog">
+    <h2 class="h2">Conectar con GitHub</h2>
     <p class="sub" style="margin:0">El panel se ve sin conexión. Para decidir desde aquí (aprobar voz, publicar, pedir cambios, medir), pega un token de GitHub. Se guarda solo en este navegador.</p>
     <ol>
       <li>Abre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com/settings/personal-access-tokens/new</a>.</li>
@@ -335,24 +421,27 @@ tbody tr{cursor:pointer} tbody tr:hover{background:var(--surface-2)}
     </div>
   </form>
 </dialog>
-<dialog id="ficha" class="ficha"></dialog>
-<div id="toast" class="toast" hidden></div>
+<dialog id="ficha" class="ficha" aria-label="Ficha del reel"></dialog>
+<div id="toast" class="toast" hidden role="status"></div>
 <div id="tip" class="tip" hidden></div>
 
 <script>
-const REPO = 'jaimefdez14/reels-3d';
-const API = 'https://api.github.com/repos/' + REPO;
-const $ = s => document.querySelector(s);
+const REPO = 'jaimefdez14/reels-3d', API = 'https://api.github.com/repos/' + REPO;
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ic = (n, cls = 'i') => `<svg class="${cls}"><use href="#i-${n}"/></svg>`;
 const store = { get(k){ try { return localStorage.getItem(k) } catch { return null } }, set(k,v){ try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k,v) } catch {} } };
 const token = () => store.get('fz_token');
 const fmtN = n => n == null || Number.isNaN(n) ? '—' : Math.round(n).toLocaleString('es-ES');
+const fmtK = n => n == null ? '—' : n >= 10000 ? (n / 1000).toLocaleString('es-ES', { maximumFractionDigits: 1 }) + ' k' : fmtN(n);
 const fmt1 = n => n == null || Number.isNaN(n) ? '—' : n.toLocaleString('es-ES', { maximumFractionDigits: 1 });
 const pct = n => n == null || Number.isNaN(n) ? '—' : Math.round(n * 100) + ' %';
 const TZ = 'Europe/Madrid';
-const fecha = (iso, o) => new Date(iso).toLocaleString('es-ES', { timeZone: TZ, ...o });
-const hace = iso => { const m = Math.round((Date.now() - new Date(iso)) / 60000); return m < 1 ? 'ahora' : m < 60 ? `hace ${m} min` : m < 1440 ? `hace ${Math.round(m/60)} h` : `hace ${Math.round(m/1440)} d` };
-// las fechas de publicados.jsonl son hora de Madrid sin zona: se interpretan como tal
+const fecha = (d, o) => new Date(d).toLocaleString('es-ES', { timeZone: TZ, ...o });
+const hace = d => { const m = Math.round((Date.now() - new Date(d)) / 60000); return m < 1 ? 'ahora' : m < 60 ? `hace ${m} min` : m < 1440 ? `hace ${Math.round(m/60)} h` : `hace ${Math.round(m/1440)} d` };
+const dentro = d => { const h = (new Date(d) - Date.now()) / 36e5; return h < 1 ? 'en menos de una hora' : h < 36 ? `en ${Math.round(h)} h` : `en ${Math.round(h / 24)} días` };
+const diaKey = d => fecha(d, { year: 'numeric', month: '2-digit', day: '2-digit' });
+// fechas de publicados.jsonl: hora de Madrid sin zona
 const fMadrid = s => { if (!s) return null; if (/[+Z]/.test(s.slice(10))) return new Date(s);
   const d = new Date(s.replace(' ', 'T') + 'Z'); const off = new Date(d.toLocaleString('en-US', { timeZone: TZ })) - new Date(d.toLocaleString('en-US', { timeZone: 'UTC' })); return new Date(d - off) };
 const ESTADO = { guion:'En producción', previa:'Previa lista', fallo:'Corrigiendo', cambios:'Cambios pedidos', voz_ok:'Generando final', final:'Final lista', aprobado:'En cola', publicado:'Publicado', descartado:'Descartado', pausado:'Pausado' };
@@ -362,10 +451,10 @@ const q = (a, p) => { const s = a.filter(x => x != null).sort((x, y) => x - y); 
 const pearson = (xs, ys) => { const P = xs.map((x, i) => [x, ys[i]]).filter(([x, y]) => x != null && y != null); const n = P.length; if (n < 4) return null;
   const mx = P.reduce((s, p) => s + p[0], 0) / n, my = P.reduce((s, p) => s + p[1], 0) / n; let a = 0, b = 0, c = 0;
   for (const [x, y] of P) { a += (x - mx) * (y - my); b += (x - mx) ** 2; c += (y - my) ** 2 } return b && c ? a / Math.sqrt(b * c) : null };
-let DATA = null, MET = null, RUNS = [], FILAS = [], FILTRO = 'todos', BUSCA = '', DIM = 'tema', ORDEN = ['fecha', -1];
+let DATA = null, MET = null, ELEV = null, RUNS = [], FILAS = [];
+const UI = { filtro: 'todos', busca: '', orden: 'estado', dim: 'tema', tabla: ['fecha', -1], periodo: 'todo', metrica: 'vistas', lista: [] };
 const pendientes = () => { try { return JSON.parse(store.get('fz_pend') || '{}') } catch { return {} } };
 const setPend = p => store.set('fz_pend', JSON.stringify(p));
-
 function toast(msg){ const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => t.hidden = true, 5200) }
 
 async function gh(path, opts = {}){
@@ -376,20 +465,19 @@ async function gh(path, opts = {}){
   return r.status === 204 ? null : r.json();
 }
 async function leerJSON(ruta){
-  if (token()) return gh(`/contents/${ruta}?ref=main`, { headers: { Accept: 'application/vnd.github.raw+json' } });
+  if (token()) { try { return await gh(`/contents/${ruta}?ref=main`, { headers: { Accept: 'application/vnd.github.raw+json' } }) } catch (e) { if (e.status !== 401) throw e } }
   const r = await fetch(`https://raw.githubusercontent.com/${REPO}/main/${ruta}?t=${Date.now()}`); if (!r.ok) throw Object.assign(new Error('raw'), { status: r.status }); return r.json();
 }
-
 async function cargar(){
   $('#act').textContent = 'Actualizando…';
   try { DATA = await leerJSON('docs/panel.json') } catch (e) { $('#act').textContent = 'No se pudo leer el estado (' + (e.status || 'red') + ')'; return }
-  try { MET = await leerJSON('docs/metricas.json') } catch { MET = null }
-  try { RUNS = (await gh('/actions/runs?per_page=10')).workflow_runs || [] } catch { RUNS = [] }
+  [MET, ELEV, RUNS] = await Promise.all([leerJSON('docs/metricas.json').catch(() => null), leerJSON('docs/eleven.json').catch(() => null),
+    gh('/actions/runs?per_page=12').then(r => r.workflow_runs || []).catch(() => [])]);
   const p = pendientes(); for (const k of Object.keys(p)) { const r = DATA.reels.find(x => x.id === p[k].id); if (!r || r.estado !== p[k].estado || Date.now() - p[k].t > 45*60000) delete p[k] } setPend(p);
   FILAS = filas(); pintar();
 }
 
-// ---------- datos de cada publicado, con su clasificación ----------
+// ---------- clasificación de los publicados ----------
 const TEMAS = [['Dinero', /#(dinero|ahorro|finanzaspersonales|inversion|libertadfinanciera|finanzas)\b/], ['Negocio', /#(negocios?|emprendimiento|ventas|autonomos?|freelance|marketing|precios)\b/],
   ['Trabajo', /#(trabajo|carrera|liderazgo|empleo)\b/], ['Productividad', /#(productividad|habitos|procrastinacion|gestiondeltiempo|disciplina|organizacion|crecimientopersonal|psicologia)\b/]];
 function tema(t){ let best = null, pos = 1e9; for (const [n, re] of TEMAS) { const m = t.match(re); if (m && m.index < pos) { pos = m.index; best = n } } return best || 'Otros' }
@@ -400,18 +488,15 @@ function franja(h){ return h < 12 ? 'Mañana (<12 h)' : h < 16 ? 'Mediodía (12-
 const DIAS = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
 function filas(){
   const M = (MET && MET.reels) || {};
-  const pubs = DATA.reels.filter(r => r.estado === 'publicado');
-  const out = pubs.map(r => {
+  const out = DATA.reels.filter(r => r.estado === 'publicado').map(r => {
     const m = M[r.id] || {}, x = m.m || {}, texto = m.texto || r.texto_publicado || r.texto || '';
     const f = fMadrid(r.ig?.fecha || m.fecha), dur = m.duracion || r.duracion, g = gancho(texto);
-    const hm = f ? +fecha(f, { hour: '2-digit', hour12: false }) : null;
-    const v = x.vistas;
-    return { id: r.id, titulo: r.titulo || m.titulo, r, m, fecha: f, hora: hm, dia: f ? DIAS[+new Date(f.toLocaleString('en-US', { timeZone: TZ })).getDay()] : null,
+    const hm = f ? +fecha(f, { hour: '2-digit', hour12: false }) : null, v = x.vistas;
+    return { id: r.id, titulo: r.titulo || m.titulo, r, m, texto, fecha: f, hora: hm, dia: f ? DIAS[new Date(f.toLocaleString('en-US', { timeZone: TZ })).getDay()] : null,
       dur, vistas: v, alcance: x.alcance, gua: x.guardados, com: x.compartidos, mg: x.me_gusta, coment: x.comentarios,
       ret: x.visto_medio_s && dur ? x.visto_medio_s / dur : null, visto: x.visto_medio_s,
       guaR: v ? (x.guardados ?? null) / v * 1000 : null, comR: v ? (x.compartidos ?? null) / v * 1000 : null,
-      intR: v && x.interacciones != null ? x.interacciones / v * 100 : null,
-      tema: tema(texto), gancho: g, tipo: tipoGancho(g), palabras: g.split(/\s+/).length,
+      tema: tema(texto), gancho: g, tipo: tipoGancho(g),
       formato: /se llama|lo describió|lo midieron|ley de|regla del|efecto|principio|paradoja|falacia|matriz/i.test(texto) ? 'Concepto con nombre' : 'Lista de consejos',
       franja: hm == null ? null : franja(hm), durG: dur == null ? null : dur < 45 ? '< 45 s' : dur <= 52 ? '45-52 s' : '> 52 s', medido: m.medido };
   }).sort((a, b) => (a.fecha || 0) - (b.fecha || 0));
@@ -419,212 +504,270 @@ function filas(){
   return out;
 }
 const conDatos = () => FILAS.filter(f => f.vistas != null);
+const enPeriodo = F => UI.periodo === 'todo' ? F : F.filter(f => f.fecha && Date.now() - f.fecha < +UI.periodo * 864e5);
+const byId = id => FILAS.find(f => f.id === id);
+const decisiones = () => DATA.reels.filter(r => ['previa','final'].includes(r.estado));
 
-// ---------- pintar ----------
-function pintar(){
-  const D = DATA;
-  $('#act').textContent = `Cadena ${hace(D.generado)}` + (MET?.generado ? ` · métricas ${hace(MET.generado)}` : '');
-  $('#enlace-repo').href = `https://github.com/${REPO}/issues`;
-  $('#conexion').innerHTML = token() ? '' : `<div class="banner"><div class="t"><b>Solo lectura.</b> Conecta GitHub para aprobar la voz, publicar, pedir cambios o medir desde aquí.</div><button class="btn primary" type="button" onclick="abrirAjustes()">Conectar</button></div>`;
-  const nDec = D.reels.filter(r => ['previa','final'].includes(r.estado)).length;
-  document.querySelector('nav.tabs a[href="#inicio"]').innerHTML = 'Inicio' + (nDec ? ` <span class="n">${nDec}</span>` : '');
-  pintarInicio(); pintarVideos(); pintarEst(); pintarInsights(); pintarProd(); ruta();
+// ---------- créditos de voz ----------
+function voz(){
+  const E = ELEV || {}, gasto = DATA.gasto_mes?.caracteres || 0;
+  const reales = DATA.reels.map(r => r.caracteres).filter(c => c > 0);
+  const porReel = Math.round(median(reales.length >= 2 ? reales : DATA.reels.map(r => r.guion.join(' ').length * .92)) || 800);
+  const pend = DATA.reels.filter(r => r.estado === 'previa').reduce((s, r) => s + (r.caracteres || 0), 0);
+  return { ...E, porReel, gasto, pend, reels: E.restantes != null ? Math.floor(E.restantes / porReel) : null, uso: E.limite ? E.usados / E.limite : null };
+}
+function tarjetaVoz(){
+  const V = voz();
+  const boton = `<button class="btn sm" type="button" onclick="accion('eleven')">${ic('ref')}Consultar ahora</button>`;
+  if (V.restantes == null) return `<div class="panel pad voz" style="display:flex;flex-direction:column;gap:10px">
+      <div class="aviso${V.error ? ' bad' : ''}">${V.error ? esc(V.error) : 'Todavía sin consultar: se mira cada mañana a las 08:40 o con «Consultar ahora».'}</div>
+      ${/User: read|user_read/.test(V.error || '') ? `<div class="sub">La clave que usa la cadena solo puede generar voz. Para ver los créditos: elevenlabs.io → Developers → API Keys → edita la clave y activa <b>User → Read</b> (o crea una con ese permiso y cámbiala en el secreto <code>ELEVENLABS_API_KEY</code>).</div>` : ''}
+      <div class="mgrid"><div><span>Gastado este mes</span><b>${fmtN(V.gasto)}</b><small class="sub">caracteres aprobados en el panel</small></div><div><span>Por reel</span><b>${fmtN(V.porReel)}</b><small class="sub">caracteres, mediana</small></div>${V.pend ? `<div><span>Pendiente</span><b>${fmtN(V.pend)}</b><small class="sub">si apruebas las previas</small></div>` : ''}</div>
+      <div class="acciones">${boton}<a class="btn sm" href="https://elevenlabs.io/app/subscription" target="_blank" rel="noopener">Abrir ElevenLabs</a></div></div>`;
+  const cls = V.reels < 3 ? 'bad' : V.reels < 8 ? 'warn' : '';
+  return `<div class="panel pad voz" style="display:flex;flex-direction:column;gap:10px">
+    <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-end;flex-wrap:wrap">
+      <div><div class="sub">Quedan</div><b class="big">${fmtN(V.restantes)}</b> <span class="sub">caracteres</span></div>
+      <div style="text-align:right"><b style="font:400 1.3rem var(--display)">≈ ${fmtN(V.reels)}</b> <span class="sub">reels</span><div class="sub">a ${fmtN(V.porReel)} caracteres cada uno</div></div></div>
+    <div class="meter ${cls}" title="${pct(V.uso)} usado"><i style="width:${Math.min(100, (V.uso || 0) * 100)}%"></i></div>
+    <div class="sub">${fmtN(V.usados)} de ${fmtN(V.limite)} usados (${pct(V.uso)})${V.plan ? ` · plan ${esc(V.plan)}` : ''}${V.renueva ? ` · se renueva el ${fecha(V.renueva, { day: 'numeric', month: 'long' })} (${dentro(V.renueva)})` : ''}</div>
+    ${V.pend ? `<div class="sub">Si apruebas las previas pendientes gastas ${fmtN(V.pend)} y quedan ${fmtN(V.restantes - V.pend)}.</div>` : ''}
+    ${V.error ? `<div class="aviso">Última consulta fallida (${hace(V.consultado_error)}): ${esc(V.error)}. Dato de ${hace(V.consultado)}.</div>` : `<div class="sub">Consultado ${hace(V.consultado)}.</div>`}
+    <div class="acciones">${boton}<a class="btn sm" href="https://elevenlabs.io/app/subscription" target="_blank" rel="noopener">Abrir ElevenLabs</a></div></div>`;
 }
 
-function kpi(n, t, sub = '', hot = false){ return `<div class="kpi${hot ? ' hot' : ''}"><b>${n}</b><span>${t}</span>${sub ? `<small>${sub}</small>` : ''}</div>` }
-
+// ---------- pintar ----------
+const VISTAS = [['hoy','Hoy','hoy'],['videos','Vídeos','vid'],['datos','Datos','dat'],['insights','Insights','ins'],['cadena','Cadena','cad']];
+function pintar(){
+  const D = DATA, nDec = decisiones().length;
+  $('#act').textContent = `Cadena ${hace(D.generado)}` + (MET?.generado ? ` · métricas ${hace(MET.generado)}` : '');
+  document.title = (nDec ? `(${nDec}) ` : '') + 'fase.zer0 · panel';
+  const nav = (cls) => VISTAS.map(([k, t, i], n) => `<a href="#${k}" data-k="${n + 1}">${cls ? ic(i) : ''}<span>${t}</span>${k === 'hoy' && nDec ? `<span class="badge">${nDec}</span>` : ''}</a>`).join('');
+  $('#tabs').innerHTML = nav(false); $('#bnav').innerHTML = nav(true);
+  $('#conn-dot').className = 'dot ' + (token() ? 'on' : 'off'); $('#conn-t').textContent = token() ? 'Conectado' : 'Conectar';
+  $('#enlace-repo').href = `https://github.com/${REPO}/issues`;
+  $('#conexion').innerHTML = token() ? '' : `<div class="banner"><div class="t"><b>Solo lectura.</b> Conecta GitHub para aprobar la voz, publicar, pedir cambios o medir desde aquí.</div><button class="btn primary" type="button" onclick="abrirAjustes()">Conectar</button></div>`;
+  pintarHoy(); pintarVideos(); pintarDatos(); pintarInsights(); pintarCadena(); ruta(false);
+}
+const kpi = (l, n, sub = '', extra = '') => `<div class="kpi"><span class="l">${l}</span><b>${n}</b>${sub ? `<small>${sub}</small>` : ''}${extra}</div>`;
 function seguidores(){
   const c = MET?.cuenta; if (!c) return null; const s = (c.serie_seguidores || []).filter(x => x.n != null);
   const hoy = c.seguidores ?? s.at(-1)?.n; if (hoy == null) return null;
-  const hace7 = s.filter(x => (Date.now() - new Date(x.d)) / 864e5 >= 6.5).at(-1);
-  return { n: hoy, d7: hace7 ? hoy - hace7.n : null };
+  const h7 = s.filter(x => (Date.now() - new Date(x.d)) / 864e5 >= 6.5).at(-1);
+  return { n: hoy, d7: h7 ? hoy - h7.n : null };
 }
-
-function pintarInicio(){
-  const D = DATA, F = conDatos(), seg = seguidores();
-  const dec = D.reels.filter(r => ['previa','final'].includes(r.estado));
-  const curso = D.reels.filter(r => ['guion','fallo','cambios','voz_ok'].includes(r.estado));
-  const pubs = FILAS, ult7 = pubs.filter(f => f.fecha && Date.now() - f.fecha < 7 * 864e5);
-  const r7 = conDatos().filter(f => Date.now() - f.fecha < 14 * 864e5);
+function tareas(){
+  const D = DATA, T = [], dec = decisiones(), V = voz();
+  for (const r of dec) T.push({ c: 'urg', i: 'play', t: `${r.estado === 'previa' ? 'Revisa la previa' : 'Revisa la final'} de ${r.id}`, s: r.titulo + (r.estado === 'previa' && r.caracteres ? ` · ${fmtN(r.caracteres)} caracteres de voz` : ''), b: ['Ver', `abrir('${r.id}')`] });
+  const ultPub = FILAS.at(-1)?.fecha, cubiertas = D.calendario.filter(c => c.reel).length;
+  if (!D.cola.length) T.push({ c: 'bad', i: 'cal', t: 'La cola de publicación está vacía', s: `No sale nada en las próximas franjas.${ultPub ? ' Último reel ' + hace(ultPub) + '.' : ''}${dec.length ? ' Aprueba una previa para llenarla.' : ''}` });
+  else T.push({ c: '', i: 'cal', t: `${D.cola.length} en la cola`, s: `Próximo: ${D.cola[0]} · ${cubiertas} franjas cubiertas` });
+  const pro = D.ideas.filter(i => i.estado === 'propuesta');
+  if (pro.length) T.push({ c: '', i: 'bulb', t: `${pro.length} ideas esperan tu sí o tu no`, s: pro.map(i => i.id).join(', '), b: ['Ver', `irA('cadena','ideas-s')`] });
+  for (const r of D.reels.filter(r => r.estado === 'fallo')) T.push({ c: 'bad', i: 'alert', t: `${r.id}: un control no dio ok`, s: 'La sesión programada lo está corrigiendo.', b: ['Ver', `abrir('${r.id}')`] });
+  if (V.reels != null && V.reels < 4) T.push({ c: 'bad', i: 'mic', t: `Quedan créditos de voz para ≈ ${V.reels} reels`, s: `${fmtN(V.restantes)} caracteres${V.renueva ? ' · se renuevan ' + dentro(V.renueva) : ''}`, b: ['Ver', `irA('hoy','voz')`] });
+  if (!MET || Date.now() - new Date(MET.generado) > 3 * 864e5) T.push({ c: '', i: 'chart', t: 'Las estadísticas no están al día', s: MET ? `Son ${(MET.fuente || '').startsWith('semilla') ? 'las del informe del 24-11' : 'de ' + hace(MET.generado)}. Lanza una medición.` : 'No hay métricas todavía.', b: ['Medir', `accion('medir')`] });
+  return T;
+}
+function pintarHoy(){
+  const D = DATA, F = conDatos(), seg = seguidores(), dec = decisiones(), T = tareas(), V = voz();
+  const urg = T.filter(t => t.c === 'urg' || t.c === 'bad').length;
+  const h = +fecha(new Date(), { hour: '2-digit', hour12: false }), saludo = h < 14 ? 'Buenos días' : h < 21 ? 'Buenas tardes' : 'Buenas noches';
+  const frase = urg ? `Tienes <em>${urg === 1 ? 'una cosa' : urg + ' cosas'}</em> que piden tu atención` : 'Todo en marcha. <em>Nada urgente.</em>';
+  $('#hero').innerHTML = `<div class="k">${saludo} · ${fecha(new Date(), { weekday: 'long', day: 'numeric', month: 'long' })}</div><h2>${frase}</h2>
+    <div class="todo">${T.map(t => `<div class="ti ${t.c}"><span class="ico">${ic(t.i)}</span><div class="t"><b>${esc(t.t)}</b><small>${esc(t.s)}</small></div>${t.b ? `<button class="go${t.c ? '' : ' sec2'}" type="button" onclick="${t.b[1]}">${t.b[0]}</button>` : ''}</div>`).join('')}</div>`;
+  const ult7 = FILAS.filter(f => f.fecha && Date.now() - f.fecha < 7 * 864e5);
   $('#kpis').innerHTML = [
-    kpi(dec.length, 'Te toca decidir', dec.length ? dec.map(r => r.id).join(', ') : 'nada pendiente', dec.length > 0),
-    kpi(seg ? fmtN(seg.n) : '—', 'Seguidores', seg?.d7 != null ? `<span class="${seg.d7 >= 0 ? 'up' : 'down'}">${seg.d7 >= 0 ? '+' : ''}${fmtN(seg.d7)}</span> en 7 días` : 'se mide cada mañana'),
-    kpi(pubs.length, 'Publicados', `${ult7.length} en los últimos 7 días`),
-    kpi(fmtN(median(F.map(f => f.vistas))), 'Vistas por reel', 'mediana de ' + F.length + ' con datos'),
-    kpi(fmtN(F.reduce((s, f) => s + (f.vistas || 0), 0)), 'Vistas totales'),
-    kpi(fmtN(F.reduce((s, f) => s + (f.gua || 0), 0)), 'Guardados', fmt1(median(F.map(f => f.guaR))) + ' por 1.000 vistas'),
-    kpi(curso.length, 'En producción', `${D.cola.length} en cola`),
-    kpi(fmtN(D.gasto_mes.caracteres), 'Voz de pago', 'caracteres este mes'),
+    kpi('Seguidores', seg ? fmtN(seg.n) : '—', seg?.d7 != null ? `<span class="${seg.d7 >= 0 ? 'up' : 'down'}">${seg.d7 >= 0 ? '+' : ''}${fmtN(seg.d7)}</span> en 7 días` : 'se mide cada mañana'),
+    kpi('Vistas por reel', fmtN(median(F.map(f => f.vistas))), `mediana de ${F.length} reels`),
+    kpi('Guardados / 1.000', fmt1(median(F.map(f => f.guaR))), `${fmtN(F.reduce((s, f) => s + (f.gua || 0), 0))} guardados en total`),
+    kpi('Publicados', FILAS.length, `${ult7.length} en los últimos 7 días`),
+    kpi('Voz restante', V.restantes != null ? fmtK(V.restantes) : '—', V.restantes != null ? `≈ ${V.reels} reels` : V.error ? 'sin permiso para leerla' : 'sin consultar',
+      V.uso != null ? `<div class="meter ${V.reels < 3 ? 'bad' : V.reels < 8 ? 'warn' : ''}"><i style="width:${Math.min(100, V.uso * 100)}%"></i></div>` : ''),
   ].join('');
-
-  // avisos
-  const al = [];
-  const ultPub = pubs.at(-1)?.fecha;
-  if (!D.cola.length) al.push(['bad', 'La cola de publicación está vacía', `Las franjas se saltan hasta que apruebes una final.${ultPub ? ' Último reel publicado ' + hace(ultPub.toISOString()) + '.' : ''}`]);
-  if (dec.length) al.push(['', `${dec.length} ${dec.length === 1 ? 'reel espera' : 'reels esperan'} tu decisión`, dec.map(r => r.id + ' · ' + r.titulo).join(' · ')]);
-  for (const r of D.reels.filter(r => r.estado === 'fallo')) al.push(['', `${r.id}: un control no dio ok`, 'La sesión programada lo está corrigiendo.']);
-  const atasc = curso.filter(r => { const h = (r.historial || []).at(-1); return h && Date.now() - new Date(h.fecha) > 5 * 864e5 });
-  if (atasc.length) al.push(['', `${atasc.length} reels llevan más de 5 días sin moverse`, atasc.map(r => r.id).join(', ') + '. ¿Siguen valiendo o los descartas?']);
-  const sinIssue = curso.filter(r => !r.issue).length;
-  if (sinIssue) al.push(['', `${sinIssue} guiones todavía sin previa ni issue`, 'La cadena los irá convirtiendo en previas; puedes lanzarla desde Producción.']);
-  if (MET?.generado && Date.now() - new Date(MET.generado) > 3 * 864e5) al.push(['bad', 'Las métricas tienen ' + hace(MET.generado).replace('hace ', '') , (MET.fuente || '').startsWith('semilla') ? 'Son las del informe del 24-11. Falta que corra el workflow «metricas» con el token de Meta (Producción → Medir).' : 'El workflow «metricas» no ha corrido estos días.']);
-  if (!MET) al.push(['bad', 'Sin métricas', 'No existe docs/metricas.json en main. Lanza «Medir» en Producción.']);
-  $('#alertas-s').hidden = !al.length;
-  $('#alertas').innerHTML = al.map(([c, t, s]) => `<div class="fila"><div class="t"><b>${esc(t)}</b><small>${esc(s)}</small></div>${c === 'bad' ? '<span class="pill e-fallo"><i></i>Atención</span>' : ''}</div>`).join('');
-
-  const p = pendientes();
-  $('#decidir').innerHTML = dec.length ? dec.map(r => tarjeta(r, p[r.id])).join('') :
-    `<div class="vacio">Nada pendiente. ${curso.length ? `La cadena tiene ${curso.length} reels en producción.` : 'Cuando la sesión programada termine un reel, su previa aparecerá aquí.'}</div>`;
+  $('#decidir-s').hidden = !dec.length;
+  const p = pendientes(); $('#decidir').innerHTML = dec.map(r => tarjeta(r, p[r.id])).join('');
+  pintarDias();
+  const u = [...FILAS].reverse().find(f => f.vistas != null) || FILAS.at(-1);
+  $('#ultimo').innerHTML = u ? fichaCorta(u) : '<div class="vacio">Todavía nada publicado.</div>';
+  $('#voz').innerHTML = tarjetaVoz();
   $('#ins-top').innerHTML = insights().filter(i => i.tipo !== 'dato').slice(0, 3).map(icard).join('') || '<div class="vacio">Aún no hay métricas suficientes.</div>';
-
-  const dias = {}; for (const c of D.calendario) { const k = fecha(c.franja, { weekday:'long', day:'numeric', month:'short' }); (dias[k] ||= []).push(c) }
-  const huecos = D.calendario.filter(c => !c.reel).length;
-  $('#cal-sub').textContent = huecos === D.calendario.length ? 'Cola vacía: las franjas se saltan hasta que apruebes una final' : `${D.calendario.length - huecos} de ${D.calendario.length} franjas cubiertas`;
-  $('#cal').innerHTML = Object.entries(dias).slice(0, 7).map(([d, cs]) => `<div class="dia"><h4>${esc(d)}</h4>${cs.map(c => {
-    const r = c.reel && D.reels.find(x => x.id === c.reel);
-    return `<div class="slot ${r ? 'lleno' : 'libre'}"><b>${fecha(c.franja, { hour:'2-digit', minute:'2-digit' })}</b><span>${r ? esc(r.id + ' · ' + r.titulo) : 'Libre'}</span></div>` }).join('')}</div>`).join('');
+}
+function fichaCorta(u){
+  const F = conDatos(), medV = median(F.map(f => f.vistas)), medR = median(F.map(f => f.ret));
+  const nueva = FILAS.at(-1), aviso = nueva && nueva !== u ? `<div class="sub">${esc(nueva.id)} (${hace(nueva.fecha)}) aún no tiene métricas.</div>` : '';
+  return `<div class="panel pad" style="display:flex;gap:14px;cursor:pointer" onclick="abrir('${u.id}')">
+    <div class="thumb" style="width:96px;flex:none;align-self:flex-start">${thumbHTML(u.r, true)}</div>
+    <div style="display:flex;flex-direction:column;gap:8px;min-width:0;flex:1">
+      <div class="meta"><span class="pill">${esc(u.id)}</span><span class="sub">${u.fecha ? hace(u.fecha) : ''}</span></div>
+      <h3 style="font-size:1rem">${esc(u.titulo)}</h3>
+      ${u.vistas != null ? `<div class="mgrid"><div><span>Vistas</span><b>${fmtN(u.vistas)}</b>${cmp(u.vistas, medV)}</div><div><span>Retención</span><b>${pct(u.ret)}</b>${cmp(u.ret, medR)}</div><div><span>Guardados</span><b>${fmtN(u.gua)}</b></div></div>` : '<div class="sub">Sin métricas todavía.</div>'}
+      ${aviso}</div></div>`;
+}
+const cmp = (a, b) => a == null || b == null || !b ? '' : `<small class="${a >= b ? 'up' : 'down'}">${a >= b ? '▲' : '▼'} ${Math.round(Math.abs(a / b - 1) * 100)} % vs mediana</small>`;
+function pintarDias(){
+  const D = DATA, porDia = {}, hoyK = diaKey(new Date());
+  for (const f of FILAS) if (f.fecha) (porDia[diaKey(f.fecha)] ||= []).push({ t: 'pub', f });
+  for (const c of D.calendario) (porDia[diaKey(c.franja)] ||= []).push({ t: c.reel ? 'cola' : 'libre', c });
+  const dias = []; for (let k = -7; k < 7; k++) dias.push(new Date(Date.now() + k * 864e5));
+  $('#dias').innerHTML = dias.map(d => { const k = diaKey(d), it = porDia[k] || [], pas = k < hoyK;
+    return `<div class="dia${k === hoyK ? ' hoy' : ''}${pas ? ' pasado' : ''}"><h4>${k === hoyK ? 'Hoy' : fecha(d, { weekday: 'short', day: 'numeric' })}</h4>${it.map(x =>
+      x.t === 'pub' ? `<div class="slot pub" onclick="abrir('${x.f.id}')" data-tip="${esc(x.f.titulo)}"><b>${fecha(x.f.fecha, { hour: '2-digit', minute: '2-digit' })} · ${esc(x.f.id)}</b><span>${x.f.vistas != null ? fmtN(x.f.vistas) + ' vistas' : 'publicado'}</span></div>`
+      : x.t === 'cola' ? `<div class="slot cola"><b>${fecha(x.c.franja, { hour: '2-digit', minute: '2-digit' })} · ${esc(x.c.reel)}</b><span>en cola</span></div>`
+      : `<div class="slot libre"><b>${fecha(x.c.franja, { hour: '2-digit', minute: '2-digit' })}</b><span>libre</span></div>`).join('') || (pas ? '<span class="sub" style="font-size:.74rem">—</span>' : '')}</div>` }).join('');
+  const libres = D.calendario.slice(0, 14).filter(c => !c.reel).length;
+  $('#cal-sub').textContent = `7 días atrás y 7 por delante · ${libres ? libres + ' franjas libres' : 'todas las franjas cubiertas'}`;
+  requestAnimationFrame(() => { const h = $('#dias .hoy'); if (h) $('#dias').scrollLeft = h.offsetLeft - $('#dias').offsetLeft - 8 });
 }
 
 // ---------- vídeos ----------
 const GRUPOS = { todos: ['Todos', () => true], decidir: ['Por decidir', r => ['previa','final'].includes(r.estado)], produccion: ['En producción', r => ['guion','fallo','cambios','voz_ok','pausado'].includes(r.estado)],
   cola: ['En cola', r => r.estado === 'aprobado'], publicados: ['Publicados', r => r.estado === 'publicado'], descartados: ['Descartados', r => r.estado === 'descartado'] };
+const videoDe = r => r.estado === 'publicado' ? (r.video_publicado || r.final?.mp4 || r.previa?.mp4) : ['final','aprobado'].includes(r.estado) ? (r.final?.mp4 || r.previa?.mp4) : r.previa?.mp4;
+function thumbHTML(r, mini){
+  if (r.poster) return `<img src="${esc(r.poster)}" alt="" loading="lazy">`;
+  const v = videoDe(r); if (v) return `<video muted playsinline preload="none" data-src="${esc(v)}#t=1"></video>`;
+  return `<div class="ph"><b>${esc(r.id)}</b>${mini ? '' : `<span>${esc(r.titulo)}</span>`}</div>`;
+}
 function pintarVideos(){
   const R = DATA.reels;
-  $('#filtros').innerHTML = Object.entries(GRUPOS).map(([k, [t, f]]) => `<button class="fchip" type="button" aria-pressed="${FILTRO === k}" onclick="FILTRO='${k}';pintarVideos()">${t} · ${R.filter(f).length}</button>`).join('') +
-    `<input class="buscar" type="search" placeholder="Buscar por título o ID" value="${esc(BUSCA)}" oninput="BUSCA=this.value;pintarBiblio()">`;
+  $('#filtros').innerHTML = Object.entries(GRUPOS).map(([k, [t, f]]) => `<button class="chip" type="button" aria-pressed="${UI.filtro === k}" onclick="UI.filtro='${k}';pintarVideos()">${t}<span class="c">${R.filter(f).length}</span></button>`).join('');
   pintarBiblio();
 }
 function pintarBiblio(){
-  const f = GRUPOS[FILTRO][1], b = BUSCA.trim().toLowerCase(), byId = Object.fromEntries(FILAS.map(x => [x.id, x]));
-  const maxV = Math.max(1, ...FILAS.map(x => x.vistas || 0));
-  const orden = { previa: 0, final: 0, cambios: 1, fallo: 1, voz_ok: 2, aprobado: 3, guion: 4, pausado: 5, publicado: 6, descartado: 7 };
-  const R = DATA.reels.filter(f).filter(r => !b || (r.id + ' ' + r.titulo).toLowerCase().includes(b))
-    .sort((x, y) => (orden[x.estado] - orden[y.estado]) || ((byId[y.id]?.fecha || 0) - (byId[x.id]?.fecha || 0)) || (+x.id.slice(1) - +y.id.slice(1)));
+  const f = GRUPOS[UI.filtro][1], b = UI.busca.trim().toLowerCase(), F = conDatos();
+  const top = q(F.map(x => x.vistas), .85), medV = median(F.map(x => x.vistas));
+  const pri = { previa: 0, final: 0, cambios: 1, fallo: 1, voz_ok: 2, aprobado: 3, guion: 4, pausado: 5, publicado: 6, descartado: 7 };
+  const val = (r, k) => byId(r.id)?.[k] ?? -1;
+  const R = DATA.reels.filter(f).filter(r => !b || (r.id + ' ' + r.titulo + ' ' + (r.texto_publicado || r.texto || '')).toLowerCase().includes(b))
+    .sort((x, y) => UI.orden === 'estado' ? (pri[x.estado] - pri[y.estado]) || ((byId(y.id)?.fecha || 0) - (byId(x.id)?.fecha || 0)) || (+y.id.slice(1) - +x.id.slice(1))
+      : UI.orden === 'reciente' ? ((byId(y.id)?.fecha || 0) - (byId(x.id)?.fecha || 0)) || (+y.id.slice(1) - +x.id.slice(1)) : val(y, UI.orden) - val(x, UI.orden));
+  UI.lista = R.map(r => r.id);
   $('#vid-sub').textContent = `${R.length} de ${DATA.reels.length}`;
-  $('#biblio').innerHTML = R.map(r => { const x = byId[r.id];
-    return `<button class="vcard" type="button" onclick="abrir('${esc(r.id)}')">
-      <div class="meta">${pill(r.estado)}<span class="pill">${esc(r.id)}</span>${r.duracion ? `<span class="pill num">${Math.round(r.duracion)} s</span>` : ''}</div>
-      <h3>${esc(r.titulo)}</h3>
-      ${x ? `<div class="mini"><span><b>${fmtN(x.vistas)}</b> vistas</span><span><b>${pct(x.ret)}</b> ret.</span><span><b>${fmtN(x.gua)}</b> guard.</span></div>
-        <div class="bar-in" title="Vistas respecto al mejor"><i style="width:${(x.vistas || 0) / maxV * 100}%"></i></div>
-        <div class="sub">${x.fecha ? fecha(x.fecha, { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : ''}</div>`
-      : `<div class="sub">${esc(subEstado(r))}</div>`}
-    </button>` }).join('') || '<div class="vacio">Nada con ese filtro.</div>';
+  $('#biblio').innerHTML = R.map(r => { const x = byId(r.id);
+    const flag = x?.vistas != null ? (x.vistas >= top ? '<span class="flag top">Top</span>' : x.vistas < medV / 2 ? '<span class="flag lo">Flop</span>' : '') : '';
+    return `<button class="tile" type="button" onclick="abrir('${esc(r.id)}')">
+      <div class="thumb">${thumbHTML(r)}<div class="tl"><span class="pill e-${r.estado}"><i></i>${ESTADO[r.estado]}</span><span class="pill">${esc(r.id)}</span></div>
+        ${x?.vistas != null ? `<div class="bl"><span>${ic('eye')}${fmtK(x.vistas)}</span><span>${ic('bm')}${fmtN(x.gua)}</span><span>${pct(x.ret)}</span></div>${flag}` : ''}</div>
+      <h3>${esc(r.titulo)}</h3><div class="sub">${x?.fecha ? fecha(x.fecha, { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : esc(subEstado(r))}</div></button>` }).join('') || '<div class="vacio">Nada con ese filtro.</div>';
+  lazyVideos();
 }
+const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { const v = e.target; v.src = v.dataset.src; v.preload = 'metadata'; io.unobserve(v) } }), { rootMargin: '200px' }) : null;
+function lazyVideos(){ $$('video[data-src]:not([src])').forEach(v => io ? io.observe(v) : (v.src = v.dataset.src)) }
 function subEstado(r){
   const h = (r.historial || []).at(-1);
   if (r.estado === 'cambios') return 'Cambios: ' + ((r.cambios || []).at(-1)?.texto || '');
-  if (r.estado === 'fallo') return 'Un control no dio ok; la sesión lo corrige';
+  if (r.estado === 'fallo') return 'Un control no dio ok; se corrige';
   if (r.estado === 'guion') return r.previa ? `v${r.version} · esperando previa nueva` : 'Guion escrito; falta la previa';
-  return h ? `${hace(h.fecha)} · ${h.nota || h.quien || ''}` : '';
+  if (r.estado === 'previa') return `Previa v${r.version}${r.previa?.fecha ? ' · ' + hace(r.previa.fecha) : ''}`;
+  return h ? `${hace(h.fecha)}${h.nota ? ' · ' + h.nota : ''}` : '';
 }
 
-// ficha de un reel
+// ---------- ficha ----------
+let FICHA = null;
 function abrir(id){
-  const r = DATA.reels.find(x => x.id === id); if (!r) return; const x = FILAS.find(f => f.id === id);
-  const v = r.estado === 'publicado' ? (r.video_publicado || r.final?.mp4 || r.previa?.mp4) : r.estado === 'final' || r.estado === 'aprobado' ? (r.final?.mp4 || r.previa?.mp4) : r.previa?.mp4;
-  const F = conDatos(), medV = median(F.map(f => f.vistas)), medG = median(F.map(f => f.guaR)), medR = median(F.map(f => f.ret));
-  const cmp = (a, b) => a == null || b == null ? '' : `<small class="${a >= b ? 'up' : 'down'}">${a >= b ? '▲' : '▼'} ${Math.round(Math.abs(a / b - 1) * 100)} %</small>`;
+  const r = DATA.reels.find(x => x.id === id); if (!r) return; FICHA = id; const x = byId(id);
+  const lista = UI.lista.includes(id) ? UI.lista : DATA.reels.map(r => r.id), k = lista.indexOf(id);
+  const v = videoDe(r), F = conDatos(), medV = median(F.map(f => f.vistas)), medR = median(F.map(f => f.ret)), medG = median(F.map(f => f.guaR)), medC = median(F.map(f => f.comR));
   const puesto = x?.vistas != null ? [...F].sort((a, b) => b.vistas - a.vistas).findIndex(f => f.id === id) + 1 : null;
+  const texto = x?.texto || r.texto_publicado || r.texto;
   $('#ficha').innerHTML = `<div class="ficha-in">
-    <div class="ficha-v">${v ? `<video controls playsinline preload="metadata" src="${esc(v)}#t=0.5"></video>` : '<span class="sub" style="padding:20px;color:#999">Sin vídeo todavía</span>'}</div>
+    <div class="ficha-v">${v ? `<video controls playsinline preload="metadata" ${r.poster ? `poster="${esc(r.poster)}"` : ''} src="${esc(v)}#t=0.5"></video>` : `<div class="thumb" style="width:60%;border:0">${thumbHTML(r)}</div>`}</div>
     <div class="ficha-b">
       <div class="ficha-top"><div class="meta">${pill(r.estado)}<span class="pill">${esc(r.id)} · v${r.version}</span>${r.duracion ? `<span class="pill num">${Math.round(r.duracion)} s</span>` : ''}</div>
-        <button class="iconbtn" type="button" onclick="$('#ficha').close()">Cerrar</button></div>
-      <h2 style="text-transform:none;font-size:1.2rem">${esc(r.titulo)}</h2>
+        <div class="acciones" style="gap:4px"><button class="ib" type="button" aria-label="Anterior" ${k > 0 ? `onclick="abrir('${lista[k-1]}')"` : 'disabled'}>${ic('left')}</button><span class="sub num">${k + 1}/${lista.length}</span><button class="ib" type="button" aria-label="Siguiente" ${k < lista.length - 1 ? `onclick="abrir('${lista[k+1]}')"` : 'disabled'}>${ic('right')}</button><button class="ib" type="button" aria-label="Cerrar" onclick="$('#ficha').close()">${ic('x')}</button></div></div>
+      <h2 style="font-size:1.25rem;line-height:1.25">${esc(r.titulo)}</h2>
+      ${x ? `<div class="gancho">${esc(x.gancho)}</div>` : ''}
       ${x?.vistas != null ? `<div class="mgrid">
         <div><span>Vistas</span><b>${fmtN(x.vistas)}</b>${cmp(x.vistas, medV)}</div>
         <div><span>Retención</span><b>${pct(x.ret)}</b>${cmp(x.ret, medR)}</div>
-        <div><span>Guardados</span><b>${fmtN(x.gua)}</b><small>${fmt1(x.guaR)}/1.000</small></div>
-        <div><span>Compartidos</span><b>${fmtN(x.com)}</b><small>${fmt1(x.comR)}/1.000</small></div>
+        <div><span>Guardados</span><b>${fmtN(x.gua)}</b>${cmp(x.guaR, medG)}</div>
+        <div><span>Compartidos</span><b>${fmtN(x.com)}</b>${cmp(x.comR, medC)}</div>
         ${x.alcance != null ? `<div><span>Alcance</span><b>${fmtN(x.alcance)}</b></div>` : ''}
         ${x.mg != null ? `<div><span>Me gusta</span><b>${fmtN(x.mg)}</b></div>` : ''}
         ${x.coment != null ? `<div><span>Comentarios</span><b>${fmtN(x.coment)}</b></div>` : ''}
-        <div><span>Puesto</span><b>${puesto} / ${F.length}</b></div></div>
-        <div class="sub">Comparado con la mediana de la cuenta. Medido ${x.medido ? hace(x.medido) : '—'} · tema ${esc(x.tema)} · gancho «${esc(x.tipo.toLowerCase())}» · ${esc(x.franja || '')}</div>
-        ${(x.m.serie || []).length > 1 ? `<div>${sparkVistas(x.m.serie)}</div>` : ''}` : r.estado === 'publicado' ? '<div class="aviso">Publicado, pero sin métricas todavía: salen en la próxima medición.</div>' : ''}
-      ${r.estado === 'previa' ? `<div class="coste">Voz de ElevenLabs al aprobar: <b>${r.caracteres == null ? '¿?' : fmtN(r.caracteres) + ' caracteres'}</b></div>` : ''}
+        <div><span>Puesto</span><b>${puesto} / ${F.length}</b><small class="sub">por vistas</small></div></div>
+        <div class="meta"><span class="pill">${esc(x.tema)}</span><span class="pill">Gancho: ${esc(x.tipo.toLowerCase())}</span><span class="pill">${esc(x.formato)}</span><span class="pill">${esc(x.franja || '')}</span><span class="sub">medido ${x.medido ? hace(x.medido) : '—'}</span></div>
+        ${(x.m.serie || []).length > 1 ? sparkVistas(x.m.serie) : ''}` : r.estado === 'publicado' ? '<div class="aviso">Publicado, pero sin métricas todavía: salen en la próxima medición.</div>' : ''}
+      ${r.estado === 'previa' ? `<div class="coste">Voz de ElevenLabs al aprobar: <b>${r.caracteres == null ? '¿?' : fmtN(r.caracteres) + ' caracteres'}</b>${voz().restantes != null && r.caracteres ? ` · quedarán ${fmtN(voz().restantes - r.caracteres)}` : ''}</div>` : ''}
       ${(r.errores || []).length ? `<div class="aviso bad">Último error: ${esc(r.errores.at(-1).error.slice(-220))}</div>` : ''}
       ${(r.cambios || []).filter(c => !c.hecho).map(c => `<div class="aviso">Cambios pedidos: ${esc(c.texto)}</div>`).join('')}
       <div id="z-${esc(r.id)}">${accionesReel(r, pendientes()[r.id])}</div>
-      <div><div class="sub" style="margin-bottom:4px">Texto de la publicación</div><div class="texto">${esc(x?.m?.texto || r.texto)}</div></div>
-      <details ${r.estado !== 'publicado' ? 'open' : ''}><summary>Guion (${r.guion.length} frases)</summary><ol>${r.guion.map(l => `<li>${esc(l.replace(/\*/g, ''))}</li>`).join('')}</ol></details>
+      <div><div class="sec-h" style="margin-bottom:4px"><span class="sub">Texto de la publicación</span><button class="btn sm" type="button" onclick="copiar(${JSON.stringify(texto || '').replace(/"/g, '&quot;')})">${ic('copy')}Copiar</button></div><div class="texto">${esc(texto)}</div></div>
+      <details ${['publicado','descartado'].includes(r.estado) ? '' : 'open'}><summary>Guion (${r.guion.length} frases)</summary><ol>${r.guion.map(l => `<li>${esc(l.replace(/\*/g, ''))}</li>`).join('')}</ol></details>
       ${(r.historial || []).length ? `<details><summary>Historial</summary><ol class="hist">${r.historial.slice().reverse().map(h => `<li>${fecha(h.fecha, { day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' })} · ${esc(h.de || 'alta')} → <b>${esc(h.a)}</b> · ${esc(h.quien || '')}${h.nota ? ' · ' + esc(h.nota) : ''}</li>`).join('')}</ol></details>` : ''}
-      <div class="meta">${r.ig?.permalink ? `<a class="btn" href="${esc(r.ig.permalink)}" target="_blank" rel="noopener">Ver en Instagram</a>` : ''}
-        ${r.issue ? `<a class="btn" href="https://github.com/${REPO}/issues/${r.issue}" target="_blank" rel="noopener">Issue #${r.issue}</a>` : ''}
-        ${(r.final || r.previa)?.tira ? `<a class="btn" href="${esc((r.final || r.previa).tira)}" target="_blank" rel="noopener">Tira a 1 fps</a>` : ''}
-        ${v ? `<a class="btn" href="${esc(v)}" target="_blank" rel="noopener">Descargar MP4</a>` : ''}</div>
+      <div class="acciones">${r.ig?.permalink ? `<a class="btn sm" href="${esc(r.ig.permalink)}" target="_blank" rel="noopener">${ic('share')}Instagram</a>` : ''}
+        ${r.issue ? `<a class="btn sm" href="https://github.com/${REPO}/issues/${r.issue}" target="_blank" rel="noopener">Issue #${r.issue}</a>` : ''}
+        ${(r.final || r.previa)?.tira ? `<a class="btn sm" href="${esc((r.final || r.previa).tira)}" target="_blank" rel="noopener">Tira a 1 fps</a>` : ''}
+        ${v ? `<a class="btn sm" href="${esc(v)}" target="_blank" rel="noopener">${ic('dl')}MP4</a>` : ''}</div>
     </div></div>`;
-  $('#ficha').showModal();
+  if (!$('#ficha').open) $('#ficha').showModal();
+  $('#ficha .ficha-b').scrollTop = 0;
 }
 $('#ficha').addEventListener('click', e => { if (e.target.id === 'ficha') $('#ficha').close() });
-$('#ficha').addEventListener('close', () => { const v = $('#ficha video'); if (v) v.pause() });
-
+$('#ficha').addEventListener('close', () => { const v = $('#ficha video'); if (v) v.pause(); FICHA = null });
+async function copiar(t){ try { await navigator.clipboard.writeText(t); toast('Texto copiado') } catch { toast('No se pudo copiar') } }
 function sparkVistas(serie){
   const s = serie.filter(p => p.vistas != null); if (s.length < 2) return '';
-  const W = 300, H = 60, t0 = new Date(s[0].t), t1 = new Date(s.at(-1).t), mx = Math.max(...s.map(p => p.vistas));
+  const W = 320, H = 64, t0 = new Date(s[0].t), t1 = new Date(s.at(-1).t), mx = Math.max(...s.map(p => p.vistas));
   const X = p => (new Date(p.t) - t0) / Math.max(1, t1 - t0) * (W - 10) + 5, Y = p => H - 8 - p.vistas / mx * (H - 16);
-  return `<div class="chart" style="padding:10px"><div class="sub" style="margin:0">Vistas acumuladas por día de medición</div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolución de vistas">
+  return `<div class="chart" style="padding:10px 12px"><div class="sub" style="margin:0">Vistas acumuladas en cada medición</div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolución de vistas">
     <polyline fill="none" stroke="var(--fg)" stroke-width="2" points="${s.map(p => X(p) + ',' + Y(p)).join(' ')}"/>
     ${s.map(p => `<circle class="mk" cx="${X(p)}" cy="${Y(p)}" r="4" data-tip="${esc(fecha(p.t, { day:'numeric', month:'short' }) + ': ' + fmtN(p.vistas) + ' vistas')}"/>`).join('')}</svg></div>`;
 }
-
 function accionesReel(r, pend){
   if (pend) return `<div class="procesando"><span class="spin"></span>${esc(pend.msg)}</div>`;
-  const b = (cmd, t, cls = '') => `<button class="btn ${cls}" type="button" onclick="pedir('${r.id}','${cmd}')">${t}</button>`;
   const set = { previa: [['ok-voz','Aprobar voz','primary'],['ok-todo','Voz y publicar'],['cambios','Pedir cambios'],['descartar','Descartar','danger']],
     final: [['publicar','Publicar','primary'],['cambios','Pedir cambios'],['descartar','Descartar','danger']],
     aprobado: [['cambios','Sacar de la cola y cambiar'],['pausar','Pausar']],
     guion: [['cambios','Pedir cambios'],['pausar','Pausar'],['descartar','Descartar','danger']], fallo: [['cambios','Pedir cambios'],['descartar','Descartar','danger']],
     cambios: [['descartar','Descartar','danger']], pausado: [['reanudar','Reanudar','primary'],['descartar','Descartar','danger']] }[r.estado];
   if (!set) return '';
-  if (!r.issue) return `<div class="sub">Sin issue todavía: las órdenes se podrán dar cuando la cadena saque su previa.</div>`;
-  return `<div class="acciones">${set.map(a => b(...a)).join('')}</div>`;
+  if (!r.issue) return `<div class="sub">Sin issue todavía: podrás dar órdenes cuando la cadena saque su previa.</div>`;
+  return `<div class="acciones">${set.map(([c, t, cls]) => `<button class="btn ${cls || ''}" type="button" onclick="pedir('${r.id}','${c}',this)">${t}</button>`).join('')}</div>`;
 }
 function tarjeta(r, pend){
   const v = r.estado === 'final' ? r.final : r.previa;
-  return `<article class="card urgente" id="c-${esc(r.id)}">
-    ${v?.mp4 ? `<video class="video" controls playsinline preload="metadata" src="${esc(v.mp4)}#t=0.5"></video>` : ''}
-    <div class="card-body">
+  return `<article class="card">
+    ${v?.mp4 ? `<video controls playsinline preload="metadata" src="${esc(v.mp4)}#t=0.5"></video>` : ''}
+    <div class="card-b">
       <div class="meta">${pill(r.estado)}<span class="pill">${esc(r.id)} · v${r.version}</span>${r.duracion ? `<span class="pill num">${Math.round(r.duracion)} s</span>` : ''}</div>
       <h3>${esc(r.titulo)}</h3>
-      ${r.estado === 'previa' ? `<div class="coste">Voz de ElevenLabs al aprobar: <b>${r.caracteres == null ? '¿?' : fmtN(r.caracteres) + ' caracteres'}</b>${r.caracteres === 0 ? ' (ya pagada)' : ''}</div>` : `<div class="coste">Esta es la versión exacta que se publicará con la voz final.</div>`}
+      ${r.estado === 'previa' ? `<div class="coste">Voz de ElevenLabs al aprobar: <b>${r.caracteres == null ? '¿?' : fmtN(r.caracteres) + ' caracteres'}</b>${r.caracteres === 0 ? ' (ya pagada)' : ''}${voz().restantes != null && r.caracteres ? ` · quedarán ${fmtN(voz().restantes - r.caracteres)}` : ''}</div>` : `<div class="coste">Esta es la versión exacta que se publicará con la voz final.</div>`}
       ${(r.errores || []).length ? `<div class="aviso bad">Último error al publicar: ${esc(r.errores.at(-1).error.slice(-220))}</div>` : ''}
-      <div><div class="sub" style="margin-bottom:4px">Texto de la publicación</div><div class="texto">${esc(r.texto)}</div></div>
-      <details><summary>Guion (${r.guion.length} frases)</summary><ol>${r.guion.map(l => `<li>${esc(l.replace(/\*/g, ''))}</li>`).join('')}</ol></details>
+      <details><summary>Texto y guion</summary><div class="texto" style="margin-top:8px">${esc(r.texto)}</div><ol>${r.guion.map(l => `<li>${esc(l.replace(/\*/g, ''))}</li>`).join('')}</ol></details>
       <div class="meta"><a class="sub" href="#" onclick="abrir('${esc(r.id)}');return false">Abrir ficha</a>${v?.tira ? `<a class="sub" href="${esc(v.tira)}" target="_blank" rel="noopener">Tira a 1 fps</a>` : ''}${r.issue ? `<a class="sub" href="https://github.com/${REPO}/issues/${r.issue}" target="_blank" rel="noopener">Issue #${r.issue}</a>` : ''}</div>
       <div id="c-z-${esc(r.id)}">${accionesReel(r, pend)}</div>
     </div></article>`;
 }
 
 // ---------- gráficas (SVG a mano, una serie cada una) ----------
-function barras(items, { valor, etiqueta, tip, ref, alto = 220, hl, lo, fmtV = fmtN, rot = false }){
-  if (!items.length) return '<div class="sub">Sin datos.</div>';
-  const W = Math.max(320, items.length * 26 + 50), H = alto, L = 44, B = rot ? 46 : 26, T = 14;
-  const mx = Math.max(...items.map(valor), ref || 0) * 1.08 || 1, bw = Math.min(72, (W - L - 8) / items.length);
-  const Y = v => T + (H - T - B) * (1 - v / mx);
-  const ticks = [0, .5, 1].map(f => mx / 1.08 * f);
+function barras(items, { valor, etiqueta, tip, ref, alto = 220, hl, lo, fmtV = fmtN, rot = false, cap = 72 }){
+  if (!items.length) return '<div class="sub">Sin datos en este periodo.</div>';
+  const W = Math.max(cap > 72 ? 560 : 320, items.length * 26 + 50), H = alto, L = 44, B = rot ? 46 : 26, T = 14;
+  const mx = Math.max(...items.map(valor), ref || 0) * 1.08 || 1, bw = Math.min(cap, (W - L - 8) / items.length);
+  const Y = v => T + (H - T - B) * (1 - v / mx), ticks = [0, .5, 1].map(f => mx / 1.08 * f);
   return `<div style="overflow-x:auto"><svg viewBox="0 0 ${W} ${H}" style="min-width:${Math.min(W, 900)}px" role="img">
     ${ticks.map(t => `<line class="ax" x1="${L}" x2="${W}" y1="${Y(t)}" y2="${Y(t)}" stroke-opacity=".6"/><text x="${L - 6}" y="${Y(t) + 4}" text-anchor="end">${fmtV(t)}</text>`).join('')}
-    ${items.map((it, i) => { const v = valor(it), x = L + i * bw + 2, w = Math.max(2, bw - 4), y = Y(v), h = Y(0) - y;
+    ${items.map((it, i) => { const v = valor(it) || 0, x = L + i * bw + 2, w = Math.max(2, bw - 4), y = Y(v), h = Y(0) - y;
       const cls = hl && hl(it) ? 'mk hl' : lo && lo(it) ? 'mk lo' : 'mk';
-      return `<path class="${cls}" d="M${x},${Y(0)}V${y + Math.min(4, h)}q0,-4 4,-4h${w - 8}q4,0 4,4V${Y(0)}Z" data-tip="${esc(tip(it))}" ${it.id ? `data-id="${esc(it.id)}" style="cursor:pointer"` : ''}/>
+      return `<path class="${cls}" d="M${x},${Y(0)}V${y + Math.min(4, h)}q0,-${Math.min(4, h)} ${Math.min(4, w / 2)},-${Math.min(4, h)}h${Math.max(0, w - 8)}q${Math.min(4, w / 2)},0 ${Math.min(4, w / 2)},${Math.min(4, h)}V${Y(0)}Z" data-tip="${esc(tip(it))}" ${it.id ? `data-id="${esc(it.id)}" style="cursor:pointer"` : ''}/>
         <text x="${x + w / 2}" y="${H - B + 14}" text-anchor="${rot ? 'end' : 'middle'}" ${rot ? `transform="rotate(-35 ${x + w / 2} ${H - B + 14})"` : ''}>${esc(etiqueta(it))}</text>` }).join('')}
     ${ref != null ? `<line class="med" x1="${L}" x2="${W}" y1="${Y(ref)}" y2="${Y(ref)}"/><text class="lbl" x="${L + 6}" y="${Y(ref) - 6}" paint-order="stroke" stroke="var(--surface)" stroke-width="5" stroke-linejoin="round">mediana ${fmtV(ref)}</text>` : ''}
     <line class="ax" x1="${L}" x2="${W}" y1="${Y(0)}" y2="${Y(0)}"/></svg></div>`;
 }
 function dispersion(F){
   const P = F.filter(f => f.ret != null && f.vistas != null); if (P.length < 2) return '<div class="sub">Faltan datos de retención.</div>';
-  const W = 460, H = 260, L = 48, B = 30, T = 10, R = 10;
+  const W = 460, H = 260, L = 48, B = 30, T = 10, R = 14;
   const xm = Math.max(...P.map(f => f.ret)) * 1.1, ym = Math.max(...P.map(f => f.vistas)) * 1.1;
-  const X = v => L + (W - L - R) * v / xm, Y = v => T + (H - T - B) * (1 - v / ym), mv = median(P.map(f => f.vistas));
+  const X = v => L + (W - L - R) * v / xm, Y = v => T + (H - T - B) * (1 - v / ym), mv = median(P.map(f => f.vistas)), t85 = q(P.map(p => p.vistas), .85);
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Retención frente a vistas">
     ${[0, .5, 1].map(f => `<line class="ax" x1="${L}" x2="${W - R}" y1="${Y(ym / 1.1 * f)}" y2="${Y(ym / 1.1 * f)}" stroke-opacity=".6"/><text x="${L - 6}" y="${Y(ym / 1.1 * f) + 4}" text-anchor="end">${fmtN(ym / 1.1 * f)}</text>`).join('')}
-    ${[0, .1, .2, .3, .4, .5].filter(v => v <= xm).map(v => `<text x="${X(v)}" y="${H - 10}" text-anchor="middle">${v * 100} %</text>`).join('')}
+    ${[0, .1, .2, .3, .4, .5, .6].filter(v => v <= xm).map(v => `<text x="${X(v)}" y="${H - 10}" text-anchor="middle">${Math.round(v * 100)} %</text>`).join('')}
     <text x="${W - R}" y="${H - 22}" text-anchor="end">retención →</text>
     <line class="med" x1="${L}" x2="${W - R}" y1="${Y(mv)}" y2="${Y(mv)}"/>
-    ${P.map(f => `<circle class="mk${f.vistas < mv / 2 ? ' lo' : ''}" cx="${X(f.ret)}" cy="${Y(f.vistas)}" r="6" stroke="var(--surface)" stroke-width="2" data-id="${f.id}" style="cursor:pointer" data-tip="${esc(`${f.id} · ${f.titulo}\n${fmtN(f.vistas)} vistas · ${pct(f.ret)} retención`)}"/>`).join('')}
-    ${P.filter(f => f.vistas >= q(P.map(p => p.vistas), .85) || f.vistas < mv / 2).map(f => `<text class="lbl" x="${X(f.ret) + 9}" y="${Y(f.vistas) + 4}">${f.id}</text>`).join('')}</svg>`;
+    ${P.map(f => `<circle class="mk${f.vistas < mv / 2 ? ' lo' : f.vistas >= t85 ? ' hl' : ''}" cx="${X(f.ret)}" cy="${Y(f.vistas)}" r="6" stroke="var(--surface)" stroke-width="2" data-id="${f.id}" style="cursor:pointer" data-tip="${esc(`${f.id} · ${f.titulo}\n${fmtN(f.vistas)} vistas · ${pct(f.ret)} retención`)}"/>`).join('')}
+    ${P.filter(f => f.vistas >= t85 || f.vistas < mv / 2).map(f => `<text class="lbl" x="${X(f.ret) + 9}" y="${Y(f.vistas) + 4}">${f.id}</text>`).join('')}</svg>`;
 }
 function linea(serie, fmtV = fmtN){
   const s = serie.filter(p => p.n != null); if (s.length < 2) return '';
@@ -637,114 +780,113 @@ function linea(serie, fmtV = fmtN){
     <text x="${L}" y="${H - 6}">${esc(fecha(s[0].d + 'T12:00', { day:'numeric', month:'short' }))}</text><text x="${W}" y="${H - 6}" text-anchor="end">${esc(fecha(s.at(-1).d + 'T12:00', { day:'numeric', month:'short' }))}</text></svg>`;
 }
 
-// ---------- estadísticas ----------
-const DIMS = { tema: 'Tema', tipo: 'Tipo de gancho', formato: 'Formato', franja: 'Hora de publicación', dia: 'Día de la semana', durG: 'Duración', ritmo: 'Separación con el anterior' };
+// ---------- datos ----------
+const DIMS = { tema: 'Tema', tipo: 'Tipo de gancho', formato: 'Formato', franja: 'Hora', dia: 'Día', durG: 'Duración', ritmo: 'Separación' };
+const METRICAS = { vistas: ['Vistas', f => f.vistas, fmtN], ret: ['Retención', f => f.ret, pct], guaR: ['Guardados / 1.000', f => f.guaR, fmt1], comR: ['Compartidos / 1.000', f => f.comR, fmt1] };
 function grupos(F, k){ const g = {}; for (const f of F) if (f[k] != null) (g[f[k]] ||= []).push(f);
   return Object.entries(g).map(([n, fs]) => ({ n, fs, k: fs.length, v: median(fs.map(f => f.vistas)), g: median(fs.map(f => f.guaR)), r: median(fs.map(f => f.ret)) })).sort((a, b) => b.v - a.v) }
-function pintarEst(){
-  const F = conDatos(), sinDatos = FILAS.filter(f => f.vistas == null);
-  $('#est-aviso').innerHTML = !MET ? '<div class="aviso bad">No hay métricas: lanza «Medir» en Producción.</div>' :
-    `<div class="banner"><div class="t"><b>Fuente:</b> ${esc(MET.fuente || '')} · medido ${hace(MET.generado)}${sinDatos.length ? ` · sin datos todavía: ${sinDatos.map(f => f.id).join(', ')}` : ''}</div></div>`;
-  const medV = median(F.map(f => f.vistas)), seg = seguidores();
+function pintarDatos(){
+  const T = conDatos(), F = enPeriodo(T), sinDatos = FILAS.filter(f => f.vistas == null);
+  $('#est-aviso').innerHTML = !MET ? '<div class="aviso bad">No hay métricas: lanza «Medir» en Cadena.</div>' :
+    `<div class="banner"><div class="t"><b>Fuente:</b> ${esc(MET.fuente || '')} · medido ${hace(MET.generado)}${sinDatos.length ? ` · sin datos todavía: ${sinDatos.map(f => f.id).join(', ')}` : ''}</div><button class="btn sm" type="button" onclick="accion('medir')">Medir ahora</button></div>`;
+  $('#periodo').innerHTML = [['7','7 días'],['14','14 días'],['30','30 días'],['todo','Todo']].map(([k, t]) => `<button class="chip" type="button" aria-pressed="${UI.periodo === k}" onclick="UI.periodo='${k}';pintarDatos()">${t}<span class="c">${k === 'todo' ? T.length : T.filter(f => f.fecha && Date.now() - f.fecha < +k * 864e5).length}</span></button>`).join('');
+  const medV = median(F.map(f => f.vistas)), seg = seguidores(), medAll = median(T.map(f => f.vistas));
   $('#kpis-est').innerHTML = [
-    kpi(fmtN(medV), 'Mediana de vistas', `P25 ${fmtN(q(F.map(f => f.vistas), .25))} · P75 ${fmtN(q(F.map(f => f.vistas), .75))}`),
-    kpi(fmtN(Math.max(...F.map(f => f.vistas), 0)), 'Mejor reel', F.length ? [...F].sort((a, b) => b.vistas - a.vistas)[0].id : ''),
-    kpi(pct(median(F.map(f => f.ret))), 'Retención mediana', 'tiempo visto / duración'),
-    kpi(fmt1(median(F.map(f => f.guaR))), 'Guardados / 1.000', `${fmtN(F.reduce((s, f) => s + (f.gua || 0), 0))} en total`),
-    kpi(fmt1(median(F.map(f => f.comR))), 'Compartidos / 1.000', `${fmtN(F.reduce((s, f) => s + (f.com || 0), 0))} en total`),
-    kpi(seg ? fmtN(seg.n) : '—', 'Seguidores', seg?.d7 != null ? `${seg.d7 >= 0 ? '+' : ''}${fmtN(seg.d7)} en 7 días` : ''),
+    kpi('Reels', F.length, UI.periodo === 'todo' ? 'con métricas' : `en ${UI.periodo} días`),
+    kpi('Mediana de vistas', fmtN(medV), UI.periodo !== 'todo' && medV ? cmp(medV, medAll).replace('vs mediana', 'vs todo') : `P25 ${fmtN(q(F.map(f => f.vistas), .25))} · P75 ${fmtN(q(F.map(f => f.vistas), .75))}`),
+    kpi('Vistas sumadas', fmtK(F.reduce((s, f) => s + (f.vistas || 0), 0))),
+    kpi('Retención', pct(median(F.map(f => f.ret))), 'mediana'),
+    kpi('Guardados / 1.000', fmt1(median(F.map(f => f.guaR))), `${fmtN(F.reduce((s, f) => s + (f.gua || 0), 0))} en total`),
+    kpi('Compartidos / 1.000', fmt1(median(F.map(f => f.comR))), `${fmtN(F.reduce((s, f) => s + (f.com || 0), 0))} en total`),
   ].join('');
-  $('#g-vistas').innerHTML = barras(F, { valor: f => f.vistas, etiqueta: f => f.id, ref: medV, lo: f => f.vistas < medV / 2, hl: f => f.vistas >= q(F.map(x => x.vistas), .85), rot: true,
-    tip: f => `${f.id} · ${f.titulo}\n${fmtN(f.vistas)} vistas · ${pct(f.ret)} ret. · ${fmtN(f.gua)} guardados\n${f.fecha ? fecha(f.fecha, { weekday:'short', day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' }) : ''}` });
+  const [mt, mv, mf] = METRICAS[UI.metrica], ref = median(F.map(mv));
+  $('#metrica').innerHTML = Object.entries(METRICAS).map(([k, [t]]) => `<button class="chip" type="button" aria-pressed="${UI.metrica === k}" onclick="UI.metrica='${k}';pintarDatos()">${t}</button>`).join('');
+  $('#g1-t').textContent = mt + ' por reel';
+  $('#g1-s').textContent = 'En orden de publicación. La línea es la mediana; en amarillo, el 15 % mejor; en gris, menos de la mitad de la mediana. Pulsa una barra para abrir el reel.';
+  const t85 = q(F.map(mv), .85);
+  $('#g-main').innerHTML = barras(F.filter(f => mv(f) != null), { valor: mv, etiqueta: f => f.id, ref, fmtV: mf, lo: f => mv(f) < ref / 2, hl: f => mv(f) >= t85, rot: true,
+    tip: f => `${f.id} · ${f.titulo}\n${mt}: ${mf(mv(f))}\n${fmtN(f.vistas)} vistas · ${pct(f.ret)} ret. · ${fmtN(f.gua)} guardados\n${f.fecha ? fecha(f.fecha, { weekday:'short', day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' }) : ''}` });
   $('#g-scatter').innerHTML = dispersion(F);
   const G = [...F].filter(f => f.guaR != null).sort((a, b) => b.guaR - a.guaR);
-  $('#g-guardados').innerHTML = barras(G, { valor: f => f.guaR, etiqueta: f => f.id, ref: median(G.map(f => f.guaR)), fmtV: fmt1, rot: true, hl: (f) => G.indexOf(f) < 3,
+  $('#g-guardados').innerHTML = barras(G, { valor: f => f.guaR, etiqueta: f => f.id, ref: median(G.map(f => f.guaR)), fmtV: fmt1, rot: true, hl: f => G.indexOf(f) < 3,
     tip: f => `${f.id} · ${f.titulo}\n${fmtN(f.gua)} guardados de ${fmtN(f.vistas)} vistas (${fmt1(f.guaR)} por 1.000)` });
-  $('#dim-f').innerHTML = Object.entries(DIMS).map(([k, t]) => `<button class="fchip" type="button" aria-pressed="${DIM === k}" onclick="DIM='${k}';pintarEst()">${t}</button>`).join('');
-  const gr = grupos(F, DIM);
-  $('#dim-t1').textContent = 'Vistas por ' + DIMS[DIM].toLowerCase();
-  $('#g-dim-v').innerHTML = barras(gr, { valor: g => g.v, etiqueta: g => g.n.replace(/ \(.*\)/, '') + ` (${g.k})`, ref: medV, alto: 200, hl: g => g === gr[0] && g.k >= 2,
+  $('#dim-f').innerHTML = Object.entries(DIMS).map(([k, t]) => `<button class="chip" type="button" aria-pressed="${UI.dim === k}" onclick="UI.dim='${k}';pintarDatos()">${t}</button>`).join('');
+  const gr = grupos(F, UI.dim);
+  $('#dim-t1').textContent = 'Vistas por ' + DIMS[UI.dim].toLowerCase();
+  $('#g-dim-v').innerHTML = barras(gr, { valor: g => g.v, etiqueta: g => g.n.replace(/ \(.*\)/, '') + ` (${g.k})`, ref: medV, alto: 200, cap: 130, hl: g => g === gr[0] && g.k >= 2,
     tip: g => `${g.n}: mediana ${fmtN(g.v)} vistas · ${g.k} reels\n${g.fs.map(f => f.id).join(', ')}` });
   const gg = [...gr].sort((a, b) => b.g - a.g);
-  $('#g-dim-g').innerHTML = barras(gg, { valor: g => g.g || 0, etiqueta: g => g.n.replace(/ \(.*\)/, '') + ` (${g.k})`, ref: median(F.map(f => f.guaR)), fmtV: fmt1, alto: 200, hl: g => g === gg[0] && g.k >= 2,
+  $('#g-dim-g').innerHTML = barras(gg, { valor: g => g.g || 0, etiqueta: g => g.n.replace(/ \(.*\)/, '') + ` (${g.k})`, ref: median(F.map(f => f.guaR)), fmtV: fmt1, alto: 200, cap: 130, hl: g => g === gg[0] && g.k >= 2,
     tip: g => `${g.n}: mediana ${fmt1(g.g)} guardados por 1.000 vistas · ${g.k} reels` });
   const c = MET?.cuenta, ss = c?.serie_seguidores || [], nd = c?.nuevos_dia || [];
-  $('#seg-s').hidden = false;
-  $('#seg-sub').textContent = ss.length > 1 ? 'Total de seguidores en cada medición diaria' : nd.length > 1 ? 'Seguidores nuevos por día (últimos 30 días)' : 'Se empiezan a registrar con la primera medición de la API: vuelve en unos días.';
-  $('#g-seg').innerHTML = ss.length > 1 ? linea(ss) : nd.length > 1 ? barras(nd.map(d => ({ ...d })), { valor: d => d.n, etiqueta: d => d.d.slice(8), tip: d => `${d.d}: +${d.n}`, alto: 160 }) : '';
+  $('#seg-sub').textContent = ss.length > 1 ? 'Total de seguidores en cada medición diaria' : nd.length > 1 ? 'Seguidores nuevos por día (últimos 30 días)' : 'Se empiezan a registrar con la primera medición de la API; vuelve en unos días.';
+  $('#g-seg').innerHTML = ss.length > 1 ? linea(ss) : nd.length > 1 ? barras(nd, { valor: d => d.n, etiqueta: d => d.d.slice(8), tip: d => `${d.d}: +${d.n}`, alto: 160 }) : '';
   pintarTabla();
 }
-const COLS = [['id','Reel'],['titulo','Título','l'],['fecha','Publicado'],['dur','Dur.'],['vistas','Vistas'],['ret','Ret.'],['gua','Guard.'],['guaR','Guard./1k'],['com','Comp.'],['comR','Comp./1k'],['tema','Tema','l'],['tipo','Gancho','l']];
+const COLS = [['id','Reel'],['titulo','Título','l'],['fecha','Publicado'],['dur','Dur.'],['vistas','Vistas'],['ret','Ret.'],['gua','Guard.'],['guaR','Guard./1k'],['com','Comp.'],['comR','Comp./1k'],['tema','Tema','l'],['tipo','Gancho','l'],['formato','Formato','l']];
 function pintarTabla(){
-  const [k, d] = ORDEN; const F = [...FILAS].sort((a, b) => { const x = a[k], y = b[k]; if (x == null) return 1; if (y == null) return -1; return (x > y ? 1 : x < y ? -1 : 0) * d });
+  const [k, d] = UI.tabla, F = [...enPeriodo(FILAS)].sort((a, b) => { const x = a[k], y = b[k]; if (x == null) return 1; if (y == null) return -1; return (x > y ? 1 : x < y ? -1 : 0) * d });
   const cel = (f, c) => c === 'fecha' ? (f.fecha ? fecha(f.fecha, { day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' }) : '—') : c === 'ret' ? pct(f.ret) : ['guaR','comR'].includes(c) ? fmt1(f[c]) : c === 'dur' ? (f.dur ? Math.round(f.dur) + ' s' : '—') : typeof f[c] === 'number' ? fmtN(f[c]) : esc(f[c] ?? '—');
-  $('#tabla').innerHTML = `<thead><tr>${COLS.map(([c, t, l]) => `<th class="${l || ''}" ${c === k ? `aria-sort="${d > 0 ? 'ascending' : 'descending'}"` : ''} onclick="ORDEN=['${c}',ORDEN[0]==='${c}'?-ORDEN[1]:-1];pintarTabla()">${t}${c === k ? (d > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead>
-    <tbody>${F.map(f => `<tr onclick="abrir('${f.id}')">${COLS.map(([c, , l]) => `<td class="${l || ''} num">${cel(f, c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  $('#tabla').innerHTML = `<thead><tr>${COLS.map(([c, t, l]) => `<th class="${l || ''}" ${c === k ? `aria-sort="${d > 0 ? 'ascending' : 'descending'}"` : ''} onclick="UI.tabla=['${c}',UI.tabla[0]==='${c}'?-UI.tabla[1]:-1];pintarTabla()">${t}${c === k ? (d > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr></thead>
+    <tbody>${F.map(f => `<tr onclick="UI.lista=${JSON.stringify(F.map(x => x.id)).replace(/"/g, '&quot;')};abrir('${f.id}')">${COLS.map(([c, , l]) => `<td class="${l || ''} num">${cel(f, c)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+}
+function csv(){
+  const cols = ['id','titulo','fecha','dur','vistas','alcance','ret','gua','guaR','com','comR','mg','coment','tema','tipo','formato','franja','gancho'];
+  const val = (f, c) => c === 'fecha' ? (f.fecha ? f.fecha.toISOString() : '') : f[c] == null ? '' : typeof f[c] === 'number' ? String(Math.round(f[c] * 1000) / 1000).replace('.', ',') : '"' + String(f[c]).replace(/"/g, '""') + '"';
+  const t = [cols.join(';'), ...FILAS.map(f => cols.map(c => val(f, c)).join(';'))].join('\n');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['﻿' + t], { type: 'text/csv' })); a.download = `fasezer0-metricas-${new Date().toISOString().slice(0, 10)}.csv`; a.click();
 }
 
 // ---------- insights ----------
 function insights(){
   const F = conDatos(); if (F.length < 4) return [];
   const out = [], medV = median(F.map(f => f.vistas)), medG = median(F.map(f => f.guaR)), medR = median(F.map(f => f.ret)), medC = median(F.map(f => f.comR));
-  const ids = fs => fs.map(f => f.id).join(', ');
-  const lift = (a, b) => Math.round((a / b - 1) * 100);
-  // 1. techo
+  const lift = (a, b) => Math.round((a / b - 1) * 100), ids = fs => fs.map(f => f.id);
   const top = [...F].sort((a, b) => b.vistas - a.vistas), mx = top[0].vistas;
+  const sinPub = FILAS.at(-1)?.fecha ? (Date.now() - FILAS.at(-1).fecha) / 864e5 : null;
+  if (sinPub != null && sinPub > 2) out.push({ tipo: 'accion', peso: 10, tag: 'Constancia', titulo: `Llevas ${Math.floor(sinPub)} días sin publicar`,
+    texto: `El último reel salió ${hace(FILAS.at(-1).fecha)}. El ritmo de antes era de ${fmt1(FILAS.length / Math.max(1, (FILAS.at(-1).fecha - FILAS[0].fecha) / 864e5))} reels al día. ${DATA.cola.length ? '' : 'La cola está vacía: aprueba previas para que la cadena vuelva a publicar.'}`, ev: `${decisiones().length} por decidir · ${DATA.reels.filter(r => r.estado === 'guion').length} guiones en producción` });
   if (mx < medV * 1.6) out.push({ tipo: 'evitar', peso: 9, tag: 'Alcance', titulo: `Ningún reel ha roto el techo de ~${fmtN(mx)} vistas`,
-    texto: `El mejor (${top[0].id}) hace ${(mx / medV).toFixed(1)}× la mediana (${fmtN(medV)}). Instagram reparte cada reel a un público parecido y no lo empuja más allá. Lo que suele romper ese techo son los compartidos (el reel sale de tus seguidores) y la retención de los 3 primeros segundos.`,
-    ev: `${F.length} reels con datos. Compartidos por 1.000 vistas: mediana ${fmt1(medC)}.` });
-  else out.push({ tipo: 'funciona', peso: 9, tag: 'Alcance', titulo: `${top[0].id} rompió el techo: ${fmtN(mx)} vistas`, texto: `Hace ${(mx / medV).toFixed(1)}× la mediana. Analiza su gancho («${top[0].gancho}») y repite la estructura.`, ev: top[0].titulo });
-  // 2. retención → vistas
+    texto: `El mejor (${top[0].id}) hace ${fmt1(mx / medV)}× la mediana (${fmtN(medV)}). Instagram reparte cada reel a un público parecido y no lo empuja más allá. Lo que suele romper ese techo son los compartidos (el reel sale de tus seguidores) y la retención de los primeros segundos.`,
+    ev: `${F.length} reels con datos · compartidos por 1.000 vistas: mediana ${fmt1(medC)}`, ids: [top[0].id] });
+  else out.push({ tipo: 'funciona', peso: 9, tag: 'Alcance', titulo: `${top[0].id} rompió el techo: ${fmtN(mx)} vistas`, texto: `Hace ${fmt1(mx / medV)}× la mediana. Su gancho: «${top[0].gancho}». Repite la estructura.`, ev: top[0].titulo, ids: [top[0].id] });
   const rRV = pearson(F.map(f => f.ret), F.map(f => f.vistas));
   if (rRV != null) { const altos = F.filter(f => f.ret >= medR), bajos = F.filter(f => f.ret < medR);
     out.push({ tipo: rRV > .3 ? 'funciona' : 'dato', peso: rRV > .3 ? 8 : 3, tag: 'Retención', titulo: rRV > .3 ? 'La retención decide el alcance' : 'La retención no explica sola el alcance',
-      texto: rRV > .3 ? `Los reels que se ven más de ${pct(medR)} de media tienen una mediana de ${fmtN(median(altos.map(f => f.vistas)))} vistas; los que no, ${fmtN(median(bajos.map(f => f.vistas)))}. Cada segundo que ganes en el gancho se traduce en alcance: ve al grano en la primera frase y enseña el número antes de explicarlo.`
-        : `Correlación débil entre retención y vistas. Hay reels con buena retención y poca distribución (fallos de reparto inicial).`,
-      ev: `r = ${rRV.toFixed(2)} · ${F.length} reels` }) }
-  // 3. duración → retención
-  const rDR = pearson(F.map(f => f.dur), F.map(f => f.ret));
-  const gd = grupos(F, 'durG').filter(g => g.k >= 2).sort((a, b) => b.r - a.r);
+      texto: rRV > .3 ? `Los reels que se ven más de un ${pct(medR)} de media tienen una mediana de ${fmtN(median(altos.map(f => f.vistas)))} vistas; los que no, ${fmtN(median(bajos.map(f => f.vistas)))}. Cada segundo que ganes en el gancho se traduce en alcance: ve al grano en la primera frase y enseña el número antes de explicarlo.`
+        : 'Correlación débil entre retención y vistas: hay reels con buena retención y poca distribución (fallos de reparto inicial).', ev: `r = ${rRV.toFixed(2)} · ${F.length} reels` }) }
+  const rDR = pearson(F.map(f => f.dur), F.map(f => f.ret)), gd = grupos(F, 'durG').filter(g => g.k >= 2).sort((a, b) => b.r - a.r);
   if (rDR != null && gd.length >= 2 && Math.abs(rDR) > .2 && gd[0].r - gd.at(-1).r >= .04) out.push({ tipo: 'accion', peso: 7, tag: 'Duración', titulo: `La duración con más retención: ${gd[0].n}`,
-      texto: `${rDR < 0 ? 'Cuanto más largo el reel, menos porcentaje se ve.' : 'Los reels largos no pierden retención: si el contenido aguanta, no hace falta recortar.'} ${gd.map(g => `${g.n}: ${pct(g.r)} de retención (${g.k})`).join(' · ')}.${rDR < 0 ? ' Recorta el punto más flojo de la lista antes de añadir otro.' : ''}`, ev: `r = ${rDR.toFixed(2)} entre duración y retención` });
-  // 4. dimensiones
+    texto: `${rDR < 0 ? 'Cuanto más largo el reel, menos porcentaje se ve.' : 'Los reels largos no pierden retención.'} ${gd.map(g => `${g.n}: ${pct(g.r)} (${g.k})`).join(' · ')}.`, ev: `r = ${rDR.toFixed(2)} entre duración y retención` });
   const NOM = { tema: 'Tema', tipo: 'Gancho', formato: 'Formato', franja: 'Hora', dia: 'Día', ritmo: 'Ritmo' };
   for (const k of Object.keys(NOM)) {
     const gs = grupos(F, k).filter(g => g.k >= 2); if (gs.length < 2) continue;
     const best = gs[0], worst = gs.at(-1), lb = lift(best.v, medV), lw = lift(worst.v, medV);
-    if (lb >= 15 && best.k >= 3) out.push({ tipo: 'funciona', peso: 5 + Math.min(3, best.k / 3), tag: NOM[k], titulo: `${best.n}: ${lb > 0 ? '+' : ''}${lb} % de vistas`,
-      texto: `Los reels de «${best.n}» tienen una mediana de ${fmtN(best.v)} vistas frente a ${fmtN(medV)} de la cuenta${best.g != null ? ` y ${fmt1(best.g)} guardados por 1.000 (cuenta: ${fmt1(medG)})` : ''}.`, ev: `${best.k} reels: ${ids(best.fs)}` });
+    if (lb >= 15 && best.k >= 3) out.push({ tipo: 'funciona', peso: 5 + Math.min(3, best.k / 3), tag: NOM[k], titulo: `${best.n}: +${lb} % de vistas`,
+      texto: `Los reels de «${best.n}» tienen una mediana de ${fmtN(best.v)} vistas frente a ${fmtN(medV)} de la cuenta${best.g != null ? ` y ${fmt1(best.g)} guardados por 1.000 (cuenta: ${fmt1(medG)})` : ''}.`, ev: `${best.k} reels`, ids: ids(best.fs) });
     if (lw <= -25 && worst.k >= 2) out.push({ tipo: 'evitar', peso: 4 + Math.min(3, worst.k / 3), tag: NOM[k], titulo: `${worst.n}: ${lw} % de vistas`,
-      texto: `Mediana de ${fmtN(worst.v)} vistas frente a ${fmtN(medV)}. ${worst.k < 4 ? 'Pocos casos: vigílalo antes de descartarlo.' : 'Es un patrón: reduce este tipo o cambia cómo lo planteas.'}`, ev: `${worst.k} reels: ${ids(worst.fs)}` });
-    // guardados por grupo
+      texto: `Mediana de ${fmtN(worst.v)} vistas frente a ${fmtN(medV)}. ${worst.k < 4 ? 'Pocos casos: vigílalo antes de descartarlo.' : 'Es un patrón: reduce este tipo o cambia cómo lo planteas.'}`, ev: `${worst.k} reels`, ids: ids(worst.fs) });
     const gg = [...gs].sort((a, b) => b.g - a.g)[0];
-    if (gg && gg.g != null && medG && lift(gg.g, medG) >= 40 && gg.k >= 3) out.push({ tipo: 'funciona', peso: 6, tag: 'Guardados · ' + NOM[k], titulo: `«${gg.n}» se guarda ${(gg.g / medG).toFixed(1)}× más`,
-      texto: `${fmt1(gg.g)} guardados por 1.000 vistas frente a ${fmt1(medG)}. Los guardados son la señal de valor que más pesa para que Instagram vuelva a enseñar tu contenido y para que te sigan.`, ev: `${gg.k} reels: ${ids(gg.fs)}` });
+    if (gg && gg.g != null && medG && lift(gg.g, medG) >= 40 && gg.k >= 3) out.push({ tipo: 'funciona', peso: 6, tag: 'Guardados · ' + NOM[k], titulo: `«${gg.n}» se guarda ${fmt1(gg.g / medG)}× más`,
+      texto: `${fmt1(gg.g)} guardados por 1.000 vistas frente a ${fmt1(medG)}. Los guardados son la señal de valor que más pesa para que Instagram vuelva a enseñar tu contenido y para que te sigan.`, ev: `${gg.k} reels`, ids: ids(gg.fs) });
   }
-  // 5. flops
   const flops = F.filter(f => f.vistas < medV / 2);
   if (flops.length) { const comun = k => { const c = {}; flops.forEach(f => c[f[k]] = (c[f[k]] || 0) + 1); const [n, k2] = Object.entries(c).sort((a, b) => b[1] - a[1])[0]; return k2 >= 2 && k2 / flops.length >= .5 ? `${k2} de ${flops.length} son «${n}»` : null };
     const rasgos = ['tipo', 'tema', 'formato'].map(comun).filter(Boolean);
     out.push({ tipo: 'evitar', peso: 8, tag: 'Flops', titulo: `${flops.length} reels por debajo de la mitad de la mediana`,
-      texto: `${flops.map(f => `${f.id} (${fmtN(f.vistas)}): «${f.gancho}»`).join(' · ')}. ${rasgos.length ? 'Qué comparten: ' + rasgos.join('; ') + '.' : 'No comparten tema ni tipo de gancho: el fallo está en la primera frase (sin tensión, abstracta o de nicho).'} Retención mediana de los flops: ${pct(median(flops.map(f => f.ret)))} (cuenta: ${pct(medR)}).`, ev: `${flops.length} de ${F.length}` }) }
-  // 6. valor percibido
+      texto: `${flops.map(f => `${f.id} (${fmtN(f.vistas)}): «${f.gancho}»`).join(' · ')}. ${rasgos.length ? 'Qué comparten: ' + rasgos.join('; ') + '.' : 'No comparten tema ni tipo de gancho: el fallo está en la primera frase (sin tensión, abstracta o de nicho).'} Retención mediana de los flops: ${pct(median(flops.map(f => f.ret)))} (cuenta: ${pct(medR)}).`, ev: `${flops.length} de ${F.length}`, ids: ids(flops) }) }
   const tg = [...F].filter(f => f.guaR != null).sort((a, b) => b.guaR - a.guaR).slice(0, 3);
   if (tg.length) out.push({ tipo: 'funciona', peso: 7, tag: 'Valor percibido', titulo: 'Lo que más se guarda: herramientas con pasos',
-    texto: tg.map(f => `${f.id} «${f.titulo}» (${fmt1(f.guaR)}/1.000)`).join(' · ') + `. Son los reels que la gente quiere volver a consultar: fórmula, tabla o lista que se puede aplicar. Haz más de este molde y pide el guardado en el cierre.`, ev: `Mediana de la cuenta: ${fmt1(medG)} guardados por 1.000 vistas` });
+    texto: tg.map(f => `${f.id} «${f.titulo}» (${fmt1(f.guaR)}/1.000)`).join(' · ') + '. Son los reels que la gente quiere volver a consultar: fórmula, tabla o lista aplicable. Haz más de este molde y pide el guardado en el cierre.', ev: `Mediana de la cuenta: ${fmt1(medG)} guardados por 1.000 vistas`, ids: ids(tg) });
   const tc = [...F].filter(f => f.comR != null).sort((a, b) => b.comR - a.comR).slice(0, 3);
   if (tc.length) out.push({ tipo: 'funciona', peso: 6, tag: 'Compartidos', titulo: 'Lo que más se envía',
-    texto: tc.map(f => `${f.id} «${f.titulo}» (${fmt1(f.comR)}/1.000)`).join(' · ') + '. Se comparte lo que describe a alguien concreto («mándaselo a…»): una situación que el espectador reconoce en otra persona.', ev: `Mediana: ${fmt1(medC)} compartidos por 1.000 vistas` });
-  // 7. tendencia
+    texto: tc.map(f => `${f.id} «${f.titulo}» (${fmt1(f.comR)}/1.000)`).join(' · ') + '. Se comparte lo que describe a alguien concreto: una situación que el espectador reconoce en otra persona («Mándaselo a…»).', ev: `Mediana: ${fmt1(medC)} compartidos por 1.000 vistas`, ids: ids(tc) });
   if (F.length >= 8) { const a = F.slice(-4), b = F.slice(-8, -4), l = lift(median(a.map(f => f.vistas)), median(b.map(f => f.vistas)));
     out.push({ tipo: Math.abs(l) < 15 ? 'dato' : l > 0 ? 'funciona' : 'evitar', peso: Math.abs(l) >= 15 ? 6 : 2, tag: 'Tendencia', titulo: Math.abs(l) < 15 ? 'Rendimiento estable en los últimos reels' : `Últimos 4 reels: ${l > 0 ? '+' : ''}${l} % de vistas`,
-      texto: `Mediana de los 4 últimos con datos (${ids(a)}): ${fmtN(median(a.map(f => f.vistas)))} vistas; de los 4 anteriores: ${fmtN(median(b.map(f => f.vistas)))}.`, ev: 'Compara bloques de 4 reels para no reaccionar a uno solo' }) }
-  // 8. seguidores
+      texto: `Mediana de los 4 últimos con datos: ${fmtN(median(a.map(f => f.vistas)))} vistas; de los 4 anteriores: ${fmtN(median(b.map(f => f.vistas)))}.`, ev: 'Compara bloques de 4 reels para no reaccionar a uno solo', ids: ids(a) }) }
   const seg = seguidores(), pubs7 = FILAS.filter(f => f.fecha && Date.now() - f.fecha < 7 * 864e5).length;
   if (seg?.d7 != null) out.push({ tipo: 'dato', peso: 5, tag: 'Seguidores', titulo: `${seg.d7 >= 0 ? '+' : ''}${fmtN(seg.d7)} seguidores en 7 días`, texto: pubs7 ? `Con ${pubs7} reels publicados esa semana: ${fmt1(seg.d7 / pubs7)} seguidores por reel.` : 'Sin reels publicados esa semana.', ev: `Total: ${fmtN(seg.n)}` });
   else out.push({ tipo: 'dato', peso: 1, tag: 'Seguidores', titulo: 'Seguidores: aún sin serie', texto: 'La API de este token no da seguidores por reel. El panel guarda el total cada mañana; en una semana verás cuántos trae cada reel.', ev: '' });
-  // 9. cadencia
-  const sinPub = FILAS.at(-1)?.fecha ? (Date.now() - FILAS.at(-1).fecha) / 864e5 : null;
-  if (sinPub != null && sinPub > 2) out.push({ tipo: 'accion', peso: 10, tag: 'Constancia', titulo: `Llevas ${Math.floor(sinPub)} días sin publicar`,
-    texto: `El último reel salió ${hace(FILAS.at(-1).fecha.toISOString())}. El ritmo de antes era de ${fmt1(FILAS.length / Math.max(1, (FILAS.at(-1).fecha - FILAS[0].fecha) / 864e5))} reels al día. ${DATA.cola.length ? '' : 'La cola está vacía: aprueba previas para que la cadena vuelva a publicar.'}`, ev: `${DATA.reels.filter(r => ['previa','final'].includes(r.estado)).length} por decidir · ${DATA.reels.filter(r => r.estado === 'guion').length} guiones en producción` });
   return out.sort((a, b) => b.peso - a.peso);
 }
 function receta(){
@@ -752,46 +894,50 @@ function receta(){
   const mejor = k => grupos(F, k).filter(g => g.k >= 3)[0];
   const t = mejor('tema'), g = mejor('tipo'), fr = mejor('franja'), fo = mejor('formato'), du = grupos(F, 'durG').filter(x => x.k >= 2).sort((a, b) => b.r - a.r)[0];
   const ej = t && g ? F.filter(f => f.tema === t.n && f.tipo === g.n).sort((a, b) => b.vistas - a.vistas)[0] : null;
-  return `<div class="receta"><h3>El próximo reel, según tus datos</h3><ul>
-    ${t ? `<li><b>Tema:</b> ${esc(t.n)} (mediana ${fmtN(t.v)} vistas, ${t.k} reels)</li>` : ''}
-    ${g ? `<li><b>Gancho:</b> ${esc(g.n.toLowerCase())} en la primera frase (mediana ${fmtN(g.v)} vistas)</li>` : ''}
-    ${fo ? `<li><b>Formato:</b> ${esc(fo.n.toLowerCase())}</li>` : ''}
-    ${du ? `<li><b>Duración:</b> ${esc(du.n)} (retención ${pct(du.r)})</li>` : ''}
-    ${fr ? `<li><b>Hora:</b> ${esc(fr.n)} (mediana ${fmtN(fr.v)} vistas)</li>` : ''}
-    <li><b>Cierre:</b> pide guardar si es una herramienta; «Mándaselo a…» si describe a alguien</li>
-    ${ej ? `<li><b>Modelo a imitar:</b> ${esc(ej.id)} «${esc(ej.gancho)}» (${fmtN(ej.vistas)} vistas)</li>` : ''}</ul>
-    <div style="font-size:.8rem;opacity:.75">Combinación de los grupos con mejor mediana y al menos 3 reels. Úsala como punto de partida, no como regla.</div></div>`;
+  const fila = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : '';
+  return `<div class="receta"><h3>El próximo reel, según tus datos</h3><dl>
+    ${fila('Tema', t && `${esc(t.n)} <span style="opacity:.7">(mediana ${fmtN(t.v)} vistas, ${t.k} reels)</span>`)}
+    ${fila('Gancho', g && `${esc(g.n.toLowerCase())} en la primera frase <span style="opacity:.7">(mediana ${fmtN(g.v)})</span>`)}
+    ${fila('Formato', fo && esc(fo.n.toLowerCase()))}
+    ${fila('Duración', du && `${esc(du.n)} <span style="opacity:.7">(retención ${pct(du.r)})</span>`)}
+    ${fila('Hora', fr && `${esc(fr.n)} <span style="opacity:.7">(mediana ${fmtN(fr.v)})</span>`)}
+    ${fila('Cierre', 'pide guardar si es una herramienta; «Mándaselo a…» si describe a alguien')}
+    ${fila('Modelo', ej && `<a href="#" onclick="abrir('${ej.id}');return false">${esc(ej.id)}</a> «${esc(ej.gancho)}» <span style="opacity:.7">(${fmtN(ej.vistas)} vistas)</span>`)}</dl>
+    <div style="font-size:.78rem;opacity:.75">Combinación de los grupos con mejor mediana y al menos 3 reels. Punto de partida, no regla.</div></div>`;
 }
-const TAGS = { funciona: 'Funciona', evitar: 'Evitar', accion: 'Haz esto', dato: 'Dato' };
-const icard = i => `<article class="icard ${i.tipo}"><span class="tag">${TAGS[i.tipo]} · ${esc(i.tag)}</span><h3>${esc(i.titulo)}</h3><p>${esc(i.texto)}</p>${i.ev ? `<span class="ev">${esc(i.ev)}</span>` : ''}</article>`;
+const TAGS = { accion: 'Haz esto', funciona: 'Funciona', evitar: 'Evitar', dato: 'Dato' };
+const icard = i => `<article class="icard ${i.tipo}"><span class="tag">${TAGS[i.tipo]} · ${esc(i.tag)}</span><h3>${esc(i.titulo)}</h3><p>${esc(i.texto)}</p>${i.ev ? `<span class="ev">${esc(i.ev)}</span>` : ''}${i.ids?.length ? `<div class="ids">${i.ids.map(id => `<button type="button" onclick="UI.lista=${JSON.stringify(i.ids).replace(/"/g, '&quot;')};abrir('${id}')">${id}</button>`).join('')}</div>` : ''}</article>`;
 function pintarInsights(){
   const I = insights();
   $('#receta').innerHTML = receta();
-  $('#ins-sub').textContent = `${I.length} · calculados con ${conDatos().length} reels`;
-  $('#ins-all').innerHTML = I.map(icard).join('') || '<div class="vacio">Hacen falta métricas de al menos 4 reels.</div>';
+  $('#ins-grupos').innerHTML = I.length ? Object.entries(TAGS).map(([k, t]) => { const xs = I.filter(i => i.tipo === k); return xs.length ? `<section class="sec"><div class="sec-h"><h2 class="h2">${t}</h2><span class="sub">${xs.length}</span></div><div class="ins">${xs.map(icard).join('')}</div></section>` : '' }).join('')
+    : '<div class="vacio">Hacen falta métricas de al menos 4 reels.</div>';
 }
 
-// ---------- producción ----------
-function pintarProd(){
+// ---------- cadena ----------
+function pintarCadena(){
   const D = DATA, R = D.reels.filter(r => r.estado !== 'descartado'), p = pendientes();
   const cols = [['guion','En producción',['guion','fallo','cambios','pausado']],['previa','Previa',['previa']],['voz_ok','Voz de pago',['voz_ok']],['final','Final',['final']],['aprobado','En cola',['aprobado']],['publicado','Publicado',['publicado']]];
   $('#flujo').innerHTML = cols.map(([k, t, es]) => { let rs = R.filter(r => es.includes(r.estado)); const total = rs.length;
-    if (k === 'publicado') rs = rs.slice().sort((a, b) => (b.ig?.fecha || '').localeCompare(a.ig?.fecha || '')).slice(0, 8);
-    return `<div class="col"><h4><span>${t}</span><span class="num">${total}</span></h4>${rs.map(r => `<div class="chip${['fallo','cambios'].includes(r.estado) ? ' alerta' : ''}" role="button" tabindex="0" style="cursor:pointer" onclick="abrir('${r.id}')"><b>${esc(r.id)}</b> ${esc(r.titulo)}<small>${esc(subEstado(r)).slice(0, 90)}</small></div>`).join('') || '<span class="sub">—</span>'}${k === 'publicado' && total > 8 ? `<a class="sub" href="#videos" onclick="FILTRO='publicados'">Ver los ${total} →</a>` : ''}</div>` }).join('');
-  const pro = D.ideas.filter(i => i.estado === 'propuesta'), apr = D.ideas.filter(i => i.estado === 'aprobada' && !D.reels.some(r => r.id === (i.reel || i.id) && r.estado === 'publicado'));
-  $('#ideas').innerHTML = `<div class="lista">${pro.map(i => `<div class="fila"><div class="t"><b>${esc(i.id)}</b> · ${esc(i.titulo)}<small>${esc(i.resumen || '')}</small></div>
-      ${p['idea-' + i.id] ? '<span class="procesando"><span class="spin"></span>Enviado</span>' : `<div class="acciones"><button class="btn primary" type="button" onclick="idea('${esc(i.id)}','ok',${i.issue || 0})">Sí</button><button class="btn" type="button" onclick="idea('${esc(i.id)}','no',${i.issue || 0})">No</button></div>`}</div>`).join('')}
-    ${apr.map(i => { const r = D.reels.find(x => x.id === (i.reel || i.id)); return `<div class="fila"><div class="t"><b>${esc(i.id)}</b> · ${esc(i.titulo)}<small>Aprobada${r ? '' : '; la sesión programada la producirá'}</small></div>${r ? pill(r.estado) : pill('guion')}</div>` }).join('')}
+    if (k === 'publicado') rs = rs.slice().sort((a, b) => (b.ig?.fecha || '').localeCompare(a.ig?.fecha || '')).slice(0, 10);
+    if (k === 'aprobado') rs = D.cola.map(id => rs.find(r => r.id === id)).filter(Boolean);
+    return `<div class="col"><h4><span>${t}</span><span class="num">${total}</span></h4>${rs.map(r => `<button type="button" class="kc${['fallo','cambios'].includes(r.estado) ? ' alerta' : ''}" onclick="UI.lista=${JSON.stringify(rs.map(x => x.id)).replace(/"/g, '&quot;')};abrir('${r.id}')"><b>${esc(r.id)}</b> ${esc(r.titulo)}<small>${esc(subEstado(r).slice(0, 90))}</small></button>`).join('') || '<span class="sub">—</span>'}${k === 'publicado' && total > 10 ? `<a class="sub" href="#videos" onclick="UI.filtro='publicados'">Ver los ${total} →</a>` : ''}</div>` }).join('');
+  const pro = D.ideas.filter(i => i.estado === 'propuesta'), apr = D.ideas.filter(i => i.estado === 'aprobada' && !D.reels.some(r => r.id === (i.reel || i.id) && ['publicado','descartado'].includes(r.estado)));
+  $('#ideas').innerHTML = `<div class="lista">${pro.map(i => `<div class="fila"><div class="t"><b>${esc(i.id)}</b> · ${esc(i.titulo)}<small>${esc(i.resumen || '')}${i.doc ? ` · <a href="https://github.com/${REPO}/blob/main/${esc(i.doc)}" target="_blank" rel="noopener">ver propuesta</a>` : ''}</small></div>
+      ${p['idea-' + i.id] ? '<span class="procesando"><span class="spin"></span>Enviado</span>' : `<div class="acciones"><button class="btn primary sm" type="button" onclick="idea('${esc(i.id)}','ok',${i.issue || 0})">${ic('check')}Sí</button><button class="btn sm" type="button" onclick="idea('${esc(i.id)}','no',${i.issue || 0})">No</button></div>`}</div>`).join('')}
+    ${apr.map(i => { const r = D.reels.find(x => x.id === (i.reel || i.id)); return `<div class="fila"><div class="t"><b>${esc(i.id)}</b> · ${esc(i.titulo)}<small>Aprobada${r ? '' : '; la sesión programada la producirá'}</small></div>${r ? `<button class="btn sm" type="button" onclick="abrir('${r.id}')">${ESTADO[r.estado]}</button>` : pill('guion')}</div>` }).join('')}
     ${!pro.length && !apr.length ? '<div class="fila"><div class="t sub">Sin ideas pendientes. Cuando queden menos de 4 aprobadas, la sesión propondrá nuevas.</div></div>' : ''}</div>`;
-  const nombre = { produccion:'Previas', ordenes:'Orden tuya', publicar:'Publicación', panel:'Panel', metricas:'Métricas' };
+  $('#ya-sub').textContent = D.cola.length ? `Saldría ${D.cola[0]} ahora mismo` : 'La cola está vacía';
+  $('#voz2').innerHTML = `<div class="sec" style="margin-top:14px"><div class="sec-h"><h2 class="h2">Voz de ElevenLabs</h2></div>${tarjetaVoz()}</div>`;
+  const nombre = { produccion:'Previas', ordenes:'Orden tuya', publicar:'Publicación', panel:'Panel', metricas:'Métricas y créditos' };
   $('#runs').innerHTML = `<div class="lista">${RUNS.map(w => { const est = w.status !== 'completed' ? ['En marcha','e-voz_ok'] : w.conclusion === 'success' ? ['Ok','e-aprobado'] : w.conclusion === 'skipped' ? ['Sin nada que hacer','e-guion'] : ['Falló','e-fallo'];
-    return `<div class="fila"><div class="t">${esc(nombre[w.name] || w.name)}<small>${hace(w.created_at)} · ${esc(w.event === 'schedule' ? 'programada' : w.event === 'issue_comment' ? 'comentario' : w.event)}</small></div><a class="pill ${est[1]}" href="${esc(w.html_url)}" target="_blank" rel="noopener"><i></i>${est[0]}</a></div>` }).join('') || '<div class="fila"><div class="t sub">Sin datos de GitHub Actions.</div></div>'}</div>`;
+    return `<div class="fila"><div class="t">${esc(nombre[w.name] || w.name)}<small>${hace(w.created_at)} · ${esc(w.event === 'schedule' ? 'programada' : w.event === 'issue_comment' ? 'comentario' : w.event === 'workflow_dispatch' ? 'desde el panel' : w.event)}${w.display_title && w.event === 'issue_comment' ? ' · ' + esc(w.display_title) : ''}</small></div><a class="pill ${est[1]}" href="${esc(w.html_url)}" target="_blank" rel="noopener">${est[0] === 'En marcha' ? '<span class="spin" style="width:10px;height:10px"></span>' : '<i></i>'}${est[0]}</a></div>` }).join('') || '<div class="fila"><div class="t sub">Sin datos de GitHub Actions.</div></div>'}</div>`;
 }
 
 // ---------- órdenes ----------
 const TEXTOS = {
   'ok-voz': r => [`Se generará la voz de ElevenLabs (${r.caracteres == null ? 'caracteres sin calcular' : fmtN(r.caracteres) + ' caracteres'}) y la versión final. Después decides si se publica.`, 'Aprobar y gastar'],
-  'ok-todo': r => [`Se generará la voz (${r.caracteres == null ? '¿?' : fmtN(r.caracteres)} caracteres) y la final entrará en la cola de publicación sin volver a preguntarte si pasa los controles.`, 'Aprobar todo'],
+  'ok-todo': r => [`Se generará la voz (${r.caracteres == null ? '¿?' : fmtN(r.caracteres)} caracteres) y la final entrará en la cola sin volver a preguntarte si pasa los controles.`, 'Aprobar todo'],
   'publicar': r => [`Entra en la cola y sale en la próxima franja libre.`, 'Poner en la cola'],
   'descartar': r => [`El reel se descarta y su issue se cierra.`, 'Descartar'],
   'pausar': r => [`El reel se aparta (no se produce ni se publica) hasta que lo reanudes.`, 'Pausar'],
@@ -799,18 +945,18 @@ const TEXTOS = {
   'cambios': r => [`Escribe qué hay que cambiar. La próxima sesión programada lo corrige y vuelve con una previa nueva.`, 'Enviar cambios'],
 };
 const MSG = { 'ok-voz':'Generando la voz y la final (unos 15 min)…', 'ok-todo':'Generando la final; entrará sola en la cola…', publicar:'Entrando en la cola…', descartar:'Descartando…', pausar:'Pausando…', reanudar:'Reanudando…', cambios:'Cambios enviados; los recoge la próxima sesión…' };
-const zonas = id => [...document.querySelectorAll(`#z-${CSS.escape(id)}, #c-z-${CSS.escape(id)}`)];
-function pedir(id, cmd){
+const zonas = id => [document.getElementById('z-' + id), document.getElementById('c-z-' + id)].filter(Boolean);
+function pedir(id, cmd, btn){
   if (!token()) { abrirAjustes(); return }
   const r = DATA.reels.find(x => x.id === id); const [txt, ok] = TEXTOS[cmd](r);
-  const zs = zonas(id), z = (document.querySelector('#ficha[open]') ? zs.find(e => e.id.startsWith('z-')) : zs.find(e => e.id.startsWith('c-z-'))) || zs[0];
+  if (cmd === 'ok-voz' || cmd === 'ok-todo') { const V = voz(); if (V.restantes != null && r.caracteres > V.restantes) { toast(`No quedan créditos: hacen falta ${fmtN(r.caracteres)} y quedan ${fmtN(V.restantes)}`); return } }
+  const z = btn?.closest('[id^="z-"],[id^="c-z-"]') || zonas(id)[0];
   z.innerHTML = `<div class="confirm"><div>${esc(txt)}</div>${cmd === 'cambios' ? `<textarea id="t-${id}" placeholder="Por ejemplo: el gancho dura demasiado; la moneda del punto 3 tapa el subtítulo"></textarea>` : ''}
     <div class="acciones"><button class="btn ${cmd === 'descartar' ? 'danger' : 'primary'}" type="button" onclick="enviar('${id}','${cmd}')">${ok}</button><button class="btn" type="button" onclick="this.closest('.confirm').parentElement.innerHTML=accionesReel(DATA.reels.find(x=>x.id==='${id}'))">Cancelar</button></div></div>`;
   if (cmd === 'cambios') $('#t-' + id).focus();
 }
 async function enviar(id, cmd){
-  const r = DATA.reels.find(x => x.id === id);
-  let body = '/' + cmd;
+  const r = DATA.reels.find(x => x.id === id); let body = '/' + cmd;
   if (cmd === 'cambios') { const t = $('#t-' + id).value.trim(); if (!t) { $('#t-' + id).focus(); return } body += ' ' + t }
   try {
     await gh(`/issues/${r.issue}/comments`, { method: 'POST', body: JSON.stringify({ body }) });
@@ -822,44 +968,63 @@ async function idea(id, cmd, issue){
   if (!token()) { abrirAjustes(); return }
   if (!issue) { toast('Esta idea todavía no tiene issue; la cadena la abrirá en su próxima vuelta'); return }
   try { await gh(`/issues/${issue}/comments`, { method: 'POST', body: JSON.stringify({ body: `/${cmd} ${id}` }) });
-    const p = pendientes(); p['idea-' + id] = { id: '_', estado: '_', t: Date.now() }; setPend(p); toast(`Idea ${id}: ${cmd === 'ok' ? 'aprobada' : 'descartada'}`); pintarProd() }
+    const p = pendientes(); p['idea-' + id] = { id: '_', estado: '_', t: Date.now() }; setPend(p); toast(`Idea ${id}: ${cmd === 'ok' ? 'aprobada' : 'descartada'}`); pintarCadena() }
   catch (e) { toast('No se pudo enviar: ' + e.message.slice(0, 120)) }
 }
 function accion(tipo){
   if (!token()) { abrirAjustes(); return }
   const txt = { ya: DATA.cola.length ? `Se publica ahora ${DATA.cola[0]} en @fase.zer0.` : 'La cola está vacía: no hay nada aprobado que publicar.',
-    rehacer: 'Se vuelven a generar las previas de los reels en «guion».', medir: 'Se leen ahora las estadísticas de Instagram (tarda 1-2 minutos).' }[tipo];
-  $('#confirm-accion').innerHTML = `<div class="confirm" style="margin-top:10px"><div>${esc(txt)}</div><div class="acciones">${tipo === 'ya' && !DATA.cola.length ? '' : `<button class="btn primary" type="button" onclick="lanzar('${tipo}')">Confirmar</button>`}<button class="btn" type="button" onclick="$('#confirm-accion').innerHTML=''">Cancelar</button></div></div>`;
+    rehacer: 'Se vuelven a generar las previas de los reels en «guion».', medir: 'Se leen ahora las estadísticas de Instagram y los créditos de ElevenLabs (1-2 minutos).',
+    eleven: 'Se consultan ahora los créditos de ElevenLabs (un minuto).' }[tipo];
+  if (tipo === 'eleven' || tipo === 'medir') { lanzar(tipo); return }
+  irA('cadena'); $('#confirm-accion').innerHTML = `<div class="confirm" style="margin-top:10px"><div>${esc(txt)}</div><div class="acciones">${tipo === 'ya' && !DATA.cola.length ? '' : `<button class="btn primary" type="button" onclick="lanzar('${tipo}')">Confirmar</button>`}<button class="btn" type="button" onclick="$('#confirm-accion').innerHTML=''">Cancelar</button></div></div>`;
 }
 async function lanzar(tipo){
   try {
-    const wf = { ya: ['publicar.yml', { ya: 'true' }], rehacer: ['produccion.yml'], medir: ['metricas.yml'] }[tipo];
+    const wf = { ya: ['publicar.yml', { ya: 'true' }], rehacer: ['produccion.yml'], medir: ['metricas.yml', { que: 'todo' }], eleven: ['metricas.yml', { que: 'eleven' }] }[tipo];
     await gh(`/actions/workflows/${wf[0]}/dispatches`, { method: 'POST', body: JSON.stringify(wf[1] ? { ref: 'main', inputs: wf[1] } : { ref: 'main' }) });
-    $('#confirm-accion').innerHTML = ''; toast({ ya: 'Publicación lanzada; tarda unos minutos', rehacer: 'Cadena lanzada', medir: 'Medición lanzada; pulsa Actualizar en 2 minutos' }[tipo]); setTimeout(cargar, 4000);
-  } catch (e) { toast(e.status === 403 ? 'El token necesita Actions en lectura y escritura' : e.status === 404 ? 'Ese workflow no está en main todavía' : 'No se pudo lanzar: ' + e.message.slice(0, 120)) }
+    $('#confirm-accion').innerHTML = ''; toast({ ya: 'Publicación lanzada; tarda unos minutos', rehacer: 'Cadena lanzada', medir: 'Medición lanzada; el panel se actualiza solo en 2 minutos', eleven: 'Consultando créditos; se actualiza solo en un minuto' }[tipo]);
+    setTimeout(cargar, 4000); if (tipo === 'medir' || tipo === 'eleven') { setTimeout(cargar, 75000); setTimeout(cargar, 140000) }
+  } catch (e) { toast(e.status === 403 ? 'El token necesita Actions en lectura y escritura' : e.status === 404 || e.status === 422 ? 'Ese workflow aún no está en main' : 'No se pudo lanzar: ' + e.message.slice(0, 120)) }
 }
 
-// ---------- navegación, tooltip, ajustes ----------
-function ruta(){
-  const v = (location.hash || '#inicio').slice(1), ok = ['inicio','videos','estadisticas','insights','produccion'].includes(v) ? v : 'inicio';
-  document.querySelectorAll('.vista').forEach(e => e.hidden = e.id !== 'v-' + ok);
-  document.querySelectorAll('nav.tabs a').forEach(a => { if (a.getAttribute('href') === '#' + ok) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current') });
+// ---------- navegación, atajos, tooltip, ajustes ----------
+function irA(v, ancla){ if (location.hash !== '#' + v) location.hash = v; else ruta(); if (ancla) setTimeout(() => document.getElementById(ancla)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 60) }
+function ruta(scroll = true){
+  const alias = { inicio: 'hoy', estadisticas: 'datos', produccion: 'cadena' };
+  let v = (location.hash || '#hoy').slice(1); v = alias[v] || v; if (!VISTAS.some(x => x[0] === v)) v = 'hoy';
+  $$('.vista').forEach(e => e.hidden = e.id !== 'v-' + v);
+  $$('nav.tabs a, nav.bottom a').forEach(a => { if (a.getAttribute('href') === '#' + v) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current') });
+  if (v === 'videos') lazyVideos();
+  if (scroll) scrollTo(0, 0);
 }
-addEventListener('hashchange', () => { ruta(); if (location.hash === '#videos') pintarVideos(); scrollTo(0, 0) });
+addEventListener('hashchange', () => { if (DATA) { if (location.hash === '#videos') pintarVideos(); ruta() } });
+addEventListener('keydown', e => {
+  if (e.target.closest('input,textarea,select') || e.metaKey || e.ctrlKey || e.altKey) return;
+  if ($('#ficha').open) { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const l = UI.lista.includes(FICHA) ? UI.lista : DATA.reels.map(r => r.id), k = l.indexOf(FICHA) + (e.key === 'ArrowRight' ? 1 : -1); if (l[k]) abrir(l[k]) } return }
+  if (/^[1-5]$/.test(e.key)) location.hash = VISTAS[+e.key - 1][0];
+  else if (e.key === '/') { e.preventDefault(); location.hash = 'videos'; setTimeout(() => $('#buscar').focus(), 30) }
+  else if (e.key === 'r' || e.key === 'R') cargar();
+});
+$('#buscar').addEventListener('input', e => { UI.busca = e.target.value; pintarBiblio() });
+$('#orden').addEventListener('change', e => { UI.orden = e.target.value; pintarBiblio() });
+$('#csv').onclick = csv;
 const tip = $('#tip');
-document.addEventListener('pointerover', e => { const t = e.target.closest('[data-tip]'); if (!t) return; tip.textContent = t.dataset.tip; tip.style.whiteSpace = 'pre-line'; tip.hidden = false });
+document.addEventListener('pointerover', e => { const t = e.target.closest('[data-tip]'); if (!t) return; tip.textContent = t.dataset.tip; tip.hidden = false });
 document.addEventListener('pointermove', e => { if (tip.hidden) return; const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8), y = e.clientY + 16 + tip.offsetHeight > innerHeight ? e.clientY - tip.offsetHeight - 10 : e.clientY + 16; tip.style.left = x + 'px'; tip.style.top = y + 'px' });
 document.addEventListener('pointerout', e => { if (e.target.closest('[data-tip]')) tip.hidden = true });
-document.addEventListener('click', e => { const t = e.target.closest('svg [data-id]'); if (t) { tip.hidden = true; abrir(t.dataset.id) } });
+document.addEventListener('click', e => { const t = e.target.closest('svg [data-id]'); if (t) { tip.hidden = true; UI.lista = [...t.closest('svg').querySelectorAll('[data-id]')].map(x => x.dataset.id); abrir(t.dataset.id) } });
 function abrirAjustes(){ $('#tok').value = token() || ''; $('#dlg').showModal() }
 $('#dlg').addEventListener('close', () => { const v = $('#dlg').returnValue;
-  if (v === 'guardar' && $('#tok').value.trim()) { store.set('fz_token', $('#tok').value.trim()); toast('Conectado. Ya puedes decidir desde el panel'); cargar() }
+  if (v === 'guardar' && $('#tok').value.trim()) { store.set('fz_token', $('#tok').value.trim()); toast('Conectado: ya puedes decidir desde el panel'); cargar() }
   if (v === 'borrar') { store.set('fz_token', null); toast('Token quitado'); cargar() } });
-$('#ajustes').onclick = abrirAjustes; $('#refrescar').onclick = cargar;
-$('#tema').onclick = () => { const cur = document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); const n = cur === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = n; store.set('fz_tema', n) };
-if (store.get('fz_tema')) document.documentElement.dataset.theme = store.get('fz_tema');
+$('#conn').onclick = abrirAjustes; $('#refrescar').onclick = cargar;
+function ponerTema(n){ document.documentElement.dataset.theme = n; $('#tema').innerHTML = ic(n === 'dark' ? 'sun' : 'moon'); $('meta[name=theme-color]').content = n === 'dark' ? '#0c0c0d' : '#f4f3ee' }
+ponerTema(store.get('fz_tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+$('#tema').onclick = () => { const n = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; ponerTema(n); store.set('fz_tema', n) };
 $('#ya').onclick = () => accion('ya'); $('#rehacer').onclick = () => accion('rehacer'); $('#medir').onclick = () => accion('medir');
-ruta(); cargar(); setInterval(() => { if (!document.hidden && !document.querySelector('.confirm') && !document.querySelector('dialog[open]')) cargar() }, token() ? 90000 : 240000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden && DATA && Date.now() - (cargar.t || 0) > 60000) { cargar.t = Date.now(); cargar() } });
+cargar(); setInterval(() => { if (!document.hidden && !document.querySelector('.confirm') && !document.querySelector('dialog[open]')) cargar() }, token() ? 90000 : 240000);
 </script>
 </body>
 </html>
