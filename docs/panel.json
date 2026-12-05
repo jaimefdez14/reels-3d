@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T18:40+01:00",
+ "generado": "2026-12-05T23:13+01:00",
  "cuenta": "fase.zer0",
  "repo": "jaimefdez14/reels-3d",
  "franjas": [
@@ -2150,10 +2150,6 @@
  "cola": [],
  "calendario": [
   {
-   "franja": "2026-12-05T20:00+01:00",
-   "reel": null
-  },
-  {
    "franja": "2026-12-06T13:00+01:00",
    "reel": null
   },
@@ -2203,6 +2199,10 @@
   },
   {
    "franja": "2026-12-12T13:00+01:00",
+   "reel": null
+  },
+  {
+   "franja": "2026-12-12T20:00+01:00",
    "reel": null
   }
  ],
