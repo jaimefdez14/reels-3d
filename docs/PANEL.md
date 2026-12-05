@@ -1,4 +1,4 @@
-# Panel de reels (se regenera solo; 2026-12-05T17:57+01:00)
+# Panel de reels (se regenera solo; 2026-12-05T18:20+01:00)
 
 | Reel | Título | Estado | Versión | Issue | Publicación |
 |---|---|---|---|---|---|
@@ -16,7 +16,6 @@
 | L43 | Los gastos hormiga | guion | v0 |  |  |
 | L44 | La pérdida de poder adquisitivo | guion | v0 |  |  |
 | L45 | El fondo de emergencia | guion | v0 |  |  |
-| L46 | El efecto de dotación | guion | v0 |  |  |
 | L47 | El método de la avalancha | guion | v0 |  |  |
 | L9 | Tres cosas antes de gastar la paga extra | guion | v0 |  |  |
 | L1 | Cuatro reglas para que tu sueldo dure todo el mes | publicado | v0 |  | 2026-11-10 19:51 https://www.instagram.com/reel/DfksplFkqC9/ |
@@ -45,6 +44,7 @@
 | L40 | La regla del 4 % | publicado | v0 |  | 2026-11-26 09:36 https://www.instagram.com/reel/DgMzAIuhczu/ |
 | L41 | El principio de Peter | publicado | v0 |  | 2026-11-26 18:51 https://www.instagram.com/reel/DgNygO0z9Ws/ |
 | L42 | La mejora continua | publicado | v0 |  | 2026-11-27 12:19 https://www.instagram.com/reel/DgPqglbqqQg/ |
+| L46 | El efecto de dotación | publicado | v0 |  | 2026-12-05 15:48 https://www.instagram.com/reel/Dgkot-lzTRV/ |
 | L48 | La ley de Parkinson | publicado | v0 |  | 2026-11-28 12:17 https://www.instagram.com/reel/DgSO_QmgEk3/ |
 | L5 | Cuatro reglas para cobrar más si trabajas por tu cuenta | publicado | v1 | #4 | 2026-11-12 09:56 https://www.instagram.com/reel/DfoyNbEDmN9/ |
 | B1 | Boceto: nunca digas «encantado de conocerte» | descartado | v0 |  |  |

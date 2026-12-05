@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T17:57+01:00",
+ "generado": "2026-12-05T18:20+01:00",
  "cuenta": "fase.zer0",
  "repo": "jaimefdez14/reels-3d",
  "franjas": [
@@ -1829,7 +1829,7 @@
   {
    "id": "L46",
    "titulo": "El efecto de dotación",
-   "estado": "guion",
+   "estado": "publicado",
    "version": 0,
    "issue": null,
    "previa": null,
@@ -1853,13 +1853,18 @@
    "idea": "L46, 27-11-2026: Jaime «genera nuevos guiones». Ganchos con cifra o situación general (docs/METRICAS-2026-11-24.md), herramienta de pasos y cierre a un amigo. Guion en texto, sin escena ni voz.",
    "cambios": [],
    "historial": [],
-   "ig": null,
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/Dgkot-lzTRV/",
+    "media_id": "18654381190048749",
+    "franja": "2026-12-05 15:48",
+    "fecha": "2026-12-05 15:48:37"
+   },
    "aprobado_en": null,
    "errores": [],
    "duracion": 42.75,
-   "texto_publicado": null,
-   "poster": null,
-   "video_publicado": null
+   "texto_publicado": "Cuando vendes tu coche, pides más de lo que pagarías por uno igual. Se llama efecto de dotación: en un experimento con tazas, los dueños pedían más del doble de lo que ofrecían los compradores. Tres reglas para ponerle precio a lo tuyo: mira lo que se ha vendido, pregúntate si lo comprarías hoy a ese precio y ponle fecha límite.\n\n#dinero #finanzaspersonales #negocio #psicologia",
+   "poster": "https://raw.githubusercontent.com/jaimefdez14/reels-3d/main/publicados/poster/L46.jpg",
+   "video_publicado": "https://raw.githubusercontent.com/jaimefdez14/reels-3d/main/publicados/L46.mp4"
   },
   {
    "id": "L47",
