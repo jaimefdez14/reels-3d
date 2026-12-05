@@ -19,6 +19,8 @@ jobs:
       ELEVENLABS_API_KEY: '${{ secrets.ELEVENLABS_API_KEY }}'
     steps:
       - uses: actions/checkout@v4
+      # las ramas de las sesiones que publican: su publicados.jsonl da el ID de cada reel
+      - run: git fetch --depth=1 origin '+refs/heads/claude/*:refs/remotes/origin/claude/*' || true
       - if: inputs.que != 'eleven'
         run: python3 herramientas/metricas.py
       - if: always()

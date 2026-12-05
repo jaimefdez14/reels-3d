@@ -9,7 +9,7 @@ interacciones, tiempo medio visto y tiempo total. Por cuenta: seguidores y, si l
 Cada ejecución añade un punto a la serie de cada reel (para ver la curva: cuánto lleva a las 24 h, a los 3 días…).
 Token: el de esta marca (regla 28: nunca el de crecimiento.ai). Lo lanza .github/workflows/metricas.yml cada día.
 """
-import datetime as dt, json, os, re, sys, urllib.error, urllib.parse, urllib.request
+import datetime as dt, json, os, re, subprocess, sys, urllib.error, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -26,23 +26,56 @@ NOMBRE = {'views': 'vistas', 'reach': 'alcance', 'likes': 'me_gusta', 'comments'
 def ahora(): return dt.datetime.now(TZ).isoformat(timespec='minutes')
 
 
+def ramas():
+    """Ramas remotas: otra sesión puede publicar y anotarlo en su rama antes de fusionarla con main."""
+    try: out = subprocess.run(['git', '-C', ROOT, 'for-each-ref', '--format=%(refname)', 'refs/remotes/origin'], capture_output=True, text=True).stdout
+    except Exception: return []
+    return [r for r in out.split() if not r.endswith('/HEAD')]
+
+
+def leer_git(ruta):
+    """El archivo de esta copia y, si no está, el de la primera rama remota que lo tenga."""
+    p = os.path.join(ROOT, ruta)
+    if os.path.exists(p): return open(p).read()
+    for ref in ramas():
+        r = subprocess.run(['git', '-C', ROOT, 'show', f'{ref}:{ruta}'], capture_output=True, text=True)
+        if r.returncode == 0: return r.stdout
+    return None
+
+
 def publicados():
+    """publicados.jsonl de esta copia y de todas las ramas remotas, por reel."""
+    textos = [open(os.path.join(ROOT, 'publicados.jsonl')).read()] if os.path.exists(os.path.join(ROOT, 'publicados.jsonl')) else []
+    for ref in ramas():
+        r = subprocess.run(['git', '-C', ROOT, 'show', f'{ref}:publicados.jsonl'], capture_output=True, text=True)
+        if r.returncode == 0: textos.append(r.stdout)
     out = {}
-    for l in open(os.path.join(ROOT, 'publicados.jsonl')):
-        if l.strip():
-            p = json.loads(l)
-            if p.get('cuenta') == 'fase.zer0': out[p['reel']] = p
+    for t in textos:
+        for l in t.splitlines():
+            if l.strip():
+                p = json.loads(l)
+                if p.get('cuenta') == 'fase.zer0' and p['reel'] not in out: out[p['reel']] = p
     return out
 
 
-def duracion(r):
-    try: return json.load(open(os.path.join(ROOT, 'reels', r, 'timing.json'))).get('duration')
-    except Exception: return None
+def _json(ruta):
+    try: return json.loads(leer_git(ruta) or 'null') or {}
+    except Exception: return {}
 
 
-def titulo(r):
-    try: return json.load(open(os.path.join(ROOT, 'reels', r, 'reel.json'))).get('titulo', '')
-    except Exception: return ''
+def duracion(r): return _json(f'reels/{r}/timing.json').get('duration')
+
+
+def titulo(r): return _json(f'reels/{r}/reel.json').get('titulo', '')
+
+
+def todos_los_medios(ig, token):
+    """Todos los reels de la cuenta, publicados por la cadena, por otra sesión o a mano."""
+    url = f"{GRAPH}/{ig}/media?" + urllib.parse.urlencode({'fields': 'id,timestamp,permalink,caption,media_product_type', 'limit': 100, 'access_token': token})
+    out = []
+    while url:
+        d = json.load(urllib.request.urlopen(url, timeout=60)); out += d.get('data', []); url = d.get('paging', {}).get('next')
+    return out
 
 
 def base():
@@ -128,11 +161,21 @@ def medir():
         c['ultimo_dia'] = {i['name']: i.get('total_value', {}).get('value') for i in ac.get('data', [])}
     except RuntimeError as e: print('cuenta, último día:', e)
     fallos = []
+    por_media = {p['media_id']: r for r, p in pub.items() if p.get('media_id')}
+    try: medios = todos_los_medios(ig['id'], token)
+    except Exception as e: medios = []; fallos.append(f'lista de medios: {e}')
+    for md in medios:  # lo publicado que no está en ningún publicados.jsonl entra con su código de Instagram
+        if md['id'] in por_media: continue
+        r = 'IG-' + md['permalink'].rstrip('/').split('/')[-1]
+        pub[r] = {'reel': r, 'media_id': md['id'], 'permalink': md['permalink'], 'texto': md.get('caption', ''),
+                  'fecha': dt.datetime.strptime(md['timestamp'], '%Y-%m-%dT%H:%M:%S%z').astimezone(TZ).isoformat(timespec='seconds'), 'externo': True}
     for r, p in pub.items():
         if not p.get('media_id'): continue
         x = ficha(d, r, p)
+        if p.get('externo') and not x.get('titulo'): x['titulo'] = re.split(r'(?<=[.:?!])\s', (p.get('texto') or '').strip())[0][:90]
         try: m = insights(p['media_id'], token)
         except RuntimeError as e: fallos.append(f'{r}: {e}'); continue
+        if not m: d['reels'].pop(r, None); continue  # borrado de la cuenta: Instagram ya no da datos
         try:
             f = api(p['media_id'], {'fields': 'like_count,comments_count,timestamp'}, token)
             m.setdefault('me_gusta', f.get('like_count')); m.setdefault('comentarios', f.get('comments_count'))

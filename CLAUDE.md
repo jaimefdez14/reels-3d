@@ -245,6 +245,11 @@ diseños encima de otros diseños». Desde entonces, **nada se le envía sin pas
     (en `metricas.yml` cada mañana, con «Consultar ahora» y tras cada voz de pago); la clave nunca llega al navegador.
     Necesita el permiso «User: read» en la clave de ElevenLabs (la actual solo genera voz: 401 `missing_permissions`).
     Miniaturas de los publicados: `publicados/poster/ID.jpg` (las hace `pipeline.py panel` con ffmpeg).
+    **05-12-2026, medición completa.** Jaime: «hay muchos vídeos que no estás tomando… había uno con 120.000». Faltaban los
+    10 reels que otra sesión publicó y anotó solo en su rama (L52, 117.000 vistas). `metricas.py` mide ahora **todos los
+    medios de la cuenta** (API `/media`), saca el ID de `publicados.jsonl` de cualquier rama remota (`IG-código` si no está
+    en ninguna) y el panel enseña los que no tienen carpeta en `main`. Toda sesión que publique debe pasar su
+    `publicados.jsonl` a `main` en cuanto publica.
 
 ## Pendiente de Jaime
 
