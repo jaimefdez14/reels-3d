@@ -358,8 +358,22 @@ def producir():
     print(json.dumps(plan, ensure_ascii=False, indent=1))
 
 
+def publicados_ig():
+    """publicados.jsonl de esta cuenta, por reel (el último si se publicó dos veces)."""
+    out, p = {}, os.path.join(ROOT, 'publicados.jsonl')
+    for l in (open(p) if os.path.exists(p) else []):
+        if l.strip():
+            x = json.loads(l)
+            if x.get('cuenta') == CFG['cuenta']: out[x['reel']] = x
+    return out
+
+
 def panel():
     rs = {r: leer(r) for r in reels()}
+    for r, x in publicados_ig().items():  # publicados a mano antes de la cadena: sin estado.json, pero están en Instagram
+        if r in rs and rs[r]['estado'] != 'publicado':
+            rs[r] = dict(rs[r], estado='publicado', ig={'permalink': x.get('permalink'), 'media_id': x.get('media_id'),
+                                                        'franja': x.get('fecha', '')[:16], 'fecha': x.get('fecha')})
     orden_e = {e: k for k, e in enumerate(['cambios', 'fallo', 'previa', 'voz_ok', 'final', 'aprobado', 'guion', 'publicado', 'pausado', 'descartado'])}
     L = [f'# Panel de reels (se regenera solo; {iso()})', '', '| Reel | Título | Estado | Versión | Issue | Publicación |', '|---|---|---|---|---|---|']
     for r, s in sorted(rs.items(), key=lambda x: (orden_e.get(x[1]['estado'], 99), x[0])):
@@ -374,7 +388,7 @@ def panel():
 
 def panel_json(rs, cola):
     """docs/panel.json: lo que lee el panel web (panel/index.html). Todo lo que Jaime necesita para decidir."""
-    mes = ahora().strftime('%Y-%m'); gasto = 0; R = []
+    mes = ahora().strftime('%Y-%m'); gasto = 0; R = []; PUB = publicados_ig()
     for r, s in rs.items():
         g = guion(r)
         if (s.get('ok_voz') or {}).get('fecha', '').startswith(mes): gasto += s['ok_voz'].get('caracteres') or 0
@@ -382,7 +396,10 @@ def panel_json(rs, cola):
                   'previa': s.get('previa'), 'final': s.get('final'), 'caracteres': s.get('caracteres'), 'ok_todo': s.get('ok_todo', False),
                   'texto': pie(g), 'guion': [L.get('show', '') for L in g.get('lines', [])], 'idea': g.get('idea', ''),
                   'cambios': s.get('cambios', [])[-3:], 'historial': s.get('historial', [])[-6:], 'ig': s.get('ig'),
-                  'aprobado_en': s.get('aprobado_en'), 'errores': s.get('errores', [])[-2:], 'duracion': _dur(r)})
+                  'aprobado_en': s.get('aprobado_en'), 'errores': s.get('errores', [])[-2:], 'duracion': _dur(r),
+                  'texto_publicado': PUB.get(r, {}).get('texto'),
+                  'video_publicado': f'https://raw.githubusercontent.com/{REPO}/main/publicados/{r}.mp4'
+                  if os.path.exists(os.path.join(ROOT, 'publicados', f'{r}.mp4')) else None})
     publicadas = {s.get('ig', {}).get('franja') for s in rs.values()}
     libres = [f for f in franjas_desde(ahora(), 20) if f.strftime('%Y-%m-%d %H:%M') not in publicadas][:14]
     cal = [{'franja': f.isoformat(timespec='minutes'), 'reel': cola[k] if k < len(cola) else None} for k, f in enumerate(libres)]

@@ -1,0 +1,20 @@
+# Estadísticas de @fase.zer0 para el panel: cada día a las 08:40 de Madrid (y a mano) lee la API de Meta con el token de
+# esta marca y reescribe docs/metricas.json. El panel calcula con eso las gráficas y los insights.
+name: metricas
+on:
+  schedule:
+    - cron: '40 7 * * *'
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: metricas, cancel-in-progress: false }
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env: { META_PAGE_TOKEN_3D: '${{ secrets.META_PAGE_TOKEN_3D }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 herramientas/metricas.py
+      - run: python3 herramientas/pipeline.py panel
+      - uses: ./.github/actions/guardar
+        with: { mensaje: 'Métricas de @fase.zer0' }

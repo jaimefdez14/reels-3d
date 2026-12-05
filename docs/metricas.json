@@ -1,0 +1,632 @@
+{
+ "cuenta": {
+  "username": "fase.zer0",
+  "seguidores": null,
+  "serie_seguidores": []
+ },
+ "reels": {
+  "L1": {
+   "id": "L1",
+   "titulo": "Cuatro reglas para que tu sueldo dure todo el mes",
+   "permalink": "https://www.instagram.com/reel/DfksplFkqC9/",
+   "media_id": "17979663357146648",
+   "fecha": "2026-11-10 19:51:34",
+   "texto": "Cobras la nómina y a los veinte días no te queda ni un euro. Cuatro reglas para llegar a fin de mes sin ganar más.\n\n#dinero #ahorro #finanzaspersonales",
+   "duracion": 56.25,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1529,
+     "alcance": null,
+     "guardados": 26,
+     "compartidos": 11,
+     "visto_medio_s": 21.8
+    }
+   ],
+   "m": {
+    "vistas": 1529,
+    "alcance": null,
+    "guardados": 26,
+    "compartidos": 11,
+    "visto_medio_s": 21.8
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L2": {
+   "id": "L2",
+   "titulo": "Cinco leyes que te ahorran años de errores en el trabajo",
+   "permalink": "https://www.instagram.com/reel/DfmIf8dAB1C/",
+   "media_id": "18040510082845774",
+   "fecha": "2026-11-11 09:14:02",
+   "texto": "Te pones con algo de una hora y se te va la tarde entera. No es cosa tuya: es una ley. Y hay cuatro más que te pasan cada semana.\n\n#productividad #trabajo #gestiondeltiempo",
+   "duracion": 59.2,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1628,
+     "alcance": null,
+     "guardados": 26,
+     "compartidos": 9,
+     "visto_medio_s": 18.9
+    }
+   ],
+   "m": {
+    "vistas": 1628,
+    "alcance": null,
+    "guardados": 26,
+    "compartidos": 9,
+    "visto_medio_s": 18.9
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L4": {
+   "id": "L4",
+   "titulo": "Cinco formas de dejar de procrastinar hoy mismo",
+   "permalink": "https://www.instagram.com/reel/DfnAT6FCcS5/",
+   "media_id": "18135368138505098",
+   "fecha": "2026-11-11 17:21:47",
+   "texto": "Eso que llevas tres días dejando para mañana: hoy lo haces. Cinco trucos para empezar, y el tercero es el que mejor funciona.\n\n#productividad #procrastinacion #habitos",
+   "duracion": 64.53,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 355,
+     "alcance": null,
+     "guardados": 10,
+     "compartidos": 4,
+     "visto_medio_s": 12.4
+    }
+   ],
+   "m": {
+    "vistas": 355,
+    "alcance": null,
+    "guardados": 10,
+    "compartidos": 4,
+    "visto_medio_s": 12.4
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L5": {
+   "id": "L5",
+   "titulo": "Cuatro reglas para cobrar más si trabajas por tu cuenta",
+   "permalink": "https://www.instagram.com/reel/DfoyNbEDmN9/",
+   "media_id": "18644667118055537",
+   "fecha": "2026-11-12 09:56:57",
+   "texto": "Ese «es un cambio pequeño» ya te ha costado horas sin cobrar. Cuatro reglas para cobrar más, y con la última esos cambios se pagan.\n\n#autonomos #freelance #negocios",
+   "duracion": 52.47,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1363,
+     "alcance": null,
+     "guardados": 15,
+     "compartidos": 6,
+     "visto_medio_s": 17.2
+    }
+   ],
+   "m": {
+    "vistas": 1363,
+    "alcance": null,
+    "guardados": 15,
+    "compartidos": 6,
+    "visto_medio_s": 17.2
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L14": {
+   "id": "L14",
+   "titulo": "Cuatro cambios para tu primera media hora del día",
+   "permalink": "https://www.instagram.com/reel/Dfp2V7nIedO/",
+   "media_id": "18131525449864466",
+   "fecha": "2026-11-12 19:52:25",
+   "texto": "Te despiertas y lo primero que haces es mirar el móvil. Cuatro cambios para la primera media hora del día: si cumples todos, tu día entero mejorará.\n\n#habitos #mañanas #productividad",
+   "duracion": 50.37,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1573,
+     "alcance": null,
+     "guardados": 23,
+     "compartidos": 19,
+     "visto_medio_s": 16.0
+    }
+   ],
+   "m": {
+    "vistas": 1573,
+    "alcance": null,
+    "guardados": 23,
+    "compartidos": 19,
+    "visto_medio_s": 16.0
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L18": {
+   "id": "L18",
+   "titulo": "Tres pruebas antes de dejar tu trabajo para emprender",
+   "permalink": "https://www.instagram.com/reel/DfrtsqcANCF/",
+   "media_id": "18148015945591471",
+   "fecha": "2026-11-13 13:15:24",
+   "texto": "Llevas meses pensando en montar algo tuyo y no te atreves a dejar el trabajo. Haces bien: antes de dejarlo, prueba tres cosas.\n\n#emprendimiento #emprender #negocio",
+   "duracion": 47.98,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1637,
+     "alcance": null,
+     "guardados": 41,
+     "compartidos": 8,
+     "visto_medio_s": 15.8
+    }
+   ],
+   "m": {
+    "vistas": 1637,
+    "alcance": null,
+    "guardados": 41,
+    "compartidos": 8,
+    "visto_medio_s": 15.8
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L19": {
+   "id": "L19",
+   "titulo": "Tres reglas para que tus ahorros crezcan solos",
+   "permalink": "https://www.instagram.com/reel/DfuEeSaki4D/",
+   "media_id": "18181740178433183",
+   "fecha": "2026-11-14 11:12:51",
+   "texto": "Piensas que ya ahorrarás cuando ganes más, y esa espera es lo que más caro te sale. Tres reglas para empezar a invertir, aunque ganes poco.\n\n#finanzaspersonales #ahorro #inversion",
+   "duracion": 48.48,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1355,
+     "alcance": null,
+     "guardados": 13,
+     "compartidos": 4,
+     "visto_medio_s": 13.9
+    }
+   ],
+   "m": {
+    "vistas": 1355,
+    "alcance": null,
+    "guardados": 13,
+    "compartidos": 4,
+    "visto_medio_s": 13.9
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L23": {
+   "id": "L23",
+   "titulo": "El precio en horas de vida",
+   "permalink": "https://www.instagram.com/reel/DfwSSFGFRCr/",
+   "media_id": "18294139453294978",
+   "fecha": "2026-11-15 07:52:00",
+   "texto": "Ese capricho de 120 euros no cuesta 120 euros: cuesta doce horas de trabajo. Haz estas tres cosas antes de darle a comprar.\n\n#finanzaspersonales #ahorro #dinero",
+   "duracion": 47.17,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1468,
+     "alcance": null,
+     "guardados": 2,
+     "compartidos": 11,
+     "visto_medio_s": 17.4
+    }
+   ],
+   "m": {
+    "vistas": 1468,
+    "alcance": null,
+    "guardados": 2,
+    "compartidos": 11,
+    "visto_medio_s": 17.4
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L24": {
+   "id": "L24",
+   "titulo": "La regla del 72",
+   "permalink": "https://www.instagram.com/reel/Dfy4a8ik-t8/",
+   "media_id": "17995680177027431",
+   "fecha": "2026-11-16 08:03:46",
+   "texto": "Hay una cuenta que se hace en diez segundos y te dice cuándo se duplicará tu dinero: la regla del 72.\n\n#finanzaspersonales #inversion #ahorro",
+   "duracion": 61.65,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1231,
+     "alcance": null,
+     "guardados": 13,
+     "compartidos": 5,
+     "visto_medio_s": 11.8
+    }
+   ],
+   "m": {
+    "vistas": 1231,
+    "alcance": null,
+    "guardados": 13,
+    "compartidos": 5,
+    "visto_medio_s": 11.8
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L26": {
+   "id": "L26",
+   "titulo": "La falacia del coste hundido",
+   "permalink": "https://www.instagram.com/reel/DfzwEKxCgP1/",
+   "media_id": "18134914714819033",
+   "fecha": "2026-11-16 16:10:06",
+   "texto": "Sigues viendo una película mala porque ya has pagado la entrada. Y haces lo mismo con cosas mucho más caras: se llama falacia del coste hundido.\n\n#psicologia #finanzaspersonales #decisiones",
+   "duracion": 47.24,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1301,
+     "alcance": null,
+     "guardados": 7,
+     "compartidos": 2,
+     "visto_medio_s": 15.5
+    }
+   ],
+   "m": {
+    "vistas": 1301,
+    "alcance": null,
+    "guardados": 7,
+    "compartidos": 2,
+    "visto_medio_s": 15.5
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L27": {
+   "id": "L27",
+   "titulo": "El precio ancla",
+   "permalink": "https://www.instagram.com/reel/Df1dMs9FFQX/",
+   "media_id": "17985890099900477",
+   "fecha": "2026-11-17 08:03:36",
+   "texto": "Los restaurantes ponen un vino de 200 euros en la carta para venderte el de 40. Se llama efecto anclaje, y puedes usarlo a tu favor.\n\n#negocios #emprendimiento #psicologia #ventas",
+   "duracion": 51.39,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 2042,
+     "alcance": null,
+     "guardados": 22,
+     "compartidos": 5,
+     "visto_medio_s": 24.0
+    }
+   ],
+   "m": {
+    "vistas": 2042,
+    "alcance": null,
+    "guardados": 22,
+    "compartidos": 5,
+    "visto_medio_s": 24.0
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L25": {
+   "id": "L25",
+   "titulo": "El efecto Diderot",
+   "permalink": "https://www.instagram.com/reel/Df2u3s-D-6U/",
+   "media_id": "18148572376597841",
+   "fecha": "2026-11-17 19:56:56",
+   "texto": "Te compras un sofá nuevo y de repente la alfombra ya no pega. Le pasó a Diderot con una bata y tiene nombre: el efecto Diderot.\n\n#finanzaspersonales #psicologia #ahorro #consumo",
+   "duracion": 41.07,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1581,
+     "alcance": null,
+     "guardados": 6,
+     "compartidos": 9,
+     "visto_medio_s": 15.6
+    }
+   ],
+   "m": {
+    "vistas": 1581,
+    "alcance": null,
+    "guardados": 6,
+    "compartidos": 9,
+    "visto_medio_s": 15.6
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L28": {
+   "id": "L28",
+   "titulo": "Lo que es tuyo de una factura",
+   "permalink": "https://www.instagram.com/reel/Df4IsWjJYMB/",
+   "media_id": "17922312663465257",
+   "fecha": "2026-11-18 09:01:53",
+   "texto": "Facturas 3.000 euros más IVA y cobras 3.630. Lo tuyo, al final, son unos 1.900. Los tres sobres que todo autónomo debería apartar el mismo día que cobra.\n\nEjemplo orientativo para autónomos en estimación directa; no es asesoramiento fiscal.\n\n#autonomos #finanzaspersonales #emprendimiento #iva",
+   "duracion": 52.97,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1680,
+     "alcance": null,
+     "guardados": 13,
+     "compartidos": 7,
+     "visto_medio_s": 18.0
+    }
+   ],
+   "m": {
+    "vistas": 1680,
+    "alcance": null,
+    "guardados": 13,
+    "compartidos": 7,
+    "visto_medio_s": 18.0
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L29": {
+   "id": "L29",
+   "titulo": "La regla del 80/20",
+   "permalink": "https://www.instagram.com/reel/Df5GP6OADHz/",
+   "media_id": "18094262543698548",
+   "fecha": "2026-11-18 18:00:05",
+   "texto": "El 20 % de tus clientes suele darte el 80 % de lo que ganas, y el resto se lleva casi todo tu tiempo. Es la regla del 80/20, y así se aplica en tres pasos.\n\n#autonomos #emprendimiento #productividad #negocios",
+   "duracion": 47.81,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1452,
+     "alcance": null,
+     "guardados": 23,
+     "compartidos": 7,
+     "visto_medio_s": 13.9
+    }
+   ],
+   "m": {
+    "vistas": 1452,
+    "alcance": null,
+    "guardados": 23,
+    "compartidos": 7,
+    "visto_medio_s": 13.9
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L30": {
+   "id": "L30",
+   "titulo": "El efecto Zeigarnik",
+   "permalink": "https://www.instagram.com/reel/Df6rBMDAkZ7/",
+   "media_id": "18110701595239679",
+   "fecha": "2026-11-19 08:40:18",
+   "texto": "En 1927, la psicóloga Bluma Zeigarnik se fijó en un camarero de Berlín que solo se acordaba de las cuentas sin cobrar. Lo que dejas a medias te sigue llamando, y eso se puede usar a tu favor.\n\n#productividad #psicologia #habitos #procrastinacion",
+   "duracion": 51.11,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 330,
+     "alcance": null,
+     "guardados": 2,
+     "compartidos": 0,
+     "visto_medio_s": 7.6
+    }
+   ],
+   "m": {
+    "vistas": 330,
+    "alcance": null,
+    "guardados": 2,
+    "compartidos": 0,
+    "visto_medio_s": 7.6
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L31": {
+   "id": "L31",
+   "titulo": "El análisis previo al fracaso",
+   "permalink": "https://www.instagram.com/reel/Df7uRFaADI4/",
+   "media_id": "18653525920008524",
+   "fecha": "2026-11-19 18:27:55",
+   "texto": "Antes de montar un negocio, imagina que ya ha fracasado. Así ves a tiempo el fallo que podría hundirlo, y se hace en tres pasos.\n\n#emprendimiento #negocios #autonomos #decisiones",
+   "duracion": 43.27,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 2021,
+     "alcance": null,
+     "guardados": 41,
+     "compartidos": 12,
+     "visto_medio_s": 12.5
+    }
+   ],
+   "m": {
+    "vistas": 2021,
+    "alcance": null,
+    "guardados": 41,
+    "compartidos": 12,
+    "visto_medio_s": 12.5
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L32": {
+   "id": "L32",
+   "titulo": "El reparto cincuenta, treinta, veinte",
+   "permalink": "https://www.instagram.com/reel/Df9ZhrDCfMJ/",
+   "media_id": "18109209581253562",
+   "fecha": "2026-11-20 10:05:29",
+   "texto": "Si no sabes en qué se te va la nómina, el problema no es el sueldo: es cómo lo repartes. La regla del 50/30/20, con una nómina de 1.600 euros.\n\n#finanzaspersonales #ahorro #dinero #nomina",
+   "duracion": 51.36,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 536,
+     "alcance": null,
+     "guardados": 6,
+     "compartidos": 1,
+     "visto_medio_s": 11.2
+    }
+   ],
+   "m": {
+    "vistas": 536,
+    "alcance": null,
+    "guardados": 6,
+    "compartidos": 1,
+    "visto_medio_s": 11.2
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L33": {
+   "id": "L33",
+   "titulo": "El interés compuesto",
+   "permalink": "https://www.instagram.com/reel/DgAGTykiCNO/",
+   "media_id": "17959584222289929",
+   "fecha": "2026-11-21 11:15:01",
+   "texto": "Cien euros al mes durante treinta años son 36.000. Invertidos al 7 % al año, casi 122.000. Se llama interés compuesto, y lo que más pesa no es cuánto pones, sino cuántos años lo dejas.\n\nNinguna rentabilidad está garantizada; el 7 % es un supuesto para hacer la cuenta.\n\n#finanzaspersonales #ahorro #inversion #dinero",
+   "duracion": 47.38,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1758,
+     "alcance": null,
+     "guardados": 12,
+     "compartidos": 6,
+     "visto_medio_s": 15.0
+    }
+   ],
+   "m": {
+    "vistas": 1758,
+    "alcance": null,
+    "guardados": 12,
+    "compartidos": 6,
+    "visto_medio_s": 15.0
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L34": {
+   "id": "L34",
+   "titulo": "La falacia de la planificación",
+   "permalink": "https://www.instagram.com/reel/DgCaYh5mvGz/",
+   "media_id": "18152526739564097",
+   "fecha": "2026-11-22 08:48:51",
+   "texto": "Le dices a tu cliente que lo tienes el viernes y el viernes vas por la mitad. Se llama falacia de la planificación: unos estudiantes calcularon que acabarían la tesina en 34 días y tardaron 55.\n\n#productividad #trabajo #autonomos #emprendimiento",
+   "duracion": 45.17,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1885,
+     "alcance": null,
+     "guardados": 15,
+     "compartidos": 0,
+     "visto_medio_s": 16.6
+    }
+   ],
+   "m": {
+    "vistas": 1885,
+    "alcance": null,
+    "guardados": 15,
+    "compartidos": 0,
+    "visto_medio_s": 16.6
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L35": {
+   "id": "L35",
+   "titulo": "La paradoja de la elección",
+   "permalink": "https://www.instagram.com/reel/DgDnnSZCjpS/",
+   "media_id": "18106720730634880",
+   "fecha": "2026-11-22 20:04:02",
+   "texto": "Tienes veinte servicios en tu web y nadie se decide por ninguno. Se llama paradoja de la elección: en un estudio, con 6 mermeladas en la mesa compró diez veces más gente que con 24.\n\n#negocios #emprendimiento #ventas #marketing",
+   "duracion": 42.95,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 263,
+     "alcance": null,
+     "guardados": 1,
+     "compartidos": 4,
+     "visto_medio_s": 9.5
+    }
+   ],
+   "m": {
+    "vistas": 263,
+    "alcance": null,
+    "guardados": 1,
+    "compartidos": 4,
+    "visto_medio_s": 9.5
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L36": {
+   "id": "L36",
+   "titulo": "El efecto predeterminado",
+   "permalink": "https://www.instagram.com/reel/DgFIuKcCR-2/",
+   "media_id": "18131745331945883",
+   "fecha": "2026-11-23 10:12:32",
+   "texto": "Te apuntas a un mes gratis y, seis meses después, sigues pagándolo. Se llama efecto de la opción por defecto: lo que viene marcado, casi nadie lo cambia. En un experimento, aceptó ser donante el 82 % cuando venía marcado y el 42 % cuando había que marcarlo.\n\n#finanzaspersonales #ahorro #psicologia #suscripciones",
+   "duracion": 49.88,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 191,
+     "alcance": null,
+     "guardados": 0,
+     "compartidos": 0,
+     "visto_medio_s": 15.0
+    }
+   ],
+   "m": {
+    "vistas": 191,
+    "alcance": null,
+    "guardados": 0,
+    "compartidos": 0,
+    "visto_medio_s": 15.0
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L37": {
+   "id": "L37",
+   "titulo": "La inflación del estilo de vida",
+   "permalink": "https://www.instagram.com/reel/DgGN0qiDkTf/",
+   "media_id": "18134975092705346",
+   "fecha": "2026-11-23 20:16:02",
+   "texto": "Te suben el sueldo 200 euros al mes y a los tres meses vas igual de justo. Se llama inflación del estilo de vida: cuando sube el sueldo, el gasto va detrás. Guarda la mitad de cada subida y en diez años son 12.000 euros, sin contar intereses.\n\n#finanzaspersonales #ahorro #dinero #sueldo",
+   "duracion": 41.3,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1665,
+     "alcance": null,
+     "guardados": 25,
+     "compartidos": 14,
+     "visto_medio_s": 14.3
+    }
+   ],
+   "m": {
+    "vistas": 1665,
+    "alcance": null,
+    "guardados": 25,
+    "compartidos": 14,
+    "visto_medio_s": 14.3
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  },
+  "L38": {
+   "id": "L38",
+   "titulo": "La matriz de Eisenhower",
+   "permalink": "https://www.instagram.com/reel/DgHgWoZiJLM/",
+   "media_id": "18156446872535703",
+   "fecha": "2026-11-24 08:17:25",
+   "texto": "Te pasas el día sin parar y lo importante sigue sin hacer. Eisenhower lo contó en 1954: lo urgente casi nunca es importante, y lo importante casi nunca es urgente. De ahí sale una tabla de cuatro casillas y tres reglas para usarla.\n\n#productividad #trabajo #emprendimiento #organizacion",
+   "duracion": 51.85,
+   "serie": [
+    {
+     "t": "2026-11-24T12:00+01:00",
+     "vistas": 1737,
+     "alcance": null,
+     "guardados": 74,
+     "compartidos": 17,
+     "visto_medio_s": 16.6
+    }
+   ],
+   "m": {
+    "vistas": 1737,
+    "alcance": null,
+    "guardados": 74,
+    "compartidos": 17,
+    "visto_medio_s": 16.6
+   },
+   "medido": "2026-11-24T12:00+01:00"
+  }
+ },
+ "generado": "2026-12-05T16:48+01:00",
+ "fuente": "semilla: docs/METRICAS-2026-11-24.md"
+}

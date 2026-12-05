@@ -228,6 +228,15 @@ diseños encima de otros diseños». Desde entonces, **nada se le envía sin pas
     `/ok`/`/no`) y lanzan «publicar ya» o «rehacer previas», con un token de GitHub de Jaime guardado solo en su
     navegador. Hecho desde cero: nada del panel de crecimiento.ai (regla 28). Todo lo nuevo que deba verse en el panel
     va en `panel_json()` de `herramientas/pipeline.py`.
+    **05-12-2026, panel v2.** Jaime: «un panel visual que yo pueda utilizar para controlar por completo la cuenta de
+    fase.zer0, revisar los vídeos ya producidos, los que están en otro estado… que genere estadísticas de los ya publicados
+    y me dé incluso insights estratégicos». Pestañas: Inicio (decisiones, avisos, cifras clave), Vídeos (biblioteca con
+    filtros y ficha de cada reel: vídeo, métricas frente a la mediana, guion, historial y órdenes), Estadísticas
+    (gráficas y tabla), Insights (calculados en el navegador, cada uno con su n) y Producción (cadena, ideas, acciones).
+    Las métricas las escribe `herramientas/metricas.py` en `docs/metricas.json` (workflow `metricas.yml`, cada día a las
+    08:40 de Madrid, token `META_PAGE_TOKEN_3D`; comprueba que la cuenta es fase.zer0). Hasta que corra, el archivo lleva
+    la tabla del 24-11 como semilla. Los reels publicados a mano sin `estado.json` salen como publicados desde
+    `publicados.jsonl`.
 
 ## Pendiente de Jaime
 
