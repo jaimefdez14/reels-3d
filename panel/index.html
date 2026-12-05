@@ -490,6 +490,11 @@ function franja(h){ return h < 12 ? 'Mañana (<12 h)' : h < 16 ? 'Mediodía (12-
 const DIAS = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
 function filas(){
   const M = (MET && MET.reels) || {};
+  // los publicados que el panel no conoce (otra sesión los publicó y su rama no está en main) entran desde metricas.json
+  const ids = new Set(DATA.reels.map(r => r.id));
+  const extra = Object.values(M).filter(m => !ids.has(m.id) && m.m).map(m => ({ id: m.id, titulo: m.titulo, estado: 'publicado', version: 0, guion: [], historial: [], cambios: [], errores: [],
+    texto: m.texto || '', texto_publicado: m.texto, duracion: m.duracion, ig: { permalink: m.permalink, media_id: m.media_id, fecha: m.fecha }, externo: true }));
+  DATA.reels.push(...extra);
   const out = DATA.reels.filter(r => r.estado === 'publicado').map(r => {
     const m = M[r.id] || {}, x = m.m || {}, texto = m.texto || r.texto_publicado || r.texto || '';
     const f = fMadrid(r.ig?.fecha || m.fecha), dur = m.duracion || r.duracion, g = gancho(texto);

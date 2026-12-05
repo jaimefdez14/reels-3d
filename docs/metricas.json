@@ -1,11 +1,11 @@
 {
  "cuenta": {
   "username": "fase.zer0",
-  "seguidores": 1029,
+  "seguidores": 1030,
   "serie_seguidores": [
    {
     "d": "2026-12-05",
-    "n": 1029
+    "n": 1030
    }
   ],
   "publicaciones": 40,
@@ -20,8 +20,8 @@
    }
   ],
   "ultimo_dia": {
-   "reach": 10930,
-   "profile_views": 77,
+   "reach": 10934,
+   "profile_views": 78,
    "accounts_engaged": 775
   }
  },
@@ -44,7 +44,7 @@
      "visto_medio_s": 21.8
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1558,
      "alcance": 1400,
      "guardados": 27,
@@ -63,7 +63,7 @@
     "visto_medio_s": 23.6,
     "visto_total_h": 9.1
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L2": {
    "id": "L2",
@@ -83,7 +83,7 @@
      "visto_medio_s": 18.9
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1651,
      "alcance": 1456,
      "guardados": 27,
@@ -102,7 +102,7 @@
     "visto_medio_s": 19.1,
     "visto_total_h": 7.7
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L4": {
    "id": "L4",
@@ -122,7 +122,7 @@
      "visto_medio_s": 12.4
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 373,
      "alcance": 321,
      "guardados": 10,
@@ -141,7 +141,7 @@
     "visto_medio_s": 12.5,
     "visto_total_h": 1.1
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L5": {
    "id": "L5",
@@ -161,7 +161,7 @@
      "visto_medio_s": 17.2
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1380,
      "alcance": 1175,
      "guardados": 15,
@@ -180,7 +180,7 @@
     "visto_medio_s": 17.0,
     "visto_total_h": 5.6
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L14": {
    "id": "L14",
@@ -200,7 +200,7 @@
      "visto_medio_s": 16.0
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1592,
      "alcance": 1403,
      "guardados": 23,
@@ -219,7 +219,7 @@
     "visto_medio_s": 15.9,
     "visto_total_h": 6.1
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L18": {
    "id": "L18",
@@ -239,7 +239,7 @@
      "visto_medio_s": 15.8
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1658,
      "alcance": 1462,
      "guardados": 41,
@@ -258,7 +258,7 @@
     "visto_medio_s": 15.8,
     "visto_total_h": 6.3
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L19": {
    "id": "L19",
@@ -278,7 +278,7 @@
      "visto_medio_s": 13.9
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1380,
      "alcance": 1218,
      "guardados": 13,
@@ -297,7 +297,7 @@
     "visto_medio_s": 14.1,
     "visto_total_h": 4.8
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L23": {
    "id": "L23",
@@ -317,7 +317,7 @@
      "visto_medio_s": 17.4
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1494,
      "alcance": 1333,
      "guardados": 2,
@@ -336,7 +336,7 @@
     "visto_medio_s": 17.3,
     "visto_total_h": 6.4
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L24": {
    "id": "L24",
@@ -356,7 +356,7 @@
      "visto_medio_s": 11.8
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1259,
      "alcance": 1131,
      "guardados": 13,
@@ -375,7 +375,7 @@
     "visto_medio_s": 12.2,
     "visto_total_h": 3.9
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L26": {
    "id": "L26",
@@ -395,7 +395,7 @@
      "visto_medio_s": 15.5
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1332,
      "alcance": 1171,
      "guardados": 7,
@@ -414,7 +414,7 @@
     "visto_medio_s": 15.5,
     "visto_total_h": 5.0
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L27": {
    "id": "L27",
@@ -434,7 +434,7 @@
      "visto_medio_s": 24.0
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 2073,
      "alcance": 1794,
      "guardados": 22,
@@ -453,7 +453,7 @@
     "visto_medio_s": 24.1,
     "visto_total_h": 12.1
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L25": {
    "id": "L25",
@@ -473,7 +473,7 @@
      "visto_medio_s": 15.6
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1617,
      "alcance": 1457,
      "guardados": 6,
@@ -492,7 +492,7 @@
     "visto_medio_s": 15.4,
     "visto_total_h": 6.1
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L28": {
    "id": "L28",
@@ -512,7 +512,7 @@
      "visto_medio_s": 18.0
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1715,
      "alcance": 1448,
      "guardados": 13,
@@ -531,7 +531,7 @@
     "visto_medio_s": 17.8,
     "visto_total_h": 7.5
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L29": {
    "id": "L29",
@@ -551,7 +551,7 @@
      "visto_medio_s": 13.9
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1494,
      "alcance": 1279,
      "guardados": 23,
@@ -570,7 +570,7 @@
     "visto_medio_s": 14.0,
     "visto_total_h": 5.1
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L30": {
    "id": "L30",
@@ -590,7 +590,7 @@
      "visto_medio_s": 7.6
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 373,
      "alcance": 338,
      "guardados": 2,
@@ -609,7 +609,7 @@
     "visto_medio_s": 7.8,
     "visto_total_h": 0.7
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L31": {
    "id": "L31",
@@ -629,7 +629,7 @@
      "visto_medio_s": 12.5
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 2089,
      "alcance": 1817,
      "guardados": 40,
@@ -648,7 +648,7 @@
     "visto_medio_s": 12.8,
     "visto_total_h": 6.4
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L32": {
    "id": "L32",
@@ -668,7 +668,7 @@
      "visto_medio_s": 11.2
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 593,
      "alcance": 521,
      "guardados": 6,
@@ -687,7 +687,7 @@
     "visto_medio_s": 38.5,
     "visto_total_h": 5.5
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L33": {
    "id": "L33",
@@ -707,7 +707,7 @@
      "visto_medio_s": 15.0
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1824,
      "alcance": 1610,
      "guardados": 12,
@@ -726,7 +726,7 @@
     "visto_medio_s": 15.2,
     "visto_total_h": 6.7
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L34": {
    "id": "L34",
@@ -746,7 +746,7 @@
      "visto_medio_s": 16.6
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1956,
      "alcance": 1735,
      "guardados": 16,
@@ -765,7 +765,7 @@
     "visto_medio_s": 16.5,
     "visto_total_h": 7.9
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L35": {
    "id": "L35",
@@ -785,7 +785,7 @@
      "visto_medio_s": 9.5
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 326,
      "alcance": 292,
      "guardados": 1,
@@ -804,7 +804,7 @@
     "visto_medio_s": 9.1,
     "visto_total_h": 0.7
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L36": {
    "id": "L36",
@@ -824,7 +824,7 @@
      "visto_medio_s": 15.0
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 267,
      "alcance": 231,
      "guardados": 0,
@@ -843,7 +843,7 @@
     "visto_medio_s": 16.8,
     "visto_total_h": 1.1
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L37": {
    "id": "L37",
@@ -863,7 +863,7 @@
      "visto_medio_s": 14.3
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1769,
      "alcance": 1542,
      "guardados": 25,
@@ -882,7 +882,7 @@
     "visto_medio_s": 14.3,
     "visto_total_h": 6.1
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L38": {
    "id": "L38",
@@ -902,7 +902,7 @@
      "visto_medio_s": 16.6
     },
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1902,
      "alcance": 1591,
      "guardados": 76,
@@ -921,28 +921,7 @@
     "visto_medio_s": 17.0,
     "visto_total_h": 7.5
    },
-   "medido": "2026-12-05T18:32+01:00"
-  },
-  "N1": {
-   "id": "N1",
-   "titulo": "",
-   "permalink": "https://www.instagram.com/reel/DffX79ejzGJ/",
-   "media_id": "18107553422365775",
-   "fecha": "2026-11-08 18:14:23",
-   "texto": "Tu falta de ganas no es el problema. Prueba la regla de los cinco minutos.\n\n#productividad #habitos #procrastinacion",
-   "duracion": null,
-   "serie": [
-    {
-     "t": "2026-12-05T18:32+01:00",
-     "vistas": null,
-     "alcance": null,
-     "guardados": null,
-     "compartidos": null,
-     "visto_medio_s": null
-    }
-   ],
-   "m": {},
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L39": {
    "id": "L39",
@@ -954,7 +933,7 @@
    "duracion": 47.33,
    "serie": [
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 240,
      "alcance": 218,
      "guardados": 1,
@@ -973,7 +952,7 @@
     "visto_medio_s": 13.3,
     "visto_total_h": 0.8
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L40": {
    "id": "L40",
@@ -985,7 +964,7 @@
    "duracion": 54.3,
    "serie": [
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 921,
      "alcance": 778,
      "guardados": 26,
@@ -1004,7 +983,7 @@
     "visto_medio_s": 18.7,
     "visto_total_h": 4.1
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L41": {
    "id": "L41",
@@ -1016,26 +995,26 @@
    "duracion": 41.23,
    "serie": [
     {
-     "t": "2026-12-05T18:32+01:00",
-     "vistas": 29304,
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 29306,
      "alcance": 24554,
-     "guardados": 634,
+     "guardados": 635,
      "compartidos": 131,
      "visto_medio_s": 20.9
     }
    ],
    "m": {
-    "vistas": 29304,
+    "vistas": 29306,
     "alcance": 24554,
-    "me_gusta": 1021,
+    "me_gusta": 1022,
     "comentarios": 2,
-    "guardados": 634,
+    "guardados": 635,
     "compartidos": 131,
-    "interacciones": 1816,
+    "interacciones": 1818,
     "visto_medio_s": 20.9,
     "visto_total_h": 144.0
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L42": {
    "id": "L42",
@@ -1047,7 +1026,7 @@
    "duracion": 42.97,
    "serie": [
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1791,
      "alcance": 1593,
      "guardados": 40,
@@ -1066,7 +1045,7 @@
     "visto_medio_s": 10.4,
     "visto_total_h": 4.6
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L48": {
    "id": "L48",
@@ -1078,7 +1057,7 @@
    "duracion": 40.14,
    "serie": [
     {
-     "t": "2026-12-05T18:32+01:00",
+     "t": "2026-12-05T18:39+01:00",
      "vistas": 1954,
      "alcance": 1742,
      "guardados": 30,
@@ -1097,7 +1076,7 @@
     "visto_medio_s": 12.0,
     "visto_total_h": 5.8
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
   },
   "L46": {
    "id": "L46",
@@ -1109,29 +1088,370 @@
    "duracion": 42.75,
    "serie": [
     {
-     "t": "2026-12-05T18:32+01:00",
-     "vistas": 176,
-     "alcance": 141,
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 183,
+     "alcance": 148,
      "guardados": 0,
      "compartidos": 0,
-     "visto_medio_s": 18.9
+     "visto_medio_s": 18.4
     }
    ],
    "m": {
-    "vistas": 176,
-    "alcance": 141,
-    "me_gusta": 3,
+    "vistas": 183,
+    "alcance": 148,
+    "me_gusta": 4,
     "comentarios": 0,
     "guardados": 0,
     "compartidos": 0,
-    "interacciones": 3,
-    "visto_medio_s": 18.9,
-    "visto_total_h": 0.7
+    "interacciones": 4,
+    "visto_medio_s": 18.4,
+    "visto_total_h": 0.8
    },
-   "medido": "2026-12-05T18:32+01:00"
+   "medido": "2026-12-05T18:39+01:00"
+  },
+  "L55": {
+   "id": "L55",
+   "titulo": "El efecto Pigmalión",
+   "permalink": "https://www.instagram.com/reel/DgUnu_-ha-p/",
+   "media_id": "18130275167514176",
+   "fecha": "2026-11-29 10:31:51",
+   "texto": "Tu jefe te trata según lo que espera de ti, y acabas dándole la razón. Se llama efecto Pigmalión y se probó en un colegio en los años sesenta. Tres reglas si tienes gente a tu cargo.\n\n#liderazgo #trabajo #psicologia #equipo",
+   "duracion": 44.03,
+   "serie": [
+    {
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 4333,
+     "alcance": 3632,
+     "guardados": 176,
+     "compartidos": 26,
+     "visto_medio_s": 24.0
+    }
+   ],
+   "m": {
+    "vistas": 4333,
+    "alcance": 3632,
+    "me_gusta": 203,
+    "comentarios": 0,
+    "guardados": 176,
+    "compartidos": 26,
+    "interacciones": 421,
+    "visto_medio_s": 24.0,
+    "visto_total_h": 24.1
+   },
+   "medido": "2026-12-05T18:39+01:00"
+  },
+  "L61": {
+   "id": "L61",
+   "titulo": "Los rendimientos decrecientes",
+   "permalink": "https://www.instagram.com/reel/DgVVliQOfvf/",
+   "media_id": "18157951435527868",
+   "fecha": "2026-11-29 17:12:31",
+   "texto": "Trabajar 70 horas a la semana rinde casi lo mismo que trabajar 55. Lo calculó en 2014 un economista de Stanford con datos de fábricas de munición. Tres reglas para echar menos horas.\n\n#trabajo #productividad #descanso #carrera",
+   "duracion": 45.54,
+   "serie": [
+    {
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 1771,
+     "alcance": 1545,
+     "guardados": 15,
+     "compartidos": 5,
+     "visto_medio_s": 15.4
+    }
+   ],
+   "m": {
+    "vistas": 1771,
+    "alcance": 1545,
+    "me_gusta": 52,
+    "comentarios": 0,
+    "guardados": 15,
+    "compartidos": 5,
+    "interacciones": 74,
+    "visto_medio_s": 15.4,
+    "visto_total_h": 6.6
+   },
+   "medido": "2026-12-05T18:39+01:00"
+  },
+  "L57": {
+   "id": "L57",
+   "titulo": "La navaja de Hanlon",
+   "permalink": "https://www.instagram.com/reel/DgW_9Dfij2j/",
+   "media_id": "18111147773205103",
+   "fecha": "2026-11-30 08:42:04",
+   "texto": "Tu compañero no te contesta y ya das por hecho que lo hace a propósito. Hay una regla que se llama navaja de Hanlon: no atribuyas a la mala fe lo que se explica por un descuido. Tres preguntas antes de enfadarte.\n\n#trabajo #comunicacion #psicologia #equipo",
+   "duracion": 40.66,
+   "serie": [
+    {
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 2033,
+     "alcance": 1704,
+     "guardados": 27,
+     "compartidos": 8,
+     "visto_medio_s": 13.7
+    }
+   ],
+   "m": {
+    "vistas": 2033,
+    "alcance": 1704,
+    "me_gusta": 74,
+    "comentarios": 0,
+    "guardados": 27,
+    "compartidos": 8,
+    "interacciones": 112,
+    "visto_medio_s": 13.7,
+    "visto_total_h": 6.7
+   },
+   "medido": "2026-12-05T18:39+01:00"
+  },
+  "L49": {
+   "id": "L49",
+   "titulo": "El efecto Dunning-Kruger",
+   "permalink": "https://www.instagram.com/reel/DgYEL6JpCnX/",
+   "media_id": "17883253779632385",
+   "fecha": "2026-11-30 18:38:09",
+   "texto": "El que menos sabe de un tema suele ser el que más seguro habla. Se llama efecto Dunning-Kruger y lo midieron dos psicólogos en 1999. Tres preguntas antes de fiarte de quien habla muy seguro.\n\n#psicologia #trabajo #liderazgo #crecimientopersonal",
+   "duracion": 39.53,
+   "serie": [
+    {
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 2129,
+     "alcance": 1770,
+     "guardados": 67,
+     "compartidos": 8,
+     "visto_medio_s": 14.5
+    }
+   ],
+   "m": {
+    "vistas": 2129,
+    "alcance": 1770,
+    "me_gusta": 104,
+    "comentarios": 0,
+    "guardados": 67,
+    "compartidos": 8,
+    "interacciones": 184,
+    "visto_medio_s": 14.5,
+    "visto_total_h": 7.2
+   },
+   "medido": "2026-12-05T18:39+01:00"
+  },
+  "L53": {
+   "id": "L53",
+   "titulo": "La ley de Brooks",
+   "permalink": "https://www.instagram.com/reel/DgZmkt9NqXC/",
+   "media_id": "18092594594279104",
+   "fecha": "2026-12-01 08:57:56",
+   "texto": "Si un proyecto va con retraso, meter más gente lo retrasa todavía más. Se llama ley de Brooks y la formuló en 1975 un ingeniero que había dirigido un gran proyecto en IBM. Tres reglas para un proyecto atrasado.\n\n#trabajo #proyectos #liderazgo #productividad",
+   "duracion": 44.63,
+   "serie": [
+    {
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 3593,
+     "alcance": 3017,
+     "guardados": 116,
+     "compartidos": 34,
+     "visto_medio_s": 18.5
+    }
+   ],
+   "m": {
+    "vistas": 3593,
+    "alcance": 3017,
+    "me_gusta": 162,
+    "comentarios": 0,
+    "guardados": 116,
+    "compartidos": 34,
+    "interacciones": 321,
+    "visto_medio_s": 18.5,
+    "visto_total_h": 15.4
+   },
+   "medido": "2026-12-05T18:39+01:00"
+  },
+  "L56": {
+   "id": "L56",
+   "titulo": "El efecto espectador",
+   "permalink": "https://www.instagram.com/reel/DgagUu4BveE/",
+   "media_id": "17911990611331904",
+   "fecha": "2026-12-01 17:22:35",
+   "texto": "Mandas un correo a diez personas y no te contesta ninguna. Se llama efecto espectador y lo demostraron dos psicólogos en 1968. Tres reglas para que te contesten.\n\n#trabajo #comunicacion #productividad #psicologia",
+   "duracion": 37.33,
+   "serie": [
+    {
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 449,
+     "alcance": 353,
+     "guardados": 6,
+     "compartidos": 3,
+     "visto_medio_s": 18.6
+    }
+   ],
+   "m": {
+    "vistas": 449,
+    "alcance": 353,
+    "me_gusta": 10,
+    "comentarios": 0,
+    "guardados": 6,
+    "compartidos": 3,
+    "interacciones": 20,
+    "visto_medio_s": 18.6,
+    "visto_total_h": 1.9
+   },
+   "medido": "2026-12-05T18:39+01:00"
+  },
+  "L52": {
+   "id": "L52",
+   "titulo": "El efecto Ringelmann",
+   "permalink": "https://www.instagram.com/reel/DgcIeHmPQq3/",
+   "media_id": "17945028246381284",
+   "fecha": "2026-12-02 08:32:36",
+   "texto": "Cuanta más gente hay en un equipo, menos trabaja cada uno. Se llama efecto Ringelmann: un ingeniero francés lo midió en 1913 con gente tirando de una cuerda. Tres reglas para tu equipo.\n\n#trabajo #equipo #liderazgo #productividad",
+   "duracion": 40.68,
+   "serie": [
+    {
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 117374,
+     "alcance": 89764,
+     "guardados": 2592,
+     "compartidos": 2217,
+     "visto_medio_s": 19.2
+    }
+   ],
+   "m": {
+    "vistas": 117374,
+    "alcance": 89764,
+    "me_gusta": 3863,
+    "comentarios": 14,
+    "guardados": 2592,
+    "compartidos": 2217,
+    "interacciones": 8957,
+    "visto_medio_s": 19.2,
+    "visto_total_h": 500.1
+   },
+   "medido": "2026-12-05T18:39+01:00"
+  },
+  "L58": {
+   "id": "L58",
+   "titulo": "El residuo de atención",
+   "permalink": "https://www.instagram.com/reel/DgfUsf_hgsC/",
+   "media_id": "18214826464367291",
+   "fecha": "2026-12-03 14:17:17",
+   "texto": "Miras el móvil cinco segundos y tardas minutos en volver a concentrarte. Se llama residuo de atención y lo describió una investigadora en 2009. Tres reglas para trabajar concentrado.\n\n#productividad #trabajo #concentracion #habitos",
+   "duracion": 39.33,
+   "serie": [
+    {
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 846,
+     "alcance": 733,
+     "guardados": 16,
+     "compartidos": 5,
+     "visto_medio_s": 11.7
+    }
+   ],
+   "m": {
+    "vistas": 846,
+    "alcance": 733,
+    "me_gusta": 16,
+    "comentarios": 0,
+    "guardados": 16,
+    "compartidos": 5,
+    "interacciones": 37,
+    "visto_medio_s": 11.7,
+    "visto_total_h": 2.3
+   },
+   "medido": "2026-12-05T18:39+01:00"
+  },
+  "L54": {
+   "id": "L54",
+   "titulo": "La ley de Goodhart",
+   "permalink": "https://www.instagram.com/reel/Dgf4p54y1Es/",
+   "media_id": "18135891775755232",
+   "fecha": "2026-12-03 19:31:22",
+   "texto": "Cuando te pagan por un número, acabas trabajando para el número. Se llama ley de Goodhart y lleva el nombre del economista que la planteó en 1975. Tres preguntas antes de fijar un objetivo.\n\n#trabajo #objetivos #liderazgo #negocios",
+   "duracion": 43.28,
+   "serie": [
+    {
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 1152,
+     "alcance": 972,
+     "guardados": 29,
+     "compartidos": 6,
+     "visto_medio_s": 15.8
+    }
+   ],
+   "m": {
+    "vistas": 1152,
+    "alcance": 972,
+    "me_gusta": 28,
+    "comentarios": 0,
+    "guardados": 29,
+    "compartidos": 6,
+    "interacciones": 63,
+    "visto_medio_s": 15.8,
+    "visto_total_h": 4.3
+   },
+   "medido": "2026-12-05T18:39+01:00"
+  },
+  "L62": {
+   "id": "L62",
+   "titulo": "Los cinco porqués",
+   "permalink": "https://www.instagram.com/reel/DghmdUzP-Sw/",
+   "media_id": "18118844918146267",
+   "fecha": "2026-12-04 11:30:51",
+   "texto": "Arreglas el mismo problema cada mes y al mes siguiente vuelve a salir. En Toyota usan una técnica que se llama los cinco porqués: preguntar por qué hasta dar con la causa. Se hace en tres pasos.\n\n#trabajo #productividad #negocios #organizacion",
+   "duracion": 43.7,
+   "serie": [
+    {
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 2304,
+     "alcance": 1915,
+     "guardados": 44,
+     "compartidos": 19,
+     "visto_medio_s": 14.7
+    }
+   ],
+   "m": {
+    "vistas": 2304,
+    "alcance": 1915,
+    "me_gusta": 54,
+    "comentarios": 0,
+    "guardados": 44,
+    "compartidos": 19,
+    "interacciones": 118,
+    "visto_medio_s": 14.7,
+    "visto_total_h": 7.9
+   },
+   "medido": "2026-12-05T18:39+01:00"
+  },
+  "L80": {
+   "id": "L80",
+   "titulo": "La manzana podrida",
+   "permalink": "https://www.instagram.com/reel/Dgj9oQ0BzUq/",
+   "media_id": "18046985066840598",
+   "fecha": "2026-12-05 09:32:07",
+   "texto": "Una sola persona negativa puede hundir a todo un equipo. En un experimento de 2006, un solo miembro negativo bajó el rendimiento entre un 30 y un 40 %. Tres reglas para que no se contagie.\n\n#trabajo #equipo #liderazgo #psicologia",
+   "duracion": 43.45,
+   "serie": [
+    {
+     "t": "2026-12-05T18:39+01:00",
+     "vistas": 492,
+     "alcance": 337,
+     "guardados": 16,
+     "compartidos": 12,
+     "visto_medio_s": 15.2
+    }
+   ],
+   "m": {
+    "vistas": 492,
+    "alcance": 337,
+    "me_gusta": 27,
+    "comentarios": 0,
+    "guardados": 16,
+    "compartidos": 12,
+    "interacciones": 58,
+    "visto_medio_s": 15.2,
+    "visto_total_h": 1.5
+   },
+   "medido": "2026-12-05T18:39+01:00"
   }
  },
- "generado": "2026-12-05T18:32+01:00",
+ "generado": "2026-12-05T18:40+01:00",
  "fuente": "API de Meta",
  "fallos": []
 }
