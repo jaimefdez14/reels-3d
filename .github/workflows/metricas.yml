@@ -1,0 +1,30 @@
+# Estadísticas de @fase.zer0 y créditos de ElevenLabs para el panel: cada día a las 08:40 de Madrid (y a mano).
+# Meta (token de esta marca) → docs/metricas.json; ElevenLabs (ELEVENLABS_API_KEY, permiso «User: read») → docs/eleven.json.
+# Las claves no salen de Actions: el panel solo lee esos dos archivos.
+name: metricas
+on:
+  schedule:
+    - cron: '40 7 * * *'
+  workflow_dispatch:
+    inputs:
+      que: { description: 'todo = Instagram y ElevenLabs; eleven = solo créditos', type: choice, options: [todo, eleven], default: todo }
+permissions: { contents: write }
+concurrency: { group: metricas, cancel-in-progress: false }
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      META_PAGE_TOKEN_3D: '${{ secrets.META_PAGE_TOKEN_3D }}'
+      ELEVENLABS_API_KEY: '${{ secrets.ELEVENLABS_API_KEY }}'
+    steps:
+      - uses: actions/checkout@v4
+      - if: inputs.que != 'eleven'
+        run: python3 herramientas/metricas.py
+      - if: always()
+        run: python3 herramientas/metricas.py --eleven
+      - if: always()
+        run: python3 herramientas/pipeline.py panel
+      - if: always()
+        uses: ./.github/actions/guardar
+        with: { mensaje: 'Métricas de @fase.zer0 y créditos de ElevenLabs' }

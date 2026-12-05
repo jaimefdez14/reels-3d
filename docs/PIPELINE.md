@@ -72,6 +72,18 @@ ideas (sí/no), publicados con su enlace, actividad de los workflows y dos accio
 Sin token se ve todo en solo lectura; con un token de GitHub (Issues y Actions en lectura y escritura, solo esta repo)
 los botones escriben la orden en la issue del reel, como si la escribieras tú.
 
+Desde el 05-12 tiene cinco pestañas: **Inicio** (lo que espera tu decisión, avisos y cifras clave), **Vídeos** (todos
+los reels con filtros por estado y buscador; cada uno abre una ficha con el vídeo, sus métricas frente a la mediana, el
+guion, el historial y las órdenes que admite su estado: aprobar voz, publicar, cambios, pausar, reanudar, descartar),
+**Estadísticas** (vistas por reel, retención frente a vistas, guardados por 1.000 vistas, medianas por tema, gancho,
+formato, hora, día, duración y separación, seguidores y tabla ordenable), **Insights** (receta del próximo reel y
+tarjetas de lo que funciona y lo que conviene evitar; cada una dice con cuántos reels se calcula) y **Producción**
+(cadena, ideas, actividad y acciones: publicar ya, rehacer previas, medir).
+Las métricas salen de `herramientas/metricas.py` → `docs/metricas.json` (workflow `metricas.yml`, cada día a las
+08:40 de Madrid o con «Medir»).
+Los créditos de ElevenLabs que quedan salen de `metricas.py --eleven` → `docs/eleven.json` (misma pasada de las 08:40,
+«Consultar ahora» en el panel y tras cada voz de pago). La clave necesita el permiso «User: read».
+
 ## Archivos
 
 - `pipeline.json`: cuenta, franjas, zona, frenos, voces (Kokoro 1,1; ElevenLabs `eEyWolF7iBpMA65GbtAm`).

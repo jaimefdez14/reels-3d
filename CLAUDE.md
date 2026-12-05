@@ -228,12 +228,30 @@ diseños encima de otros diseños». Desde entonces, **nada se le envía sin pas
     `/ok`/`/no`) y lanzan «publicar ya» o «rehacer previas», con un token de GitHub de Jaime guardado solo en su
     navegador. Hecho desde cero: nada del panel de crecimiento.ai (regla 28). Todo lo nuevo que deba verse en el panel
     va en `panel_json()` de `herramientas/pipeline.py`.
+    **05-12-2026, panel v2.** Jaime: «un panel visual que yo pueda utilizar para controlar por completo la cuenta de
+    fase.zer0, revisar los vídeos ya producidos, los que están en otro estado… que genere estadísticas de los ya publicados
+    y me dé incluso insights estratégicos». Pestañas: Inicio (decisiones, avisos, cifras clave), Vídeos (biblioteca con
+    filtros y ficha de cada reel: vídeo, métricas frente a la mediana, guion, historial y órdenes), Estadísticas
+    (gráficas y tabla), Insights (calculados en el navegador, cada uno con su n) y Producción (cadena, ideas, acciones).
+    Las métricas las escribe `herramientas/metricas.py` en `docs/metricas.json` (workflow `metricas.yml`, cada día a las
+    08:40 de Madrid, token `META_PAGE_TOKEN_3D`; comprueba que la cuenta es fase.zer0). Hasta que corra, el archivo lleva
+    la tabla del 24-11 como semilla. Los reels publicados a mano sin `estado.json` salen como publicados desde
+    `publicados.jsonl`.
+    **05-12-2026, panel v3.** Jaime: «mejórala en diseño y en UX todo lo que puedas… incluye alguna manera de ver los
+    créditos que me quedan de ElevenLabs». Vistas Hoy (lista de lo que pide atención con su botón, cifras, decisiones,
+    calendario de 7 días atrás y 7 por delante, último publicado, créditos de voz), Vídeos (miniaturas, filtros, orden,
+    búsqueda; la ficha pasa de un reel a otro con ← →), Datos (periodo, métrica, CSV), Insights agrupados y Cadena;
+    barra inferior en el móvil, tema claro/oscuro y atajos de teclado. Créditos: `metricas.py --eleven` → `docs/eleven.json`
+    (en `metricas.yml` cada mañana, con «Consultar ahora» y tras cada voz de pago); la clave nunca llega al navegador.
+    Necesita el permiso «User: read» en la clave de ElevenLabs (la actual solo genera voz: 401 `missing_permissions`).
+    Miniaturas de los publicados: `publicados/poster/ID.jpg` (las hace `pipeline.py panel` con ffmpeg).
 
 ## Pendiente de Jaime
 
 - Para la cadena (regla 26): fusionar con `main`; secretos de Actions `ELEVENLABS_API_KEY` y `META_PAGE_TOKEN_3D`;
   activar la sesión programada con el prompt de `docs/PIPELINE.md`.
-- Panel (regla 29): Settings → Pages → Source «GitHub Actions» (una vez) y crear el token del panel.
+- Panel (regla 29): Settings → Pages → Source «GitHub Actions» (una vez) y crear el token del panel. Para ver los
+  créditos de ElevenLabs: activar «User: read» en la clave del secreto `ELEVENLABS_API_KEY`.
 - Ver el boceto B1 (`reels/B1`, sin voz, tiempos simulados) y decir qué cambia del estilo antes de hacer el primer
   reel completo.
 - Estilo B: ver L1-L5 rehechos con la regla 17 (cierre con envío en vez de «sígueme»; L3 nuevo). Las cifras ya están
