@@ -448,6 +448,8 @@ const ESTADO = { guion:'En producción', previa:'Previa lista', fallo:'Corrigien
 const pill = e => `<span class="pill e-${e}"><i></i>${ESTADO[e] || e}</span>`;
 const median = a => { const s = a.filter(x => x != null && !Number.isNaN(x)).sort((x, y) => x - y); if (!s.length) return null; const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m-1] + s[m]) / 2 };
 const q = (a, p) => { const s = a.filter(x => x != null).sort((x, y) => x - y); if (!s.length) return null; const i = (s.length - 1) * p, lo = Math.floor(i); return s[lo] + (s[Math.ceil(i)] - s[lo]) * (i - lo) };
+const rango = a => { const o = a.map((v, i) => [v, i]).sort((x, y) => x[0] - y[0]), r = []; o.forEach(([, i], k) => r[i] = k); return r };
+const spearman = (xs, ys) => { const P = xs.map((x, i) => [x, ys[i]]).filter(([x, y]) => x != null && y != null); return P.length < 4 ? null : pearson(rango(P.map(p => p[0])), rango(P.map(p => p[1]))) };
 const pearson = (xs, ys) => { const P = xs.map((x, i) => [x, ys[i]]).filter(([x, y]) => x != null && y != null); const n = P.length; if (n < 4) return null;
   const mx = P.reduce((s, p) => s + p[0], 0) / n, my = P.reduce((s, p) => s + p[1], 0) / n; let a = 0, b = 0, c = 0;
   for (const [x, y] of P) { a += (x - mx) * (y - my); b += (x - mx) ** 2; c += (y - my) ** 2 } return b && c ? a / Math.sqrt(b * c) : null };
@@ -503,7 +505,9 @@ function filas(){
   out.forEach((x, i) => { const p = out[i-1]; x.gap = p && x.fecha && p.fecha ? (x.fecha - p.fecha) / 36e5 : null; x.ritmo = x.gap == null ? null : x.gap < 12 ? '< 12 h tras el anterior' : '≥ 12 h tras el anterior' });
   return out;
 }
-const conDatos = () => FILAS.filter(f => f.vistas != null);
+// un reel con menos de 48 h no se compara: Instagram aún lo está repartiendo
+const MADURO = 48 * 36e5, maduro = f => f.fecha && Date.now() - f.fecha >= MADURO;
+const conDatos = () => FILAS.filter(f => f.vistas != null && maduro(f));
 const enPeriodo = F => UI.periodo === 'todo' ? F : F.filter(f => f.fecha && Date.now() - f.fecha < +UI.periodo * 864e5);
 const byId = id => FILAS.find(f => f.id === id);
 const decisiones = () => DATA.reels.filter(r => ['previa','final'].includes(r.estado));
@@ -745,13 +749,15 @@ function tarjeta(r, pend){
 function barras(items, { valor, etiqueta, tip, ref, alto = 220, hl, lo, fmtV = fmtN, rot = false, cap = 72 }){
   if (!items.length) return '<div class="sub">Sin datos en este periodo.</div>';
   const W = Math.max(cap > 72 ? 560 : 320, items.length * 26 + 50), H = alto, L = 44, B = rot ? 46 : 26, T = 14;
-  const mx = Math.max(...items.map(valor), ref || 0) * 1.08 || 1, bw = Math.min(cap, (W - L - 8) / items.length);
+  const vs = items.map(it => valor(it) || 0), q9 = q(vs, .9), tope = vs.length >= 6 && Math.max(...vs) > q9 * 3 ? q9 * 1.5 : null;
+  const mx = (tope || Math.max(...vs, ref || 0)) * 1.08 || 1, bw = Math.min(cap, (W - L - 8) / items.length);
   const Y = v => T + (H - T - B) * (1 - v / mx), ticks = [0, .5, 1].map(f => mx / 1.08 * f);
   return `<div style="overflow-x:auto"><svg viewBox="0 0 ${W} ${H}" style="min-width:${Math.min(W, 900)}px" role="img">
     ${ticks.map(t => `<line class="ax" x1="${L}" x2="${W}" y1="${Y(t)}" y2="${Y(t)}" stroke-opacity=".6"/><text x="${L - 6}" y="${Y(t) + 4}" text-anchor="end">${fmtV(t)}</text>`).join('')}
-    ${items.map((it, i) => { const v = valor(it) || 0, x = L + i * bw + 2, w = Math.max(2, bw - 4), y = Y(v), h = Y(0) - y;
+    ${items.map((it, i) => { const v0 = valor(it) || 0, v = tope ? Math.min(v0, tope) : v0, x = L + i * bw + 2, w = Math.max(2, bw - 4), y = Y(v), h = Y(0) - y;
       const cls = hl && hl(it) ? 'mk hl' : lo && lo(it) ? 'mk lo' : 'mk';
       return `<path class="${cls}" d="M${x},${Y(0)}V${y + Math.min(4, h)}q0,-${Math.min(4, h)} ${Math.min(4, w / 2)},-${Math.min(4, h)}h${Math.max(0, w - 8)}q${Math.min(4, w / 2)},0 ${Math.min(4, w / 2)},${Math.min(4, h)}V${Y(0)}Z" data-tip="${esc(tip(it))}" ${it.id ? `data-id="${esc(it.id)}" style="cursor:pointer"` : ''}/>
+        ${tope && v0 > tope ? `<path d="M${x - 1},${y + 14}l${w / 2 + 1},-5l${w / 2 + 1},5v5l-${w / 2 + 1},-5l-${w / 2 + 1},5z" fill="var(--surface)"/><text class="lbl" x="${x + w / 2}" y="${y - 4}" text-anchor="middle" paint-order="stroke" stroke="var(--surface)" stroke-width="4">${fmtV(v0)}</text>` : ''}
         <text x="${x + w / 2}" y="${H - B + 14}" text-anchor="${rot ? 'end' : 'middle'}" ${rot ? `transform="rotate(-35 ${x + w / 2} ${H - B + 14})"` : ''}>${esc(etiqueta(it))}</text>` }).join('')}
     ${ref != null ? `<line class="med" x1="${L}" x2="${W}" y1="${Y(ref)}" y2="${Y(ref)}"/><text class="lbl" x="${L + 6}" y="${Y(ref) - 6}" paint-order="stroke" stroke="var(--surface)" stroke-width="5" stroke-linejoin="round">mediana ${fmtV(ref)}</text>` : ''}
     <line class="ax" x1="${L}" x2="${W}" y1="${Y(0)}" y2="${Y(0)}"/></svg></div>`;
@@ -759,15 +765,15 @@ function barras(items, { valor, etiqueta, tip, ref, alto = 220, hl, lo, fmtV = f
 function dispersion(F){
   const P = F.filter(f => f.ret != null && f.vistas != null); if (P.length < 2) return '<div class="sub">Faltan datos de retención.</div>';
   const W = 460, H = 260, L = 48, B = 30, T = 10, R = 14;
-  const xm = Math.max(...P.map(f => f.ret)) * 1.1, ym = Math.max(...P.map(f => f.vistas)) * 1.1;
+  const xm = Math.max(...P.map(f => f.ret)) * 1.1, q9 = q(P.map(f => f.vistas), .9), yTop = Math.max(...P.map(f => f.vistas)) > q9 * 3 ? q9 * 1.5 : Math.max(...P.map(f => f.vistas)), ym = yTop * 1.1;
   const X = v => L + (W - L - R) * v / xm, Y = v => T + (H - T - B) * (1 - v / ym), mv = median(P.map(f => f.vistas)), t85 = q(P.map(p => p.vistas), .85);
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Retención frente a vistas">
     ${[0, .5, 1].map(f => `<line class="ax" x1="${L}" x2="${W - R}" y1="${Y(ym / 1.1 * f)}" y2="${Y(ym / 1.1 * f)}" stroke-opacity=".6"/><text x="${L - 6}" y="${Y(ym / 1.1 * f) + 4}" text-anchor="end">${fmtN(ym / 1.1 * f)}</text>`).join('')}
     ${[0, .1, .2, .3, .4, .5, .6].filter(v => v <= xm).map(v => `<text x="${X(v)}" y="${H - 10}" text-anchor="middle">${Math.round(v * 100)} %</text>`).join('')}
     <text x="${W - R}" y="${H - 22}" text-anchor="end">retención →</text>
     <line class="med" x1="${L}" x2="${W - R}" y1="${Y(mv)}" y2="${Y(mv)}"/>
-    ${P.map(f => `<circle class="mk${f.vistas < mv / 2 ? ' lo' : f.vistas >= t85 ? ' hl' : ''}" cx="${X(f.ret)}" cy="${Y(f.vistas)}" r="6" stroke="var(--surface)" stroke-width="2" data-id="${f.id}" style="cursor:pointer" data-tip="${esc(`${f.id} · ${f.titulo}\n${fmtN(f.vistas)} vistas · ${pct(f.ret)} retención`)}"/>`).join('')}
-    ${P.filter(f => f.vistas >= t85 || f.vistas < mv / 2).map(f => `<text class="lbl" x="${X(f.ret) + 9}" y="${Y(f.vistas) + 4}">${f.id}</text>`).join('')}</svg>`;
+    ${P.map(f => `<circle class="mk${f.vistas < mv / 2 ? ' lo' : f.vistas >= t85 ? ' hl' : ''}" cx="${X(f.ret)}" cy="${Y(Math.min(f.vistas, yTop))}" r="6" stroke="var(--surface)" stroke-width="2" data-id="${f.id}" style="cursor:pointer" data-tip="${esc(`${f.id} · ${f.titulo}\n${fmtN(f.vistas)} vistas · ${pct(f.ret)} retención`)}"/>`).join('')}
+    ${P.filter(f => f.vistas >= Math.max(t85, yTop * .97) || f.vistas > yTop || f.vistas < mv / 2).map(f => `<text class="lbl" x="${X(f.ret) + 9}" y="${Y(Math.min(f.vistas, yTop)) + 4}">${f.id}${f.vistas > yTop ? ' ↑ ' + fmtN(f.vistas) : ''}</text>`).join('')}</svg>`;
 }
 function linea(serie, fmtV = fmtN){
   const s = serie.filter(p => p.n != null); if (s.length < 2) return '';
@@ -786,9 +792,9 @@ const METRICAS = { vistas: ['Vistas', f => f.vistas, fmtN], ret: ['Retención', 
 function grupos(F, k){ const g = {}; for (const f of F) if (f[k] != null) (g[f[k]] ||= []).push(f);
   return Object.entries(g).map(([n, fs]) => ({ n, fs, k: fs.length, v: median(fs.map(f => f.vistas)), g: median(fs.map(f => f.guaR)), r: median(fs.map(f => f.ret)) })).sort((a, b) => b.v - a.v) }
 function pintarDatos(){
-  const T = conDatos(), F = enPeriodo(T), sinDatos = FILAS.filter(f => f.vistas == null);
+  const T = conDatos(), F = enPeriodo(T), sinDatos = FILAS.filter(f => f.vistas == null), recientes = FILAS.filter(f => f.vistas != null && !maduro(f));
   $('#est-aviso').innerHTML = !MET ? '<div class="aviso bad">No hay métricas: lanza «Medir» en Cadena.</div>' :
-    `<div class="banner"><div class="t"><b>Fuente:</b> ${esc(MET.fuente || '')} · medido ${hace(MET.generado)}${sinDatos.length ? ` · sin datos todavía: ${sinDatos.map(f => f.id).join(', ')}` : ''}</div><button class="btn sm" type="button" onclick="accion('medir')">Medir ahora</button></div>`;
+    `<div class="banner"><div class="t"><b>Fuente:</b> ${esc(MET.fuente || '')} · medido ${hace(MET.generado)}${sinDatos.length ? ` · sin datos todavía: ${sinDatos.map(f => f.id).join(', ')}` : ''}${recientes.length ? ` · con menos de 48 h, fuera de las comparaciones: ${recientes.map(f => f.id).join(', ')}` : ''}</div><button class="btn sm" type="button" onclick="accion('medir')">Medir ahora</button></div>`;
   $('#periodo').innerHTML = [['7','7 días'],['14','14 días'],['30','30 días'],['todo','Todo']].map(([k, t]) => `<button class="chip" type="button" aria-pressed="${UI.periodo === k}" onclick="UI.periodo='${k}';pintarDatos()">${t}<span class="c">${k === 'todo' ? T.length : T.filter(f => f.fecha && Date.now() - f.fecha < +k * 864e5).length}</span></button>`).join('');
   const medV = median(F.map(f => f.vistas)), seg = seguidores(), medAll = median(T.map(f => f.vistas));
   $('#kpis-est').innerHTML = [
@@ -850,14 +856,14 @@ function insights(){
     texto: `El mejor (${top[0].id}) hace ${fmt1(mx / medV)}× la mediana (${fmtN(medV)}). Instagram reparte cada reel a un público parecido y no lo empuja más allá. Lo que suele romper ese techo son los compartidos (el reel sale de tus seguidores) y la retención de los primeros segundos.`,
     ev: `${F.length} reels con datos · compartidos por 1.000 vistas: mediana ${fmt1(medC)}`, ids: [top[0].id] });
   else out.push({ tipo: 'funciona', peso: 9, tag: 'Alcance', titulo: `${top[0].id} rompió el techo: ${fmtN(mx)} vistas`, texto: `Hace ${fmt1(mx / medV)}× la mediana. Su gancho: «${top[0].gancho}». Repite la estructura.`, ev: top[0].titulo, ids: [top[0].id] });
-  const rRV = pearson(F.map(f => f.ret), F.map(f => f.vistas));
+  const rRV = spearman(F.map(f => f.ret), F.map(f => f.vistas));
   if (rRV != null) { const altos = F.filter(f => f.ret >= medR), bajos = F.filter(f => f.ret < medR);
     out.push({ tipo: rRV > .3 ? 'funciona' : 'dato', peso: rRV > .3 ? 8 : 3, tag: 'Retención', titulo: rRV > .3 ? 'La retención decide el alcance' : 'La retención no explica sola el alcance',
       texto: rRV > .3 ? `Los reels que se ven más de un ${pct(medR)} de media tienen una mediana de ${fmtN(median(altos.map(f => f.vistas)))} vistas; los que no, ${fmtN(median(bajos.map(f => f.vistas)))}. Cada segundo que ganes en el gancho se traduce en alcance: ve al grano en la primera frase y enseña el número antes de explicarlo.`
-        : 'Correlación débil entre retención y vistas: hay reels con buena retención y poca distribución (fallos de reparto inicial).', ev: `r = ${rRV.toFixed(2)} · ${F.length} reels` }) }
-  const rDR = pearson(F.map(f => f.dur), F.map(f => f.ret)), gd = grupos(F, 'durG').filter(g => g.k >= 2).sort((a, b) => b.r - a.r);
+        : 'Correlación débil entre retención y vistas: hay reels con buena retención y poca distribución (fallos de reparto inicial).', ev: `correlación por rangos ${rRV.toFixed(2)} · ${F.length} reels` }) }
+  const rDR = spearman(F.map(f => f.dur), F.map(f => f.ret)), gd = grupos(F, 'durG').filter(g => g.k >= 2).sort((a, b) => b.r - a.r);
   if (rDR != null && gd.length >= 2 && Math.abs(rDR) > .2 && gd[0].r - gd.at(-1).r >= .04) out.push({ tipo: 'accion', peso: 7, tag: 'Duración', titulo: `La duración con más retención: ${gd[0].n}`,
-    texto: `${rDR < 0 ? 'Cuanto más largo el reel, menos porcentaje se ve.' : 'Los reels largos no pierden retención.'} ${gd.map(g => `${g.n}: ${pct(g.r)} (${g.k})`).join(' · ')}.`, ev: `r = ${rDR.toFixed(2)} entre duración y retención` });
+    texto: `${rDR < 0 ? 'Cuanto más largo el reel, menos porcentaje se ve.' : 'Los reels largos no pierden retención.'} ${gd.map(g => `${g.n}: ${pct(g.r)} (${g.k})`).join(' · ')}.`, ev: `correlación por rangos ${rDR.toFixed(2)} entre duración y retención` });
   const NOM = { tema: 'Tema', tipo: 'Gancho', formato: 'Formato', franja: 'Hora', dia: 'Día', ritmo: 'Ritmo' };
   for (const k of Object.keys(NOM)) {
     const gs = grupos(F, k).filter(g => g.k >= 2); if (gs.length < 2) continue;
@@ -886,6 +892,8 @@ function insights(){
       texto: `Mediana de los 4 últimos con datos: ${fmtN(median(a.map(f => f.vistas)))} vistas; de los 4 anteriores: ${fmtN(median(b.map(f => f.vistas)))}.`, ev: 'Compara bloques de 4 reels para no reaccionar a uno solo', ids: ids(a) }) }
   const seg = seguidores(), pubs7 = FILAS.filter(f => f.fecha && Date.now() - f.fecha < 7 * 864e5).length;
   if (seg?.d7 != null) out.push({ tipo: 'dato', peso: 5, tag: 'Seguidores', titulo: `${seg.d7 >= 0 ? '+' : ''}${fmtN(seg.d7)} seguidores en 7 días`, texto: pubs7 ? `Con ${pubs7} reels publicados esa semana: ${fmt1(seg.d7 / pubs7)} seguidores por reel.` : 'Sin reels publicados esa semana.', ev: `Total: ${fmtN(seg.n)}` });
+  else if ((MET?.cuenta?.nuevos_dia || []).length) { const nd = MET.cuenta.nuevos_dia, s = nd.reduce((a, d) => a + (d.n || 0), 0);
+    out.push({ tipo: 'dato', peso: 5, tag: 'Seguidores', titulo: `+${fmtN(s)} seguidores en ${nd.length} ${nd.length === 1 ? 'día' : 'días'}`, texto: `Según Instagram (seguidores nuevos por día). Total: ${fmtN(seg?.n)}. En una semana de mediciones verás cuántos trae cada reel.`, ev: nd.map(d => `${d.d.slice(8)}/${d.d.slice(5, 7)}: +${d.n}`).join(' · ') }) }
   else out.push({ tipo: 'dato', peso: 1, tag: 'Seguidores', titulo: 'Seguidores: aún sin serie', texto: 'La API de este token no da seguidores por reel. El panel guarda el total cada mañana; en una semana verás cuántos trae cada reel.', ev: '' });
   return out.sort((a, b) => b.peso - a.peso);
 }
