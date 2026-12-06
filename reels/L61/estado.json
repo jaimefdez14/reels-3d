@@ -1,0 +1,20 @@
+{
+ "id": "L61",
+ "estado": "publicado",
+ "version": 1,
+ "ig": {
+  "permalink": "https://www.instagram.com/reel/DgVVliQOfvf/",
+  "media_id": "18157951435527868",
+  "franja": "2026-11-29 17:12",
+  "fecha": "2026-11-29 17:12:31"
+ },
+ "historial": [
+  {
+   "fecha": "2026-12-06T00:00+01:00",
+   "de": "guion",
+   "a": "publicado",
+   "quien": "importado",
+   "nota": "traído a main desde la rama de la sesión que lo produjo"
+  }
+ ]
+}

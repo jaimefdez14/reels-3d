@@ -1,0 +1,64 @@
+{
+ "id": "L84",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La regla de las dos pizzas",
+ "tema": "Trabajo",
+ "idea": "L84, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Cada reunión tiene doce personas y al final no se decide nada.",
+ "lines": [
+  {
+   "show": "Si un equipo no se alimenta con dos pizzas, / *es demasiado grande.*",
+   "pause": 0.45,
+   "bocadillo": "¿Invitamos a alguien más?"
+  },
+  {
+   "show": "Se llama regla de las dos pizzas / *y la impuso Jeff Bezos en Amazon.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Con más gente / *hay más reuniones y menos trabajo.* / *Tres reglas para aplicarla.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *equipos de cinco a ocho personas.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si crece, / *se parte en dos.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *cada equipo, un responsable.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Uno que decide / *cuando los demás no se ponen de acuerdo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *a la reunión, solo los imprescindibles.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si alguien no va a decir nada, / *mándale el resumen.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Sumar gente / *no siempre suma trabajo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que convoca reuniones de doce personas.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Si un equipo no se alimenta con dos pizzas, es demasiado grande. Se llama regla de las dos pizzas y la impuso Jeff Bezos en Amazon. Tres reglas para aplicarla.\n\n#trabajo #equipo #liderazgo #productividad",
+ "puntuacion": {
+  "nota_juez": 5,
+  "elegido": false,
+  "fecha": "04-12-2026"
+ }
+}

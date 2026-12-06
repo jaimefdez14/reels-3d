@@ -1,4 +1,4 @@
-# Panel de reels (se regenera solo; 2026-12-05T23:16+01:00)
+# Panel de reels (se regenera solo; 2026-12-06T08:35+01:00)
 
 | Reel | Título | Estado | Versión | Issue | Publicación |
 |---|---|---|---|---|---|
@@ -13,10 +13,6 @@
 | L20 | Cuatro formas de conseguir tus primeros clientes | guion | v0 |  |  |
 | L21 | Tres reglas para leer quince libros al año | guion | v0 |  |  |
 | L22 | Tres preguntas para decidir de una vez | guion | v0 |  |  |
-| L43 | Los gastos hormiga | guion | v0 |  |  |
-| L44 | La pérdida de poder adquisitivo | guion | v0 |  |  |
-| L45 | El fondo de emergencia | guion | v0 |  |  |
-| L47 | El método de la avalancha | guion | v0 |  |  |
 | L9 | Tres cosas antes de gastar la paga extra | guion | v0 |  |  |
 | L1 | Cuatro reglas para que tu sueldo dure todo el mes | publicado | v0 |  | 2026-11-10 19:51 https://www.instagram.com/reel/DfksplFkqC9/ |
 | L14 | Cuatro cambios para tu primera media hora del día | publicado | v0 |  | 2026-11-12 19:52 https://www.instagram.com/reel/Dfp2V7nIedO/ |
@@ -44,9 +40,73 @@
 | L40 | La regla del 4 % | publicado | v0 |  | 2026-11-26 09:36 https://www.instagram.com/reel/DgMzAIuhczu/ |
 | L41 | El principio de Peter | publicado | v0 |  | 2026-11-26 18:51 https://www.instagram.com/reel/DgNygO0z9Ws/ |
 | L42 | La mejora continua | publicado | v0 |  | 2026-11-27 12:19 https://www.instagram.com/reel/DgPqglbqqQg/ |
-| L46 | El efecto de dotación | publicado | v0 |  | 2026-12-05 15:48 https://www.instagram.com/reel/Dgkot-lzTRV/ |
-| L48 | La ley de Parkinson | publicado | v0 |  | 2026-11-28 12:17 https://www.instagram.com/reel/DgSO_QmgEk3/ |
+| L46 | El efecto de dotación | publicado | v1 |  | 2026-12-05 15:48 https://www.instagram.com/reel/Dgkot-lzTRV/ |
+| L48 | La ley de Parkinson | publicado | v1 |  | 2026-11-28 12:17 https://www.instagram.com/reel/DgSO_QmgEk3/ |
+| L49 | El efecto Dunning-Kruger | publicado | v1 |  | 2026-11-30 18:38 https://www.instagram.com/reel/DgYEL6JpCnX/ |
 | L5 | Cuatro reglas para cobrar más si trabajas por tu cuenta | publicado | v1 | #4 | 2026-11-12 09:56 https://www.instagram.com/reel/DfoyNbEDmN9/ |
+| L52 | El efecto Ringelmann | publicado | v1 |  | 2026-12-02 08:32 https://www.instagram.com/reel/DgcIeHmPQq3/ |
+| L53 | La ley de Brooks | publicado | v1 |  | 2026-12-01 08:57 https://www.instagram.com/reel/DgZmkt9NqXC/ |
+| L54 | La ley de Goodhart | publicado | v1 |  | 2026-12-03 19:31 https://www.instagram.com/reel/Dgf4p54y1Es/ |
+| L55 | El efecto Pigmalión | publicado | v1 |  | 2026-11-29 10:31 https://www.instagram.com/reel/DgUnu_-ha-p/ |
+| L56 | El efecto espectador | publicado | v1 |  | 2026-12-01 17:22 https://www.instagram.com/reel/DgagUu4BveE/ |
+| L57 | La navaja de Hanlon | publicado | v1 |  | 2026-11-30 08:42 https://www.instagram.com/reel/DgW_9Dfij2j/ |
+| L58 | El residuo de atención | publicado | v1 |  | 2026-12-03 14:17 https://www.instagram.com/reel/DgfUsf_hgsC/ |
+| L61 | Los rendimientos decrecientes | publicado | v1 |  | 2026-11-29 17:12 https://www.instagram.com/reel/DgVVliQOfvf/ |
+| L62 | Los cinco porqués | publicado | v1 |  | 2026-12-04 11:30 https://www.instagram.com/reel/DghmdUzP-Sw/ |
+| L80 | La manzana podrida | publicado | v1 |  | 2026-12-05 09:32 https://www.instagram.com/reel/Dgj9oQ0BzUq/ |
+| L100 | La ilusión monetaria | pausado | v1 |  |  |
+| L101 | La primera oferta | pausado | v1 |  |  |
+| L102 | La primera impresión | pausado | v1 |  |  |
+| L103 | La navaja de Ockham | pausado | v1 |  |  |
+| L104 | La ley de Murphy | pausado | v1 |  |  |
+| L105 | El efecto Mateo | pausado | v1 |  |  |
+| L106 | El sesgo de confirmación | pausado | v1 |  |  |
+| L107 | La holgazanería social | pausado | v1 |  |  |
+| L108 | El sesgo del statu quo | pausado | v1 |  |  |
+| L43 | Los gastos hormiga | pausado | v1 |  |  |
+| L44 | La pérdida de poder adquisitivo | pausado | v1 |  |  |
+| L45 | El fondo de emergencia | pausado | v1 |  |  |
+| L47 | El método de la avalancha | pausado | v1 |  |  |
+| L50 | El síndrome del impostor | pausado | v1 |  |  |
+| L51 | La ley de la trivialidad | pausado | v1 |  |  |
+| L59 | El método Ivy Lee | pausado | v1 |  |  |
+| L60 | La ley de Price | pausado | v1 |  |  |
+| L63 | La regla de los dos minutos | pausado | v1 |  |  |
+| L64 | Los 66 días de un hábito | pausado | v1 |  |  |
+| L65 | La curva del olvido | pausado | v1 |  |  |
+| L66 | El efecto Hawthorne | pausado | v1 |  |  |
+| L67 | El efecto foco | pausado | v1 |  |  |
+| L68 | El sesgo del superviviente | pausado | v1 |  |  |
+| L69 | El efecto Benjamin Franklin | pausado | v1 |  |  |
+| L70 | La fatiga de decisión | pausado | v1 |  |  |
+| L71 | El efecto halo | pausado | v1 |  |  |
+| L72 | El dolor de pagar | pausado | v1 |  |  |
+| L73 | La contabilidad mental | pausado | v1 |  |  |
+| L74 | El efecto señuelo | pausado | v1 |  |  |
+| L75 | El efecto del dígito izquierdo | pausado | v1 |  |  |
+| L76 | El coste por uso | pausado | v1 |  |  |
+| L77 | La hipoteca y el sistema francés | pausado | v1 |  |  |
+| L78 | El coste laboral | pausado | v1 |  |  |
+| L79 | El efecto Golem | pausado | v1 |  |  |
+| L81 | El Proyecto Aristóteles | pausado | v1 |  |  |
+| L82 | La paradoja de Abilene | pausado | v1 |  |  |
+| L83 | El experimento de Asch | pausado | v1 |  |  |
+| L84 | La regla de las dos pizzas | pausado | v1 |  |  |
+| L85 | El número de Dunbar | pausado | v1 |  |  |
+| L86 | La maldición del conocimiento | pausado | v1 |  |  |
+| L87 | El efecto cobra | pausado | v1 |  |  |
+| L88 | La ley de Yerkes-Dodson | pausado | v1 |  |  |
+| L89 | El experimento de Milgram | pausado | v1 |  |  |
+| L90 | Las puertas de un sentido | pausado | v1 |  |  |
+| L91 | La ley de Hofstadter | pausado | v1 |  |  |
+| L92 | El efecto de mera exposición | pausado | v1 |  |  |
+| L93 | El falso consenso | pausado | v1 |  |  |
+| L94 | El pensamiento de grupo | pausado | v1 |  |  |
+| L95 | El efecto IKEA | pausado | v1 |  |  |
+| L96 | Las ventanas rotas | pausado | v1 |  |  |
+| L97 | El efecto Streisand | pausado | v1 |  |  |
+| L98 | El efecto Veblen | pausado | v1 |  |  |
+| L99 | El experimento de las golosinas | pausado | v1 |  |  |
 | B1 | Boceto: nunca digas «encantado de conocerte» | descartado | v0 |  |  |
 | E1 | Hoja de escenas (demo del motor) | descartado | v0 |  |  |
 | I1 | Nunca abras con «¿en qué puedo ayudarte?» | descartado | v0 |  |  |

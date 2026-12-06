@@ -1,0 +1,64 @@
+{
+ "id": "L99",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El experimento de las golosinas",
+ "tema": "Hábitos",
+ "idea": "L99, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Sabes lo que te conviene a largo plazo pero eliges lo de ahora.",
+ "lines": [
+  {
+   "show": "Un niño que esperaba quince minutos / *se llevaba el doble de golosinas.*",
+   "pause": 0.45,
+   "bocadillo": "Me lo como ya."
+  },
+  {
+   "show": "Fue un experimento de Stanford de 1972. / *A cada niño le daban a elegir:* / *una golosina ya o dos si esperaba.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Los que esperaban no tenían más fuerza de voluntad: / *tenían trucos.* / *Tres para ti.*",
+   "pause": 0.3
+  },
+  {
+   "show": "El primero: // *quítalo de la vista.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Los niños que se tapaban los ojos / *aguantaban más.*",
+   "pause": 0.3
+  },
+  {
+   "show": "El segundo: // *haz otra cosa mientras esperas.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Los que cantaban o jugaban / *esperaban más tiempo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "El tercero: // *decide antes de tener la tentación delante.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "La decisión se toma en casa, / *no delante del escaparate.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Esperar no es aguantar: / *es saber distraerse.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese amigo / *que lo quiere todo para ya.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Un niño que esperaba quince minutos se llevaba el doble de golosinas. Fue un experimento de Stanford de 1972. Los que esperaban tenían trucos: tres para ti.\n\n#habitos #disciplina #psicologia #crecimientopersonal",
+ "puntuacion": {
+  "nota_juez": 4,
+  "elegido": false,
+  "fecha": "04-12-2026"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "id": "L105",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El efecto Mateo",
+ "tema": "Trabajo",
+ "idea": "L105, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Al compañero que ya destaca le dan todos los proyectos buenos y a ti ninguno.",
+ "lines": [
+  {
+   "show": "Al que ya destaca / *le llegan cada vez más oportunidades.*",
+   "pause": 0.45,
+   "bocadillo": "Otra vez él."
+  },
+  {
+   "show": "Se llama efecto Mateo. / *Lo describió un sociólogo en 1968:* / *el reconocimiento va al que ya es conocido.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Una pequeña ventaja al principio / *se hace enorme con los años.* / *Tres reglas para que esa ventaja juegue a tu favor.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *busca una victoria pequeña y visible.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Un proyecto corto / *que se pueda enseñar.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *que se sepa.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Cuéntalo a quien decide. / *Lo que no se cuenta no existe.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *encadena la siguiente.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Una victoria pide otra. / *Dos seguidas ya te dan fama.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Las oportunidades / *van a quien ya tiene alguna.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que siempre se queda con lo que nadie quiere.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Al que ya destaca le llegan cada vez más oportunidades. Se llama efecto Mateo. Tres reglas para entrar en esa rueda.\n\n#trabajo #carrera #crecimientopersonal #liderazgo",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": [
+    {
+     "antes": "Una victoria pide otra. / *Dos seguidas ya son una fama.*",
+     "despues": "Una victoria pide otra. / *Dos seguidas ya te dan fama.*"
+    }
+   ]
+  }
+ ],
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 8,
+   "cambios": [
+    {
+     "antes": "*Tres reglas para entrar en esa rueda.*",
+     "despues": "*Tres reglas para que esa ventaja juegue a tu favor.*"
+    }
+   ]
+  }
+ ],
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": []
+ },
+ "puntuacion": {
+  "nota_juez": 7,
+  "elegido": true,
+  "fecha": "04-12-2026"
+ }
+}

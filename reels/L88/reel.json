@@ -1,0 +1,106 @@
+{
+ "id": "L88",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La ley de Yerkes-Dodson",
+ "tema": "Trabajo",
+ "idea": "L88, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Con un poco de prisa rindes más, pero cuando la presión es enorme te bloqueas.",
+ "lines": [
+  {
+   "show": "Un poco de presión te hace rendir más. / *Demasiada, te bloquea.*",
+   "pause": 0.45,
+   "bocadillo": "Lo necesito ya."
+  },
+  {
+   "show": "Se llama ley de Yerkes-Dodson. / *Dos psicólogos lo vieron en 1908 con ratones:* / *con algo de presión aprendían mejor;* / *con demasiada, peor.*",
+   "pause": 0.3
+  },
+  {
+   "show": "El rendimiento sube con la presión, / *hasta que esta pasa de cierto punto* / *y entonces se hunde.* / *Tres reglas para quedarte en el punto justo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *plazos con un poco de margen.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Ni sin fecha / *ni para ayer.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *lo difícil, con calma.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "La prisa ayuda en lo rutinario. / *En lo difícil, estorba.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *si te bloqueas, divide.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Una tarea enorme agobia. / *Diez pequeñas, no.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Más presión / *no siempre es más rendimiento.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese jefe / *que todo lo quiere para ayer.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Un poco de presión te hace rendir más. Demasiada, te bloquea. Se llama ley de Yerkes-Dodson y se vio por primera vez en 1908, con ratones. Tres reglas para quedarte en el punto justo.\n\n#trabajo #productividad #psicologia #estres",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": [
+    {
+     "antes": "*por los dos psicólogos* / *que lo midieron en 1908.*",
+     "despues": "*por los dos psicólogos* / *que la formularon en 1908.*"
+    },
+    {
+     "antes": "El rendimiento sube con la presión, / *hasta que pasa de un punto y se hunde.*",
+     "despues": "El rendimiento sube con la presión, / *hasta que esta pasa de cierto punto* / *y entonces se hunde.*"
+    }
+   ]
+  }
+ ],
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 8,
+   "cambios": [
+    {
+     "antes": "*Tres reglas para quedarte en ese punto.*",
+     "despues": "*Tres reglas para quedarte en el punto justo.*"
+    }
+   ]
+  }
+ ],
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": [
+   {
+    "antes": "Se llama ley de Yerkes-Dodson, / *por los dos psicólogos* / *que la formularon en 1908.*",
+    "despues": "Se llama ley de Yerkes-Dodson. / *Dos psicólogos lo vieron en 1908 con ratones:* / *con algo de presión aprendían mejor;* / *con demasiada, peor.*"
+   },
+   {
+    "antes": "Se llama ley de Yerkes-Dodson y se midió en 1908.",
+    "despues": "Se llama ley de Yerkes-Dodson y se vio por primera vez en 1908, con ratones."
+   }
+  ]
+ },
+ "puntuacion": {
+  "nota_juez": 7,
+  "elegido": true,
+  "fecha": "04-12-2026"
+ }
+}

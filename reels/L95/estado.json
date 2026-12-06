@@ -1,0 +1,15 @@
+{
+ "id": "L95",
+ "estado": "pausado",
+ "version": 1,
+ "nota": "elegido el 04-12; voz de ElevenLabs hecha (tomas en la repo, no se vuelven a pagar); falta la versión final",
+ "historial": [
+  {
+   "fecha": "2026-12-06T00:00+01:00",
+   "de": "guion",
+   "a": "pausado",
+   "quien": "importado",
+   "nota": "traído a main desde la rama de la sesión que lo produjo"
+  }
+ ]
+}

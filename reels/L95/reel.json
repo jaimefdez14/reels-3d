@@ -1,0 +1,93 @@
+{
+ "id": "L95",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El efecto IKEA",
+ "tema": "Trabajo",
+ "idea": "L95, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Defiendes tu proyecto aunque ves que no funciona, porque es tuyo.",
+ "lines": [
+  {
+   "show": "Valoras más lo que has hecho tú, / *aunque esté peor hecho.*",
+   "pause": 0.45,
+   "bocadillo": "Lo he hecho yo."
+  },
+  {
+   "show": "Se llama efecto IKEA. / *En un experimento publicado en 2012,* / *la gente pagaba más por una caja que había montado ella* / *que por la misma ya montada.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres reglas para usarlo a tu favor.",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *deja que tu equipo construya.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Lo que ayudan a diseñar, / *lo defienden.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *desconfía de tu propio proyecto.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Pídele a alguien de fuera / *que lo juzgue sin cariño.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *ponle una fecha para revisarlo.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si no da resultados en esa fecha, / *se cambia, aunque sea tuyo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Que te haya costado / *no lo hace mejor.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que defiende su idea aunque no funcione.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Valoras más lo que has hecho tú, aunque esté peor hecho. Se llama efecto IKEA. Tres reglas para usarlo a tu favor.\n\n#psicologia #trabajo #equipo #liderazgo",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": []
+  }
+ ],
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 8,
+   "cambios": [
+    {
+     "antes": "*la gente pagaba más por las cajas que había montado ella.*",
+     "despues": "*la gente pagaba más por una caja que había montado ella* / *que por la misma ya montada.*"
+    }
+   ]
+  }
+ ],
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": [
+   {
+    "antes": "*En un experimento de 2011,*",
+    "despues": "*En un experimento publicado en 2012,*"
+   }
+  ]
+ },
+ "puntuacion": {
+  "nota_juez": 6,
+  "elegido": true,
+  "fecha": "04-12-2026"
+ }
+}
