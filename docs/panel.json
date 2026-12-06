@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T08:35+01:00",
+ "generado": "2026-12-06T08:41+01:00",
  "cuenta": "fase.zer0",
  "repo": "jaimefdez14/reels-3d",
  "franjas": [
@@ -4113,7 +4113,7 @@
   {
    "id": "L86",
    "titulo": "La maldición del conocimiento",
-   "estado": "pausado",
+   "estado": "publicado",
    "version": 1,
    "issue": null,
    "previa": null,
@@ -4144,15 +4144,27 @@
      "a": "pausado",
      "quien": "importado",
      "nota": "traído a main desde la rama de la sesión que lo produjo"
+    },
+    {
+     "fecha": "2026-12-06T08:41+01:00",
+     "de": "pausado",
+     "a": "publicado",
+     "quien": "Jaime («publica uno en ig»)",
+     "nota": "https://www.instagram.com/reel/DgmVwzwB1R9/"
     }
    ],
-   "ig": null,
+   "ig": {
+    "permalink": "https://www.instagram.com/reel/DgmVwzwB1R9/",
+    "media_id": "17991154344245331",
+    "franja": "2026-12-06 08:41",
+    "fecha": "2026-12-06T08:41+01:00"
+   },
    "aprobado_en": null,
    "errores": [],
    "duracion": 48.32,
-   "texto_publicado": null,
-   "poster": null,
-   "video_publicado": null
+   "texto_publicado": "Cuanto mejor sabes algo, peor lo explicas. Se llama maldición del conocimiento y se midió en Stanford con canciones tamborileadas. Tres reglas para explicar mejor.\n\n#trabajo #comunicacion #liderazgo #psicologia",
+   "poster": "https://raw.githubusercontent.com/jaimefdez14/reels-3d/main/publicados/poster/L86.jpg",
+   "video_publicado": "https://raw.githubusercontent.com/jaimefdez14/reels-3d/main/publicados/L86.mp4"
   },
   {
    "id": "L87",

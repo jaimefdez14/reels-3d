@@ -1,4 +1,4 @@
-# Panel de reels (se regenera solo; 2026-12-06T08:35+01:00)
+# Panel de reels (se regenera solo; 2026-12-06T08:41+01:00)
 
 | Reel | Título | Estado | Versión | Issue | Publicación |
 |---|---|---|---|---|---|
@@ -54,6 +54,7 @@
 | L61 | Los rendimientos decrecientes | publicado | v1 |  | 2026-11-29 17:12 https://www.instagram.com/reel/DgVVliQOfvf/ |
 | L62 | Los cinco porqués | publicado | v1 |  | 2026-12-04 11:30 https://www.instagram.com/reel/DghmdUzP-Sw/ |
 | L80 | La manzana podrida | publicado | v1 |  | 2026-12-05 09:32 https://www.instagram.com/reel/Dgj9oQ0BzUq/ |
+| L86 | La maldición del conocimiento | publicado | v1 |  | 2026-12-06 08:41 https://www.instagram.com/reel/DgmVwzwB1R9/ |
 | L100 | La ilusión monetaria | pausado | v1 |  |  |
 | L101 | La primera oferta | pausado | v1 |  |  |
 | L102 | La primera impresión | pausado | v1 |  |  |
@@ -93,7 +94,6 @@
 | L83 | El experimento de Asch | pausado | v1 |  |  |
 | L84 | La regla de las dos pizzas | pausado | v1 |  |  |
 | L85 | El número de Dunbar | pausado | v1 |  |  |
-| L86 | La maldición del conocimiento | pausado | v1 |  |  |
 | L87 | El efecto cobra | pausado | v1 |  |  |
 | L88 | La ley de Yerkes-Dodson | pausado | v1 |  |  |
 | L89 | El experimento de Milgram | pausado | v1 |  |  |
