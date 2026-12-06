@@ -1,0 +1,68 @@
+{
+ "id": "L83",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El experimento de Asch",
+ "tema": "Trabajo",
+ "idea": "L83, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "En la reunión todos opinan lo mismo y tú, aunque no estás de acuerdo, acabas diciendo que sí.",
+ "lines": [
+  {
+   "show": "En una reunión acabas diciendo / *lo mismo que los demás,* / *aunque sepas que se equivocan.*",
+   "pause": 0.45,
+   "bocadillo": "Bueno, si lo decís todos…"
+  },
+  {
+   "show": "Lo midió Solomon Asch en 1951 / *con unas simples líneas de distinto largo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres de cada cuatro personas / *dieron al menos una vez* / *la respuesta equivocada del grupo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres reglas para no dejarte llevar.",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *apunta tu opinión antes de entrar.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Lo que ya está escrito / *cuesta mucho más cambiarlo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *busca un aliado.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "En el experimento, con una sola persona que discrepaba, / *casi nadie se dejaba llevar.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *que hable primero el de menos cargo.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si empieza el jefe, / *los demás solo repiten.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Estar todos de acuerdo / *no siempre es tener razón.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que nunca se atreve a llevar la contraria.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "En una reunión acabas diciendo lo mismo que los demás, aunque sepas que se equivocan. Lo midió Solomon Asch en 1951 con unas simples líneas. Tres reglas para no dejarte llevar.\n\n#trabajo #reuniones #psicologia #liderazgo",
+ "puntuacion": {
+  "nota_juez": 7,
+  "elegido": false,
+  "fecha": "04-12-2026"
+ }
+}

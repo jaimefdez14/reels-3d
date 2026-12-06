@@ -1,0 +1,101 @@
+{
+ "id": "L81",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El Proyecto Aristóteles",
+ "tema": "Trabajo",
+ "idea": "L81, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "En tu equipo nadie dice que se ha equivocado hasta que es demasiado tarde.",
+ "lines": [
+  {
+   "show": "Google estudió 180 equipos / *y lo que más importaba no era el talento.*",
+   "pause": 0.45,
+   "bocadillo": "Mejor no digo nada."
+  },
+  {
+   "show": "Era la seguridad psicológica: / *poder equivocarte* / *sin miedo a quedar mal.*",
+   "pause": 0.3
+  },
+  {
+   "show": "El estudio se llamó Proyecto Aristóteles. / *Tres reglas para tenerla en tu equipo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *el jefe es el primero* / *en reconocer sus errores.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si el que manda no se equivoca nunca, / *nadie más se atreve.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *nadie interrumpe.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Cada uno termina lo que está diciendo / *antes de que hable el siguiente.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *cierra cada reunión con una pregunta.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "¿Qué se nos está escapando? / *Y espera a que alguien conteste.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Un equipo con miedo / *esconde los problemas hasta que estallan.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese jefe / *al que nadie se atreve a decirle nada.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Google estudió 180 equipos y lo que más importaba no era el talento: era poder equivocarte sin miedo a quedar mal. Lo llamaron Proyecto Aristóteles. Tres reglas para conseguirlo en tu equipo.\n\n#trabajo #equipo #liderazgo #empresa",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": [
+    {
+     "antes": "La primera: // *el jefe reconoce sus errores primero.*",
+     "despues": "La primera: // *el jefe es el primero* / *en reconocer sus errores.*"
+    },
+    {
+     "antes": "Mándaselo a ese jefe / *con el que nadie se atreve a decir nada.*",
+     "despues": "Mándaselo a ese jefe / *al que nadie se atreve a decirle nada.*"
+    }
+   ]
+  }
+ ],
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 8,
+   "cambios": [
+    {
+     "antes": "Lo llamaron Proyecto Aristóteles. / *Tres reglas para conseguirlo en tu equipo.*",
+     "despues": "El estudio se llamó Proyecto Aristóteles. / *Tres reglas para tenerla en tu equipo.*"
+    },
+    {
+     "antes": "La tercera: // *cierra con una pregunta.*",
+     "despues": "La tercera: // *cierra cada reunión con una pregunta.*"
+    }
+   ]
+  }
+ ],
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": []
+ },
+ "puntuacion": {
+  "nota_juez": 8,
+  "elegido": true,
+  "fecha": "04-12-2026"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "L86",
+ "estado": "publicado",
+ "version": 1,
+ "historial": [
+  {
+   "fecha": "2026-12-06T00:00+01:00",
+   "de": "guion",
+   "a": "pausado",
+   "quien": "importado",
+   "nota": "traído a main desde la rama de la sesión que lo produjo"
+  },
+  {
+   "fecha": "2026-12-06T08:41+01:00",
+   "de": "pausado",
+   "a": "publicado",
+   "quien": "Jaime («publica uno en ig»)",
+   "nota": "https://www.instagram.com/reel/DgmVwzwB1R9/"
+  }
+ ],
+ "ig": {
+  "permalink": "https://www.instagram.com/reel/DgmVwzwB1R9/",
+  "media_id": "17991154344245331",
+  "franja": "2026-12-06 08:41",
+  "fecha": "2026-12-06T08:41+01:00"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "id": "L82",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La paradoja de Abilene",
+ "tema": "Trabajo",
+ "idea": "L82, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Todo el equipo acepta un plan que no convence a nadie porque nadie quiere ser el que lo diga.",
+ "lines": [
+  {
+   "show": "Un grupo entero puede acabar haciendo / *algo que no quería ninguno.*",
+   "pause": 0.45,
+   "bocadillo": "Por mí, bien."
+  },
+  {
+   "show": "Se llama paradoja de Abilene. / Una familia de Texas hizo 85 kilómetros con calor hasta Abilene / *porque cada uno creía que los demás querían ir.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La contó un profesor en 1974. / *Tres reglas para evitarla en tu equipo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *pide opiniones antes de dar la tuya.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si el jefe habla primero, / *los demás le dan la razón.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *pregunta qué pasa si no se hace nada.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "A veces la mejor opción / *es no hacer nada.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *vota en secreto.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "En un papel sin nombre, la gente se atreve / *a decir lo que no dice en voz alta.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Que nadie se queje / *no quiere decir que todos estén de acuerdo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que dice que sí a todo en las reuniones.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Un grupo entero puede acabar haciendo algo que no quería ninguno. Se llama paradoja de Abilene y la contó un profesor en 1974. Tres reglas para evitarla en tu equipo.\n\n#trabajo #reuniones #equipo #liderazgo",
+ "corrector": [
+  {
+   "ronda": 1,
+   "nota": "regla 25: un corrector nativo, una vez; solo errores",
+   "cambios": [
+    {
+     "antes": "Un papel en blanco / *se atreve a decir lo que nadie dice en voz alta.*",
+     "despues": "En un papel sin nombre, la gente se atreve / *a decir lo que no dice en voz alta.*"
+    }
+   ]
+  }
+ ],
+ "lector": [
+  {
+   "ronda": 1,
+   "nota_lector": 7,
+   "cambios": [
+    {
+     "antes": "*Una familia de Texas hizo 85 kilómetros con calor* / *y luego resultó que nadie quería ir.*",
+     "despues": "Una familia de Texas hizo 85 kilómetros con calor / *porque cada uno creía que los demás querían ir.*"
+    },
+    {
+     "antes": "La segunda: // *pregunta qué pasa si no lo hacemos.*",
+     "despues": "La segunda: // *pregunta qué pasa si no se hace.*"
+    }
+   ]
+  },
+  {
+   "ronda": 2,
+   "nota_lector": 8,
+   "nota": "lector nuevo; cambios de lo que no se entiende, más el corrector de lo cambiado",
+   "cambios": [
+    {
+     "antes": "Una familia de Texas hizo 85 kilómetros con calor / *porque cada uno creía que los demás querían ir.*",
+     "despues": "Una familia de Texas hizo 85 kilómetros con calor hasta Abilene / *porque cada uno creía que los demás querían ir.*"
+    },
+    {
+     "antes": "*pregunta qué pasa si no se hace.*",
+     "despues": "*pregunta qué pasa si no se hace nada.*"
+    }
+   ]
+  }
+ ],
+ "datos": {
+  "fecha": "04-12-2026",
+  "nota": "nombres, años y cifras comprobados con búsqueda web",
+  "cambios": []
+ },
+ "puntuacion": {
+  "nota_juez": 7,
+  "elegido": true,
+  "fecha": "04-12-2026"
+ }
+}

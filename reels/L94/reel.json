@@ -1,0 +1,64 @@
+{
+ "id": "L94",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El pensamiento de grupo",
+ "tema": "Trabajo",
+ "idea": "L94, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Un equipo de gente muy preparada aprueba un plan que luego sale fatal.",
+ "lines": [
+  {
+   "show": "Un grupo de gente muy lista / *puede tomar una decisión muy tonta.*",
+   "pause": 0.45,
+   "bocadillo": "Si estamos todos de acuerdo…"
+  },
+  {
+   "show": "Se llama pensamiento de grupo. / *Lo estudió un psicólogo en 1972* / *con los asesores de Kennedy.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Querían llevarse bien / *y nadie puso pegas a un plan que fracasó.* / *Tres reglas para evitarlo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *nombra a alguien que lleve la contraria.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Cada reunión, uno distinto. / *Su trabajo es buscar fallos.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *el jefe opina el último.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si habla primero, / *los demás se alinean.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *duerme la decisión.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Una segunda reunión al día siguiente / *saca las dudas que nadie dijo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Llevarse bien / *no es lo mismo que decidir bien.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese jefe / *al que nadie le lleva nunca la contraria.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Un grupo de gente muy lista puede tomar una decisión muy tonta. Se llama pensamiento de grupo. Tres reglas para evitarlo.\n\n#trabajo #liderazgo #decisiones #equipo",
+ "puntuacion": {
+  "nota_juez": 7,
+  "elegido": false,
+  "fecha": "04-12-2026"
+ }
+}

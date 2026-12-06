@@ -1,0 +1,64 @@
+{
+ "id": "L100",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La ilusión monetaria",
+ "tema": "Dinero",
+ "idea": "L100, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
+ "situacion": "Te suben el sueldo un 2 % y lo celebras, pero con lo que suben los precios cobras menos.",
+ "lines": [
+  {
+   "show": "Una subida del 2 % / *con los precios subiendo un 3 %* / *es una bajada de sueldo.*",
+   "pause": 0.45,
+   "bocadillo": "¡Me han subido el sueldo!"
+  },
+  {
+   "show": "Se llama ilusión monetaria. / *La describió el economista Irving Fisher en 1928:* / *miramos la cifra, no lo que compra.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres reglas para tu próxima subida.",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *compárala con los precios.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si sube menos que la vida, / *pierdes aunque la cifra crezca.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *negocia en lo que puedes comprar.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Para mantener lo que cobras, / *la subida tiene que ganar a los precios.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *mira tu nómina de hace tres años.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Compara lo que podías pagar entonces / *con lo que puedes pagar ahora.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Cobrar más / *no siempre es ganar más.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese amigo / *que acaba de celebrar una subida del 2 %.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Una subida del 2 % con los precios subiendo un 3 % es una bajada de sueldo. Se llama ilusión monetaria. Tres reglas para tu próxima subida.\n\nEs un ejemplo orientativo, no asesoramiento financiero.\n\n#sueldo #finanzaspersonales #trabajo #nomina",
+ "puntuacion": {
+  "nota_juez": 3,
+  "elegido": false,
+  "fecha": "04-12-2026"
+ }
+}

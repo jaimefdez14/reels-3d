@@ -1,0 +1,20 @@
+{
+ "id": "L48",
+ "estado": "publicado",
+ "version": 1,
+ "ig": {
+  "permalink": "https://www.instagram.com/reel/DgSO_QmgEk3/",
+  "media_id": "18081959003755213",
+  "franja": "2026-11-28 12:17",
+  "fecha": "2026-11-28 12:17:13"
+ },
+ "historial": [
+  {
+   "fecha": "2026-12-06T00:00+01:00",
+   "de": "guion",
+   "a": "publicado",
+   "quien": "importado",
+   "nota": "traído a main desde la rama de la sesión que lo produjo"
+  }
+ ]
+}
