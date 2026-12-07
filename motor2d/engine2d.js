@@ -404,6 +404,25 @@ const TIPOS = {
   // cajas de planes (S, M, L) con la elegida iluminada
   planes(c, o, t) { const L = o.items || ['BÁSICO', 'MEDIO', 'GRANDE'], sel = kf(o.sel, t, -1);
     L.forEach((s, i) => { const sz = 120 + i * 50, x = (i - 1) * 230; const k = clamp(1 - Math.abs(sel - i)); c.fillStyle = mix('#151a17', '#2a2510', k); lineaObj(c, 5, mix('#56605a', '#e6ce46', k)); c.beginPath(); c.roundRect(x - sz / 2, -sz, sz, sz, 14); c.fill(); c.stroke(); c.beginPath(); c.moveTo(x - sz / 2, -sz * 0.72); c.lineTo(x + sz / 2, -sz * 0.72); c.stroke(); texto(c, s, x, 40, 24, mix('#8d9692', '#e6ce46', k), 700, 'center', false, 'middle', 3); }); },
+  // cubo de palomitas (L74): w ancho arriba, h alto; on 0..1 gris→amarillo; lleno 0..1 palomitas que asoman;
+  // marca 0..1 visto que se dibuja encima; rojo 0..1 borde rojo (error); vacio 0..1 apaga las palomitas
+  cubo(c, o, t) {
+    const w = o.w || 200, h = o.h || 260, on = clamp(kf(o.on, t, 1)), ll = clamp(kf(o.lleno, t, 1)), mk2 = clamp(kf(o.marca, t, 0)), rj = clamp(kf(o.rojo, t, 0));
+    const wb = w * 0.76, n = 6;
+    if (ll > 0) { const rr = w * 0.13; c.save();
+      for (let i = 0; i < 11; i++) { const fx = Math.sin(i * 2.3) * 0.5, px = (i / 10 - 0.5) * (w - rr * 1.6) + fx * rr * 0.6, py = -h - rr * 0.2 - (Math.sin(i * 1.7 + 1) * 0.5 + 0.5) * rr * 1.1 - Math.cos((i / 10 - 0.5) * Math.PI) * rr * 0.9;
+        const k = clamp(ll * 11 - i * 0.6); if (k <= 0) continue; c.fillStyle = mix('#6d7270', '#f6efd6', on * 0.8 + 0.2); c.beginPath(); c.arc(px, py + (1 - k) * rr * 2, rr * (0.75 + 0.25 * k), 0, 7); c.fill(); }
+      c.restore(); }
+    c.save(); c.beginPath(); c.moveTo(-w / 2, -h); c.lineTo(w / 2, -h); c.lineTo(wb / 2, 0); c.lineTo(-wb / 2, 0); c.closePath(); c.clip();
+    for (let i = 0; i < n; i++) { const a = -w / 2 + (w / n) * i, b = -wb / 2 + (wb / n) * i, a2 = a + w / n, b2 = b + wb / n;
+      c.fillStyle = i % 2 ? mix('#1b1e1c', '#2a2410', on) : mix('#5d6160', C.am, on); c.beginPath(); c.moveTo(a, -h); c.lineTo(a2, -h); c.lineTo(b2, 0); c.lineTo(b, 0); c.closePath(); c.fill(); }
+    c.restore();
+    lineaObj(c, 5, mix(on > 0.5 ? C.amL : '#56605a', '#e4574f', rj));
+    c.beginPath(); c.moveTo(-w / 2, -h); c.lineTo(w / 2, -h); c.lineTo(wb / 2, 0); c.lineTo(-wb / 2, 0); c.closePath(); c.stroke();
+    c.fillStyle = mix('#3a4540', C.amL, on); c.beginPath(); c.roundRect(-w / 2 - 8, -h - 10, w + 16, 20, 8); c.fill();
+    if (mk2 > 0) { c.fillStyle = 'rgba(0,0,0,0.55)'; c.beginPath(); c.arc(0, -h * 0.48, w * 0.3, 0, 7); c.fill(); check(c, 0, -h * 0.48, w * 0.36, mk2, C.amL, 12); }
+    if (o.rotulo) texto(c, kf(o.rotulo, t, ''), 0, 40, o.rsize || 30, mix('#8d9692', C.amTxt, on), 700, 'center', false, 'middle', 3);
+  },
   // confeti: estallido de papelitos que caen con gravedad y giran (remates); dur, n, fuerza
   confeti(c, o, t) { const k = (t - o.t0), dur = o.dur || 1.8; if (k < 0 || k > dur) return; const n = o.n || 46, F = o.fuerza || 900;
     for (let i = 0; i < n; i++) { const r1 = Math.sin(i * 12.9898 + 1.3) * 43758.5453, r2 = Math.sin(i * 78.233 + 4.1) * 12345.678; const u = r1 - Math.floor(r1), v = r2 - Math.floor(r2);
