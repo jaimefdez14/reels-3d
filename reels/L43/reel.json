@@ -1,115 +1,123 @@
 {
- "id": "L43",
- "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
- "titulo": "Los gastos hormiga",
- "tema": "Dinero",
- "idea": "L43, 27-11-2026: Jaime «genera nuevos guiones». Ganchos con cifra o situación general (docs/METRICAS-2026-11-24.md), herramienta de pasos y cierre a un amigo. Guion en texto, sin escena ni voz.",
- "situacion": "Pagas cada día pequeñas cosas y a fin de mes no sabes en qué se ha ido el dinero.",
- "lines": [
-  {
-   "show": "Un café de tres euros al día no parece nada. / *Son 1.095 euros al año.*",
-   "pause": 0.45,
-   "bocadillo": "Es solo un café."
-  },
-  {
-   "show": "Se llaman gastos hormiga: / *pequeños, diarios y casi invisibles.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Tres pasos para encontrarlos y recortarlos.",
-   "pause": 0.3
-  },
-  {
-   "show": "El primero: // *apunta todo lo que pagues durante un mes.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Café, suscripciones, comisiones, gastos de envío. / *Lo que no se apunta no se ve.*",
-   "pause": 0.3
-  },
-  {
-   "show": "El segundo: // *sepáralo en lo que usas y lo que no.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Lo que te da algo a cambio se queda. / *Lo que pagas por inercia, fuera.*",
-   "pause": 0.3
-  },
-  {
-   "show": "El tercero: // *lo que quites, apártalo a otra cuenta / el día que cobras.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Quita esos tres euros / *y en un año tienes 1.095 euros.*",
-   "pause": 0.3
-  },
-  {
-   "show": "No es cuestión de dejar de disfrutar, / *sino de decidir en qué se te va el dinero.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Mándaselo a ese amigo / *que dice que no sabe en qué se le va el dinero.*",
-   "pause": 0.3
-  }
- ],
- "corrector": [
-  {
-   "ronda": 1,
-   "nota": "regla 25: solo errores (calco, referente que falla, palabra que aquí no se usa); los cambios de gusto no se aplican",
-   "cambios": [
+  "id": "L43",
+  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+  "titulo": "Los gastos hormiga",
+  "tema": "Dinero",
+  "idea": "L43, 27-11-2026: Jaime «genera nuevos guiones». Ganchos con cifra o situación general (docs/METRICAS-2026-11-24.md), herramienta de pasos y cierre a un amigo. Guion en texto, sin escena ni voz.",
+  "situacion": "Pagas cada día pequeñas cosas y a fin de mes no sabes en qué se ha ido el dinero.",
+  "lines": [
     {
-     "linea": 4,
-     "antes": "Café, propinas, suscripciones, envíos. / *Lo que no se apunta no se ve.*",
-     "despues": "Café, suscripciones, comisiones, gastos de envío. / *Lo que no se apunta no se ve.*"
+      "show": "Un café de tres euros al día no parece nada. / *Al año son 1.095 euros.*",
+      "pause": 0.45,
+      "bocadillo": "Es solo un café."
     },
     {
-     "linea": 8,
-     "antes": "Si quitas tres euros al día, / *son 1.095 euros al año para ti.*",
-     "despues": "Si quitas tres euros al día, / *te quedan 1.095 euros al año.*"
+      "show": "Y no es solo el café: / la suscripción que no usas, los gastos de envío, / *el bollo de la máquina.*",
+      "pause": 0.3
     },
     {
-     "linea": 9,
-     "antes": "No se trata de dejar de disfrutar: / *se trata de elegir en qué se va el dinero.*",
-     "despues": "No es cuestión de dejar de disfrutar, / *sino de decidir en qué se te va el dinero.*"
+      "show": "Se llaman gastos hormiga: / *pequeños, diarios y casi invisibles.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Tres pasos para encontrarlos.",
+      "pause": 0.3
+    },
+    {
+      "show": "El primero: // *apunta todo lo que pagues durante un mes.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Todo, / *hasta el euro del aparcamiento.* / *Lo que no se apunta no se ve.*",
+      "pause": 0.3
+    },
+    {
+      "show": "El segundo: // *marca lo que de verdad disfrutas.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "El café con tu compañera, quizá sí. / *La suscripción de hace dos años, no.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Lo que pagas por costumbre, / *fuera.*",
+      "pause": 0.3
+    },
+    {
+      "show": "El tercero: // *lo que dejes de gastar,* / *apártalo el día que cobras.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Si no, / *se lo come otro gasto hormiga.*",
+      "pause": 0.3
+    },
+    {
+      "show": "No se trata de dejar el café. / *Se trata de que el café sea el único gasto hormiga.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Mándaselo a ese amigo / *que no sabe en qué se le va el dinero.*",
+      "pause": 0.3
     }
-   ]
-  }
- ],
- "lector": [
-  {
-   "ronda": 1,
-   "nota": "7/10; cambios por frases que no se entendían oyéndolas o no cuadraban; pasan por un corrector nuevo (regla 18)",
-   "cambios": [
-    {
-     "linea": 0,
-     "antes": "Tres euros al día no parecen nada. / *Son 1.095 euros al año.*",
-     "despues": "Un café de tres euros al día no parece nada. / *Son 1.095 euros al año.*"
-    },
-    {
-     "linea": 2,
-     "antes": "Tres pasos para encontrarlos.",
-     "despues": "Tres pasos para encontrarlos y recortarlos."
-    },
-    {
-     "linea": 6,
-     "antes": "Lo que usas de verdad se queda. / *Lo que pagas por inercia, fuera.*",
-     "despues": "Lo que te da algo a cambio se queda. / *Lo que pagas por inercia, fuera.*"
-    },
-    {
-     "linea": 7,
-     "antes": "El tercero: // *lo que quites, ahórralo el día que cobras.*",
-     "despues": "El tercero: // *lo que quites, apártalo a otra cuenta / el día que cobras.*"
-    },
-    {
-     "linea": 8,
-     "antes": "Si quitas tres euros al día, / *te quedan 1.095 euros al año.*",
-     "despues": "Quita esos tres euros / *y en un año tienes 1.095 euros.*"
-    }
-   ]
-  }
- ],
- "texto_publicacion": "Un café de tres euros al día no parece nada. Son 1.095 euros al año. Se llaman gastos hormiga, y hay tres pasos para encontrarlos y recortarlos.\n\n#finanzaspersonales #ahorro #dinero #presupuesto"
+  ],
+  "texto_publicacion": "Un café de tres euros al día no parece nada. Al año son 1.095 euros. Se llaman gastos hormiga, y hay tres pasos para encontrarlos.\n\n#finanzaspersonales #ahorro #dinero #presupuesto",
+  "version_anterior": {
+    "fecha": "07-12-2026",
+    "lines": [
+      {
+        "show": "Un café de tres euros al día no parece nada. / *Son 1.095 euros al año.*",
+        "pause": 0.45,
+        "bocadillo": "Es solo un café."
+      },
+      {
+        "show": "Se llaman gastos hormiga: / *pequeños, diarios y casi invisibles.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Tres pasos para encontrarlos y recortarlos.",
+        "pause": 0.3
+      },
+      {
+        "show": "El primero: // *apunta todo lo que pagues durante un mes.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Café, suscripciones, comisiones, gastos de envío. / *Lo que no se apunta no se ve.*",
+        "pause": 0.3
+      },
+      {
+        "show": "El segundo: // *sepáralo en lo que usas y lo que no.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Lo que te da algo a cambio se queda. / *Lo que pagas por inercia, fuera.*",
+        "pause": 0.3
+      },
+      {
+        "show": "El tercero: // *lo que quites, apártalo a otra cuenta / el día que cobras.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Quita esos tres euros / *y en un año tienes 1.095 euros.*",
+        "pause": 0.3
+      },
+      {
+        "show": "No es cuestión de dejar de disfrutar, / *sino de decidir en qué se te va el dinero.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Mándaselo a ese amigo / *que dice que no sabe en qué se le va el dinero.*",
+        "pause": 0.3
+      }
+    ],
+    "texto_publicacion": "Un café de tres euros al día no parece nada. Son 1.095 euros al año. Se llaman gastos hormiga, y hay tres pasos para encontrarlos y recortarlos.\n\n#finanzaspersonales #ahorro #dinero #presupuesto"
+  },
+  "reescritura": "07-12-2026, Jaime: «muy mal redactados a nivel guión, storytelling». Vuelta al estilo de L1-L19: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+  "revision_07_12": "Un corrector nativo y un lector en frío por guion (07-12-2026); aplicados solo errores de comprensión, concordancia o lógica."
 }

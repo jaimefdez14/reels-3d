@@ -1,110 +1,131 @@
 {
- "id": "L48",
- "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
- "titulo": "La ley de Parkinson",
- "tema": "Trabajo",
- "idea": "L48, 27-11-2026: Jaime «genera nuevos guiones». Ganchos con cifra o situación general (docs/METRICAS-2026-11-24.md), herramienta de pasos y cierre a un amigo. Guion en texto, sin escena ni voz.",
- "situacion": "Tienes una semana para entregar algo y lo terminas la víspera.",
- "lines": [
-  {
-   "show": "Tienes una semana para entregarlo / *y lo acabas la víspera.*",
-   "pause": 0.45,
-   "bocadillo": "Aún tengo tiempo."
-  },
-  {
-   "show": "Se llama ley de Parkinson, / *por el historiador que la formuló en 1955: / el trabajo se alarga hasta ocupar / todo el tiempo disponible.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Tres reglas para usarla a tu favor.",
-   "pause": 0.3
-  },
-  {
-   "show": "La primera: // *dale menos tiempo del que crees.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Si calculas cinco días, / *concédete tres.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La segunda: // *fija una fecha de entrega que alguien espere.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Un plazo que solo conoces tú / *se mueve sin que nadie se entere.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La tercera: // *trabaja por bloques, con hora de fin.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Una hora, sin móvil. / *Suena la alarma y paras.*",
-   "pause": 0.3
-  },
-  {
-   "show": "No es trabajar más: / *es no dejar que el trabajo se estire.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Mándaselo a ese amigo / *que siempre lo entrega a última hora.*",
-   "pause": 0.3
-  }
- ],
- "corrector": [
-  {
-   "ronda": 1,
-   "nota": "regla 25: solo errores (calco, referente que falla, palabra que aquí no se usa); los cambios de gusto no se aplican",
-   "cambios": [
+  "id": "L48",
+  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+  "titulo": "La ley de Parkinson",
+  "tema": "Trabajo",
+  "idea": "L48, 27-11-2026: Jaime «genera nuevos guiones». Ganchos con cifra o situación general (docs/METRICAS-2026-11-24.md), herramienta de pasos y cierre a un amigo. Guion en texto, sin escena ni voz.",
+  "situacion": "Tienes una semana para entregar algo y lo terminas la víspera.",
+  "lines": [
     {
-     "linea": 1,
-     "antes": "Se llama ley de Parkinson, de 1955: / *el trabajo se expande hasta ocupar / el tiempo que le des.*",
-     "despues": "Se llama ley de Parkinson, de 1955: / *el trabajo se alarga hasta ocupar / todo el tiempo disponible.*"
+      "show": "Te dan una semana para entregar algo / *y lo terminas la noche de antes.*",
+      "pause": 0.45,
+      "bocadillo": "Aún tengo tiempo."
     },
     {
-     "linea": 4,
-     "antes": "Si piensas en cinco días, / *ponte tres.*",
-     "despues": "Si calculas cinco días, / *concédete tres.*"
+      "show": "Siempre. / No es que seas un desastre: / *es una ley.*",
+      "pause": 0.3
     },
     {
-     "linea": 5,
-     "antes": "La segunda: // *pon una fecha con alguien esperando.*",
-     "despues": "La segunda: // *fija una fecha de entrega que alguien espere.*"
+      "show": "La ley de Parkinson: / el trabajo se estira / *hasta ocupar todo el tiempo que le das.*",
+      "pause": 0.3
     },
     {
-     "linea": 7,
-     "antes": "La tercera: // *trabaja en bloques con hora de fin.*",
-     "despues": "La tercera: // *trabaja por bloques, con hora de fin.*"
+      "show": "Tres trucos para que no se estire.",
+      "pause": 0.3
+    },
+    {
+      "show": "El primero: // *quítale días.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Si crees que necesitas cinco, / *ponte tres.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Al principio parece imposible. / *Luego descubres que te sobraban dos días.*",
+      "pause": 0.3
+    },
+    {
+      "show": "El segundo: // *que alguien te esté esperando.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Dile a tu jefe / *que el miércoles lo tiene.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Un plazo que solo conoces tú / se mueve cada mañana. / *Si alguien te espera, no.*",
+      "pause": 0.3
+    },
+    {
+      "show": "El tercero: // *trabaja con alarma.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Pon una alarma de una hora / *y deja el móvil en otra habitación.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Cuando suena la alarma, paras, / *aunque estés a medias.* / Al día siguiente sabes / *exactamente por dónde seguir.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Y la noche antes de la entrega, / *por primera vez, duermes.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Mándaselo a ese compañero / *que siempre lo tiene casi.*",
+      "pause": 0.3
     }
-   ]
-  }
- ],
- "lector": [
-  {
-   "ronda": 1,
-   "nota": "8/10; cambios por frases que no se entendían oyéndolas o no cuadraban; pasan por un corrector nuevo (regla 18)",
-   "cambios": [
-    {
-     "linea": 1,
-     "antes": "Se llama ley de Parkinson, de 1955: / *el trabajo se alarga hasta ocupar / todo el tiempo disponible.*",
-     "despues": "Se llama ley de Parkinson, / *por el escritor que la formuló en 1955: / el trabajo se alarga hasta ocupar / todo el tiempo disponible.*"
-    },
-    {
-     "linea": 8,
-     "antes": "Una hora, sin móvil, / *y al terminar, paras.*",
-     "despues": "Una hora, sin móvil. / *Suena la alarma y paras.*"
-    },
-    {
-     "linea": 9,
-     "antes": "No es trabajar más: / *es dejar de estirar lo que ya está hecho.*",
-     "despues": "No es trabajar más: / *es no dejar que el trabajo se estire.*"
-    }
-   ]
-  }
- ],
- "texto_publicacion": "Tienes una semana para entregarlo y lo acabas la víspera. Se llama ley de Parkinson: el trabajo se alarga hasta ocupar todo el tiempo disponible. Tres reglas para usarla a tu favor.\n\n#productividad #trabajo #organizacion #habitos"
+  ],
+  "texto_publicacion": "Te dan una semana para entregar algo y lo terminas la noche de antes. No es que seas un desastre: es la ley de Parkinson. Tres trucos para que el trabajo no se estire.\n\n#productividad #trabajo #organizacion #habitos",
+  "version_anterior": {
+    "fecha": "07-12-2026",
+    "lines": [
+      {
+        "show": "Tienes una semana para entregarlo / *y lo acabas la víspera.*",
+        "pause": 0.45,
+        "bocadillo": "Aún tengo tiempo."
+      },
+      {
+        "show": "Se llama ley de Parkinson, / *por el historiador que la formuló en 1955: / el trabajo se alarga hasta ocupar / todo el tiempo disponible.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Tres reglas para usarla a tu favor.",
+        "pause": 0.3
+      },
+      {
+        "show": "La primera: // *dale menos tiempo del que crees.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Si calculas cinco días, / *concédete tres.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La segunda: // *fija una fecha de entrega que alguien espere.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Un plazo que solo conoces tú / *se mueve sin que nadie se entere.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La tercera: // *trabaja por bloques, con hora de fin.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Una hora, sin móvil. / *Suena la alarma y paras.*",
+        "pause": 0.3
+      },
+      {
+        "show": "No es trabajar más: / *es no dejar que el trabajo se estire.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Mándaselo a ese amigo / *que siempre lo entrega a última hora.*",
+        "pause": 0.3
+      }
+    ],
+    "texto_publicacion": "Tienes una semana para entregarlo y lo acabas la víspera. Se llama ley de Parkinson: el trabajo se alarga hasta ocupar todo el tiempo disponible. Tres reglas para usarla a tu favor.\n\n#productividad #trabajo #organizacion #habitos"
+  },
+  "reescritura": "07-12-2026, Jaime: «muy mal redactados a nivel guión, storytelling». Vuelta al estilo de L1-L19: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+  "revision_07_12": "Un corrector nativo y un lector en frío por guion (07-12-2026); aplicados solo errores de comprensión, concordancia o lógica."
 }

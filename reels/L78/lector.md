@@ -64,3 +64,31 @@ Nota: 7/10.
 - «La primera: el bruto anual.» Cambio de mes a año sin aviso. Propuesta: «La primera: el bruto anual, tus 2.000 por las pagas del año.»
 
 **6. Nota:** 7/10. Se entiende cada frase por separado; falla el hilo entre la pregunta del gancho y la lista.
+
+## Versión reescrita (07-12-2026)
+
+1. **De qué va:** de que entre lo que pagas a tu empresa y lo que te llega hay mil euros, y de tres cifras de la nómina (bruto anual, retención de IRPF, base de cotización). Me llevo las tres cifras; no me llevo a dónde van los mil euros.
+
+2. **Frase a frase:**
+- 2.000 brutos, llegan 1.600, la empresa paga 2.600: claro. El bocadillo «¿Y a mí por qué me llegan 1.600?» refuerza, no estorba.
+- «Entre lo que pagan por ti y lo que te llega hay mil euros»: claro, buena cuenta.
+- «Casi nadie sabe a dónde va ese dinero»: promete una respuesta que el vídeo no da. Nadie dice que unos 600 son cotización de la empresa y unos 400 tu IRPF y tu Seguridad Social.
+- Bruto anual: se entiende qué es. «Si comparas ofertas por lo que llega cada mes, comparas mal»: no dice por qué (pagas, retención distinta). Salto.
+- IRPF: «a cuenta» es jerga; se entiende a medias. La frase de retener de menos, clara.
+- Base de cotización: clara, y es lo más útil. No se enlaza con los mil euros del gancho.
+- «Tu nómina no es solo lo que te ingresan: es lo que cobrarás el día que no trabajes»: buena idea, pero solo vale para la tercera cifra; como resumen de las tres cojea.
+- Cierre de envío: claro.
+
+3. **Gancho:** sí me quedo; la cifra de mil euros engancha y sé que va para asalariados. No cumple del todo: pregunta «a dónde va» y no contesta.
+
+4. **Abandono:** hacia el segundo 30, en la retención, si noto que los mil euros ya no vuelven.
+
+5. **Frases que más fallan:**
+- «Casi nadie sabe a dónde va ese dinero.» Promesa sin respuesta. Propuesta: decirlo en una frase antes de la lista («Unos 600 van a la Seguridad Social desde la empresa; unos 400, a Hacienda y a tu cotización»).
+- «Si comparas ofertas por lo que llega cada mes, comparas mal.» Falta el porqué. Propuesta: «…comparas mal: las pagas y la retención cambian de una a otra».
+- «Es lo que Hacienda te descuenta cada mes a cuenta.» «A cuenta» no se entiende oyéndolo. Propuesta: «…a cuenta de la declaración de la renta».
+- «Tu nómina no es solo lo que te ingresan…» Cierre que no recoge los mil euros del gancho.
+
+6. **Nota:** 7/10.
+
+Nota: 7/10.

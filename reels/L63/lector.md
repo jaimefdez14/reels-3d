@@ -36,3 +36,31 @@ Si me voy, hacia el segundo 14-18, en «Es de David Allen, del año 2001»: es e
 ## 6. Nota
 
 8/10. Se entiende entero solo oyéndolo; los fallos son de fluidez en un par de frases, no de comprensión.
+
+## Versión reescrita (07-12-2026)
+
+Nota: 8/10.
+
+1. **De qué va:** lo que se tarda dos minutos se hace ya (regla de David Allen); lo largo se pone en el calendario y lo que no es tuyo se pasa hoy. Me llevo la regla de los dos minutos y la idea de que aplazar lo corto cuesta más que hacerlo.
+
+2. **Frase a frase:**
+- «Contestar ese correo… Lleva una semana en tu lista.» Claro; «ese correo» funciona como «ese que tú sabes». El bocadillo «Luego lo hago» acompaña, no hace falta para entender.
+- «Y cada vez que abres la lista… Ya has gastado más de dos minutos en no hacerlo.» Muy claro; es la frase que me engancha.
+- «David Allen tiene una regla…» Claro. No sé quién es David Allen, pero me da igual: la regla se entiende.
+- «Tres maneras de aplicarla.» **Aquí hay un salto lógico.** La primera sí es la regla. La segunda (lo largo, con día y hora) y la tercera (lo que no es tuyo) no son maneras de aplicar la regla de los dos minutos: son otras cosas. Lo noto al oír la segunda.
+- «La primera… Lo haces y desaparece.» Claro.
+- «La segunda… Una tarea sin fecha se queda en la lista para siempre.» Claro por sí sola.
+- «La tercera: lo que no es tuyo, pásalo hoy. A quien le toque, con todo lo que necesite para hacerlo.» Se entiende, pero la segunda frase va sin verbo y, oída de corrido con una voz plana, se pierde un poco.
+- «Una lista corta no es de quien trabaja menos…» Buen cierre, se entiende.
+- «Mándaselo a ese amigo…» Claro y vuelve al gancho.
+
+3. **Gancho:** sí me quedo; es una situación que reconozco y la frase de los «más de dos minutos en no hacerlo» da la vuelta. Va a cualquiera que aplaza. Cumple con la regla; con las «tres maneras», a medias.
+
+4. **Abandono:** si me voy, hacia el segundo 25, en la segunda manera, al notar que ya no habla de los dos minutos.
+
+5. **Frases que fallan:**
+- «Tres maneras de aplicarla.» Promete tres usos de la regla y solo el primero lo es. Propuesta: «Y tres maneras de vaciar esa lista.»
+- «A quien le toque, con todo lo que necesite para hacerlo.» Sin verbo, oída cuesta. Propuesta: «Dáselo a quien le toque, con todo lo que necesite.»
+- «David Allen tiene una regla para eso» Sin decir quién es, la autoridad se pierde. Propuesta: «David Allen, el autor de *Organízate con eficacia*, tiene una regla…»
+
+6. **Nota:** 8/10.

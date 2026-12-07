@@ -1,84 +1,127 @@
 {
- "id": "L63",
- "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
- "titulo": "La regla de los dos minutos",
- "tema": "Hábitos",
- "idea": "L63, 28-11-2026: Jaime «prepara 30 guiones». Molde de L41 (docs/METRICAS-2026-11-28.md): contradicción en el gancho, concepto con nombre, tres reglas y envío. Guion en texto, sin escena ni voz.",
- "situacion": "Tienes en la lista desde hace una semana una cosa que se hace en dos minutos.",
- "lines": [
-  {
-   "show": "Esa tarea de dos minutos / *lleva una semana en tu lista.*",
-   "pause": 0.45,
-   "bocadillo": "Luego lo hago."
-  },
-  {
-   "show": "Hay una regla para eso, la de los dos minutos: / *si algo se hace en menos de dos minutos,* / *se hace en el momento.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Es de David Allen, del año 2001: / *apuntarlo y acordarte* / *te cuesta más que hacerlo.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Tres reglas para aplicarla.",
-   "pause": 0.3
-  },
-  {
-   "show": "La primera: // *si son dos minutos, ahora.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Contestar ese mensaje, pedir la cita / *o pagar ese recibo.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La segunda: // *si es más largo, ponle día y hora.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Una tarea sin fecha / *se queda en la lista para siempre.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La tercera: // *si no te toca a ti, pásala hoy.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Pásasela a quien le corresponda, / *con todo lo que necesite para hacerla.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Lo pequeño no pesa por lo que cuesta: / *pesa porque se acumula.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Mándaselo a ese amigo / *que tiene cuarenta mensajes sin contestar.*",
-   "pause": 0.3
-  }
- ],
- "texto_publicacion": "Esa tarea de dos minutos lleva una semana en tu lista. Hay una regla para eso, la de los dos minutos, de David Allen: si algo se hace en menos de dos minutos, se hace en el momento. Tres reglas para aplicarla.\n\n#productividad #habitos #organizacion #trabajo",
- "corrector": [
-  {
-   "ronda": 1,
-   "nota": "regla 25: un corrector nativo, una vez; solo errores (calco, referente, giro que aquí no se usa)",
-   "cambios": []
-  }
- ],
- "lector": [
-  {
-   "ronda": 1,
-   "nota_lector": 8,
-   "nota": "regla 25: un lector en frío, una vez; solo se cambia lo que no se entiende oyéndolo (referente, contradicción, elipsis); pasa por un corrector nuevo (regla 18)",
-   "cambios": [
+  "id": "L63",
+  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+  "titulo": "La regla de los dos minutos",
+  "tema": "Hábitos",
+  "idea": "L63, 28-11-2026: Jaime «prepara 30 guiones». Molde de L41 (docs/METRICAS-2026-11-28.md): contradicción en el gancho, concepto con nombre, tres reglas y envío. Guion en texto, sin escena ni voz.",
+  "situacion": "Tienes en la lista desde hace una semana una cosa que se hace en dos minutos.",
+  "lines": [
     {
-     "antes": "A quien le corresponda, / ",
-     "despues": "Pásasela a quien le corresponda, / "
+      "show": "Contestar ese correo te lleva dos minutos. / *Lleva una semana en tu lista.*",
+      "pause": 0.45,
+      "bocadillo": "Luego lo hago."
+    },
+    {
+      "show": "Y cada vez que abres la lista, / lo vuelves a leer, lo vuelves a pensar / *y lo vuelves a dejar.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Ya has gastado más de dos minutos / *en no hacerlo.*",
+      "pause": 0.3
+    },
+    {
+      "show": "David Allen tiene una regla para eso: / si algo se hace en menos de dos minutos, / *se hace en el momento.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Tres maneras de vaciar esa lista.",
+      "pause": 0.3
+    },
+    {
+      "show": "La primera: // *lo corto, al momento.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Contestar ese mensaje, pedir cita en el médico, / *pagar ese recibo.* / *Lo haces y desaparece.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La segunda: // *lo largo, con día y hora.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Una tarea sin fecha / *se queda en la lista para siempre.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La tercera: // *lo que no es tuyo, pásalo hoy.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Dáselo a quien le toque, / *con todo lo que necesite.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Una lista corta no es de quien trabaja menos: / *es de quien no deja nada a medias.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Mándaselo a ese amigo / *que tiene cuarenta mensajes sin contestar.*",
+      "pause": 0.3
     }
-   ]
-  }
- ],
- "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio)."
+  ],
+  "texto_publicacion": "Contestar ese correo te lleva dos minutos y lleva una semana en tu lista. La regla de los dos minutos de David Allen, y tres maneras de aplicarla.\n\n#productividad #habitos #organizacion #trabajo",
+  "version_anterior": {
+    "fecha": "07-12-2026",
+    "lines": [
+      {
+        "show": "Esa tarea de dos minutos / *lleva una semana en tu lista.*",
+        "pause": 0.45,
+        "bocadillo": "Luego lo hago."
+      },
+      {
+        "show": "Hay una regla para eso, la de los dos minutos: / *si algo se hace en menos de dos minutos,* / *se hace en el momento.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Es de David Allen, del año 2001: / *apuntarlo y acordarte* / *te cuesta más que hacerlo.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Tres reglas para aplicarla.",
+        "pause": 0.3
+      },
+      {
+        "show": "La primera: // *si son dos minutos, ahora.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Contestar ese mensaje, pedir la cita / *o pagar ese recibo.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La segunda: // *si es más largo, ponle día y hora.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Una tarea sin fecha / *se queda en la lista para siempre.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La tercera: // *si no te toca a ti, pásala hoy.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Pásasela a quien le corresponda, / *con todo lo que necesite para hacerla.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Lo pequeño no pesa por lo que cuesta: / *pesa porque se acumula.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Mándaselo a ese amigo / *que tiene cuarenta mensajes sin contestar.*",
+        "pause": 0.3
+      }
+    ],
+    "texto_publicacion": "Esa tarea de dos minutos lleva una semana en tu lista. Hay una regla para eso, la de los dos minutos, de David Allen: si algo se hace en menos de dos minutos, se hace en el momento. Tres reglas para aplicarla.\n\n#productividad #habitos #organizacion #trabajo"
+  },
+  "reescritura": "07-12-2026, Jaime: «muy mal redactados a nivel guión, storytelling». Vuelta al estilo de L1-L19: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+  "revision_07_12": "Un corrector nativo y un lector en frío por guion (07-12-2026); aplicados solo errores de comprensión, concordancia o lógica."
 }

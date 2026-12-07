@@ -36,3 +36,29 @@ No lo dejaría antes del segundo 40. El riesgo está en la tercera regla (segund
 ## 6. Nota
 
 8/10. Se entiende solo oyéndolo, salvo la tercera regla.
+
+## Versión reescrita (07-12-2026)
+
+1. **De qué va:** el dinero que te llega «de regalo» (devolución de Hacienda, paga extra) lo gastas en nada porque tu cabeza lo trata distinto del sueldo (contabilidad mental, Thaler); me llevo tres reglas: decidir antes de cobrarlo, un tercio para un capricho y el resto al ahorro, y si debes tarjeta, primero a la tarjeta.
+
+2. **Frase a frase:**
+- «Hacienda te devuelve 300 euros y esa misma semana ya no están.» Claro, me reconozco.
+- «Si te los hubieran quitado de la nómina, ni los tocas.» Aquí tropiezo. «Quitado de la nómina» suena a que te los descuentan, y Hacienda justo te los había retenido de la nómina. Creo que quiere decir «si te hubieran llegado con la nómina», pero oído una vez, «quitado» me confunde.
+- «Y son los mismos 300 euros. Es que no los ves igual: unos son tu sueldo y otros, dinero caído del cielo.» Se entiende.
+- Thaler y el Nobel: da autoridad, claro.
+- «Tres reglas para que no te cueste dinero.» El sujeto de «que no te cueste» queda flojo (¿la contabilidad mental?, ¿la devolución?). Se entiende por contexto.
+- Regla 1: clara. «Cuando ya está en la cuenta, no se decide: se gasta.» Buena.
+- Regla 2: «un tercio» ¿de qué? Se deduce que de la devolución. Bien.
+- Regla 3: cifras 2 % / 20 % claras y convincentes.
+- «Un euro de Hacienda vale exactamente lo mismo que uno de tu nómina.» Buen cierre, vuelve al gancho.
+- Envío: claro.
+
+3. **Gancho:** sí me quedo; va a cualquiera que hace la renta. Cumple lo que promete.
+
+4. **Abandono:** quizá hacia el segundo 5, en la frase de «quitado de la nómina», si me lío; si no, lo veo entero.
+
+5. **Frases que más fallan:**
+- «Si te los hubieran quitado de la nómina, ni los tocas.» «Quitado» sugiere descuento, lo contrario de lo que quiere decir. Propuesta: «Si te hubieran llegado con la nómina, ni los tocas.»
+- «Tres reglas para que no te cueste dinero.» Sujeto difuso. Propuesta: «Tres reglas para que ese dinero no se te escape.»
+
+6. **Nota: 8/10.**

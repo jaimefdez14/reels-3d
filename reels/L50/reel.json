@@ -1,75 +1,123 @@
 {
- "id": "L50",
- "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
- "titulo": "El síndrome del impostor",
- "tema": "Trabajo",
- "idea": "L50, 28-11-2026: Jaime «prepara 30 guiones». Molde de L41 (docs/METRICAS-2026-11-28.md): contradicción en el gancho, concepto con nombre, tres reglas y envío. Guion en texto, sin escena ni voz.",
- "situacion": "Llevas años haciendo bien tu trabajo y sigues pensando que un día se darán cuenta de que no vales.",
- "lines": [
-  {
-   "show": "Llevas años en tu puesto / *y sigues creyendo que no das la talla.*",
-   "pause": 0.45,
-   "bocadillo": "Se van a dar cuenta."
+  "id": "L50",
+  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+  "titulo": "El síndrome del impostor",
+  "tema": "Trabajo",
+  "idea": "L50, 28-11-2026: Jaime «prepara 30 guiones». Molde de L41 (docs/METRICAS-2026-11-28.md): contradicción en el gancho, concepto con nombre, tres reglas y envío. Guion en texto, sin escena ni voz.",
+  "situacion": "Llevas años haciendo bien tu trabajo y sigues pensando que un día se darán cuenta de que no vales.",
+  "lines": [
+    {
+      "show": "Te felicitan por un proyecto / *y piensas que ha sido suerte.*",
+      "pause": 0.45,
+      "bocadillo": "Se van a dar cuenta."
+    },
+    {
+      "show": "Que el mes que viene / *se darán cuenta de que no sabes tanto.* / Y llevas años así.",
+      "pause": 0.3
+    },
+    {
+      "show": "Tiene nombre: / *síndrome del impostor.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Lo describieron dos psicólogas en 1978. / Estudiaban a mujeres con carreras brillantes / *que se sentían un fraude.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Tres reglas para quitarle fuerza.",
+      "pause": 0.3
+    },
+    {
+      "show": "La primera: // *apunta lo que te sale bien.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Una línea cada viernes. / Dentro de tres meses, cuando dudes, / *tendrás pruebas, no impresiones.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La segunda: // *cuéntaselo a alguien de confianza.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Casi siempre te contestará / *que también le pasa.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La tercera: // *acepta los elogios sin rebajarlos.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Di gracias y ya. / *Sin añadir que fue cuestión de suerte.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Si llevas años sintiéndote un fraude y nadie lo ha notado, / *igual es que no lo eres.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Mándaselo a ese amigo / *que nunca se cree lo que vale.*",
+      "pause": 0.3
+    }
+  ],
+  "texto_publicacion": "Te felicitan por un proyecto y piensas que ha sido suerte. Tiene nombre: síndrome del impostor. Tres reglas para quitarle fuerza.\n\n#trabajo #psicologia #carrera #crecimientopersonal",
+  "version_anterior": {
+    "fecha": "07-12-2026",
+    "lines": [
+      {
+        "show": "Llevas años en tu puesto / *y sigues creyendo que no das la talla.*",
+        "pause": 0.45,
+        "bocadillo": "Se van a dar cuenta."
+      },
+      {
+        "show": "Se llama síndrome del impostor: / *creer que tus logros son suerte* / *y que un día te van a descubrir.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Lo describieron dos psicólogas en 1978. / *Tres reglas para quitarle fuerza.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La primera: // *apunta lo que te sale bien.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Una línea cada viernes. / *Con hechos, no con impresiones.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La segunda: // *cuéntaselo a alguien de confianza.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Casi siempre te responde / *que a él le pasa lo mismo.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La tercera: // *acepta los elogios sin rebajarlos.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Da las gracias / *y no añadas que fue cuestión de suerte.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Dudar de ti no demuestra / *que no valgas para el puesto.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Mándaselo a ese amigo / *que nunca se cree lo que vale.*",
+        "pause": 0.3
+      }
+    ],
+    "texto_publicacion": "Llevas años en tu puesto y sigues creyendo que no das la talla. Se llama síndrome del impostor y lo describieron dos psicólogas en 1978. Tres reglas para quitarle fuerza.\n\n#trabajo #psicologia #carrera #crecimientopersonal"
   },
-  {
-   "show": "Se llama síndrome del impostor: / *creer que tus logros son suerte* / *y que un día te van a descubrir.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Lo describieron dos psicólogas en 1978. / *Tres reglas para quitarle fuerza.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La primera: // *apunta lo que te sale bien.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Una línea cada viernes. / *Con hechos, no con impresiones.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La segunda: // *cuéntaselo a alguien de confianza.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Casi siempre te responde / *que a él le pasa lo mismo.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La tercera: // *acepta los elogios sin rebajarlos.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Da las gracias / *y no añadas que fue cuestión de suerte.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Dudar de ti no demuestra / *que no valgas para el puesto.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Mándaselo a ese amigo / *que nunca se cree lo que vale.*",
-   "pause": 0.3
-  }
- ],
- "texto_publicacion": "Llevas años en tu puesto y sigues creyendo que no das la talla. Se llama síndrome del impostor y lo describieron dos psicólogas en 1978. Tres reglas para quitarle fuerza.\n\n#trabajo #psicologia #carrera #crecimientopersonal",
- "corrector": [
-  {
-   "ronda": 1,
-   "nota": "regla 25: un corrector nativo, una vez; solo errores (calco, referente, giro que aquí no se usa)",
-   "cambios": []
-  }
- ],
- "lector": [
-  {
-   "ronda": 1,
-   "nota_lector": 8,
-   "nota": "regla 25: un lector en frío, una vez; solo se cambia lo que no se entiende oyéndolo (referente, contradicción, elipsis); pasa por un corrector nuevo (regla 18)",
-   "cambios": []
-  }
- ],
- "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio)."
+  "reescritura": "07-12-2026, Jaime: «muy mal redactados a nivel guión, storytelling». Vuelta al estilo de L1-L19: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+  "revision_07_12": "Un corrector nativo y un lector en frío por guion (07-12-2026); aplicados solo errores de comprensión, concordancia o lógica."
 }

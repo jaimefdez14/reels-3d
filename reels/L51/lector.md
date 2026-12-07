@@ -37,3 +37,29 @@ Si lo dejo, hacia el segundo 12-18, en mitad de la frase de Parkinson, por larga
 ## 6. Nota
 
 8/10. Se entiende solo oyéndolo; los fallos son de precisión, no de comprensión.
+
+## Versión reescrita (07-12-2026)
+
+1. **De qué va:** en las reuniones se pierde el tiempo en lo trivial (el logo) y se aprueba deprisa lo importante (el presupuesto), porque de lo pequeño todos opinan; me llevo tres reglas: lo caro primero, tiempo fijo por punto, lo fácil por escrito.
+
+2. **Frase a frase:**
+- «La reunión dura una hora… cinco minutos que quedan»: clarísimo, me reconozco. El bocadillo refuerza, no hace falta para entenderlo.
+- «No es mala suerte: es una ley. Parkinson la contó en 1957»: me pierdo un instante. «Parkinson» me suena a la enfermedad; no sé quién es ni cómo se llama la ley. Me quedo con «una ley», sin nombre que pueda contar luego.
+- Central nuclear / cobertizo de bicicletas: se entiende y hace gracia. «Y discute…» arranca con «Y» tras punto; oído, suena a frase cortada, pero se sigue.
+- «De centrales nucleares nadie sabía nada. De bicicletas, todos»: es el porqué; funciona.
+- Regla 1: «lo caro, lo primero» + «cuando todos están despiertos»: claro.
+- Regla 2: «cada punto, con su tiempo… decide quien convoca»: claro.
+- Regla 3: «lo fácil, por escrito… mensaje»: claro.
+- «Y el logo, que lo elija el de diseño»: buen remate, vuelve al gancho.
+- Cierre: claro y reconocible.
+
+3. **Gancho:** sí me quedo; va a cualquiera que trabaja en oficina. Cumple lo prometido.
+
+4. **Abandono:** quizá hacia el segundo 8-10, en «Parkinson», si no sé quién es; el ejemplo nuclear me recupera.
+
+5. **Frases que fallan:**
+- «Parkinson la contó en 1957»: el nombre confunde (enfermedad) y la ley no tiene nombre. Propuesta: «Se llama la ley de la trivialidad. La describió el historiador Parkinson en 1957».
+- «Y discute tres cuartos de hora el cobertizo de las bicicletas»: separada de la anterior, pierde el contraste. Propuesta: unirla con coma a la frase anterior.
+- «Lo que más dinero mueve se trata cuando todos están despiertos»: se entiende, pero «despiertos» se oye como broma; vale.
+
+6. **Nota: 8/10.**

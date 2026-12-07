@@ -39,3 +39,31 @@ Si me voy, es hacia el segundo 30-35, en la segunda pregunta: ya tengo la idea y
 ## 6. Nota
 
 8/10. Se entiende solo oyéndolo; los tropiezos son de detalle, no de idea.
+
+## Versión reescrita (07-12-2026)
+
+Nota: 8/10.
+
+1. **De qué va:** el cine pone unas palomitas medianas casi al precio de las grandes para que compres las grandes (efecto señuelo); me llevo tres preguntas para no caer: qué elegiría sin la del medio, si lo necesito, cuánto pensaba gastar.
+
+2. **Frase a frase:**
+- Precios (4 / 6,50 / 7): se siguen, aunque son tres cifras de golpe con voz plana; «6,50» dicho como «seis cincuenta» exige atención. La clave (50 céntimos) llega después y lo salva.
+- «Nadie compra las medianas. No están para eso. Están para que las grandes… parezcan una ganga»: claro, es el momento en que se entiende todo.
+- «Efecto señuelo… cine, compañía de teléfono, casi cualquier tarifa»: da nombre y alcance. Bien.
+- «Tres preguntas antes de elegir»: claro.
+- Primera: «¿qué elegiría si no estuviera la del medio? Tápala con el dedo»: se entiende (en la carta). «Si con dos opciones coges la pequeña, la mediana te ha engañado»: aquí tropiezo. Falta la mitad: me ha engañado *si con tres he cogido la grande*. Oyéndolo una vez, parece que coger la pequeña es el engaño.
+- Segunda: clara y útil.
+- Tercera: clara; «has pagado el truco» se entiende.
+- «La opción que casi nadie compra es la que más hace vender»: buen cierre, vuelve al gancho. Choca un poco con «Nadie compra» del principio (nadie / casi nadie), sin importancia.
+- Envío: claro y reconocible.
+
+3. **Gancho:** precios concretos de algo que todos conocemos; me quedo por saber adónde va. Va dirigido a cualquiera que compra. Cumple lo que promete.
+
+4. **Abandono:** quizá hacia el segundo 3-4 si la lista de precios suena a dictado; si paso de ahí, lo veo entero.
+
+5. **Frases que fallan:**
+- «Si con dos opciones coges la pequeña, la mediana te ha engañado.» Salto lógico: no dice que con tres cogiste la grande. Propuesta: «Si sin ella cogerías la pequeña y has pedido la grande, te ha engañado.»
+- «En el cine, las palomitas pequeñas cuestan 4 euros, las medianas, 6,50 y las grandes, 7.» Tres cifras seguidas cuestan en voz plana. Propuesta: pausa clara antes de «y las grandes, 7».
+- «Nadie compra las medianas.» frente a «casi nadie compra» al final: unificar en «Casi nadie».
+
+6. **Nota:** 8/10.
