@@ -74,6 +74,8 @@ const E = window.E = {
   temblor(t, f = 14, dur = 0.45) { TEMBLORES.push({ t, f, dur }); EXTRA_SFX.push({ t, kind: 'thud' }); },
   // destello de pantalla (blanco cálido) para remates: E.destello(t, fuerza 0..1)
   destello(t, f = 0.35, dur = 0.35) { DESTELLOS.push({ t, f, dur }); },
+  // objeto propio de un reel: E.tipo('nombre', (c, o, t) => {...}); dentro se pueden usar E.dib (mix, texto, lineaObj, check, disco, odometro, glowDot, arcoP, C)
+  tipo(n, f) { TIPOS[n] = f; },
 };
 const TEMBLORES = [], DESTELLOS = [];
 
@@ -228,6 +230,7 @@ function odometro(c, v, o) {
   c.restore();
 }
 
+E.dib = { mix: (...a) => mix(...a), texto: (...a) => texto(...a), lineaObj: (...a) => lineaObj(...a), check: (...a) => check(...a), disco: (...a) => disco(...a), odometro: (...a) => odometro(...a), glowDot: (...a) => glowDot(...a), arcoP: (...a) => arcoP(...a), C };
 const TIPOS = {
   // moneda con número (o símbolo)
   moneda(c, o, t) { const r = kf(o.r, t, 70); disco(c, r); const n = kf(o.n, t, ''); if (n !== undefined && n !== '') texto(c, String(n), 0, r * 0.04, r * 0.72, C.amOsc, 600); },
