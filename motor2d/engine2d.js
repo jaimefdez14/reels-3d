@@ -423,6 +423,33 @@ const TIPOS = {
     if (mk2 > 0) { c.fillStyle = 'rgba(0,0,0,0.55)'; c.beginPath(); c.arc(0, -h * 0.48, w * 0.3, 0, 7); c.fill(); check(c, 0, -h * 0.48, w * 0.36, mk2, C.amL, 12); }
     if (o.rotulo) texto(c, kf(o.rotulo, t, ''), 0, 40, o.rsize || 30, mix('#8d9692', C.amTxt, on), 700, 'center', false, 'middle', 3);
   },
+  // billete (L72): rectángulo con marco, valor y «€»; on 0..1 gris→amarillo
+  billete(c, o, t) {
+    const w = o.w || 260, h = o.h || 130, on = clamp(kf(o.on, t, 1));
+    const g = c.createLinearGradient(0, -h / 2, 0, h / 2); g.addColorStop(0, mix('#4a4f4d', C.amL, on)); g.addColorStop(1, mix('#33373a', C.amD, on)); c.fillStyle = g;
+    c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 12); c.fill();
+    lineaObj(c, 4, mix('#26302b', '#8a7420', on)); c.beginPath(); c.roundRect(-w / 2 + 12, -h / 2 + 12, w - 24, h - 24, 8); c.stroke();
+    c.beginPath(); c.arc(w * 0.18, 0, h * 0.26, 0, 7); c.stroke();
+    texto(c, String(o.valor ?? '50'), -w * 0.16, 2, h * 0.5, mix('#c9ccca', C.amOsc, on), 800);
+    texto(c, '€', w * 0.18, 2, h * 0.3, mix('#c9ccca', C.amOsc, on), 800);
+  },
+  // tarjeta de crédito (L72): chip, banda y número; on 0..1 gris→amarillo; tachado 0..1 aspa roja
+  tarjeta(c, o, t) {
+    const w = o.w || 240, h = o.h || 150, on = clamp(kf(o.on, t, 1)), tx = clamp(kf(o.tachado, t, 0));
+    const g = c.createLinearGradient(-w / 2, -h / 2, w / 2, h / 2); g.addColorStop(0, mix('#4a4f4d', C.amL, on)); g.addColorStop(1, mix('#2a2d2c', C.amD, on)); c.fillStyle = g;
+    c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 16); c.fill();
+    c.fillStyle = mix('#7d8a83', '#fff3b8', on); c.beginPath(); c.roundRect(-w / 2 + 24, -h * 0.15, w * 0.18, h * 0.24, 5); c.fill();
+    lineaObj(c, 6, mix('#26302b', '#8a7420', on)); for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(-w / 2 + 24 + i * w * 0.2, h * 0.28); c.lineTo(-w / 2 + 24 + i * w * 0.2 + w * 0.13, h * 0.28); c.stroke(); }
+    if (tx > 0) { lineaObj(c, 12, '#e4574f'); const d = w * 0.42 * tx; c.beginPath(); c.moveTo(-w * 0.42, -h * 0.42); c.lineTo(-w * 0.42 + 2 * d, -h * 0.42 + 2 * d * h / w); c.stroke(); if (tx > 0.5) { const k = (tx - 0.5) * 2; c.beginPath(); c.moveTo(w * 0.42, -h * 0.42); c.lineTo(w * 0.42 - k * w * 0.84, -h * 0.42 + k * h * 0.84); c.stroke(); } }
+  },
+  // cartera (L72): billetera de lado, con la solapa que se abre (p 0..1) y un billete que asoma
+  cartera(c, o, t) {
+    const w = o.w || 230, h = o.h || 150, p = clamp(kf(o.p, t, 0));
+    if (p > 0) { c.save(); c.translate(0, -h / 2 - p * h * 0.35); c.fillStyle = C.amL; c.beginPath(); c.roundRect(-w * 0.38, -h * 0.3, w * 0.76, h * 0.6, 8); c.fill(); c.restore(); }
+    const g = c.createLinearGradient(0, -h / 2, 0, h / 2); g.addColorStop(0, '#5d6160'); g.addColorStop(1, '#3a3e3c'); c.fillStyle = g;
+    c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 18); c.fill(); lineaObj(c, 3, '#7d8a83'); c.setLineDash([8, 8]); c.beginPath(); c.roundRect(-w / 2 + 10, -h / 2 + 10, w - 20, h - 20, 12); c.stroke(); c.setLineDash([]);
+    c.fillStyle = '#2a2d2c'; c.beginPath(); c.roundRect(w * 0.12, -h * 0.18, w * 0.38, h * 0.36, 10); c.fill(); c.fillStyle = C.am; c.beginPath(); c.arc(w * 0.38, 0, 8, 0, 7); c.fill();
+  },
   // confeti: estallido de papelitos que caen con gravedad y giran (remates); dur, n, fuerza
   confeti(c, o, t) { const k = (t - o.t0), dur = o.dur || 1.8; if (k < 0 || k > dur) return; const n = o.n || 46, F = o.fuerza || 900;
     for (let i = 0; i < n; i++) { const r1 = Math.sin(i * 12.9898 + 1.3) * 43758.5453, r2 = Math.sin(i * 78.233 + 4.1) * 12345.678; const u = r1 - Math.floor(r1), v = r2 - Math.floor(r2);
