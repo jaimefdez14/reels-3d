@@ -1,10 +1,10 @@
 {
- "consultado": "2026-12-07T21:59+01:00",
+ "consultado": "2026-12-08T20:45+01:00",
  "plan": "starter",
  "estado": "active",
- "usados": 2630,
+ "usados": 5182,
  "limite": 38762,
- "restantes": 36132,
+ "restantes": 33580,
  "renueva": "2026-12-29T10:31+01:00",
  "extra": false,
  "serie": [
@@ -22,6 +22,11 @@
    "t": "2026-12-07T21:59+01:00",
    "usados": 2630,
    "restantes": 36132
+  },
+  {
+   "t": "2026-12-08T20:45+01:00",
+   "usados": 5182,
+   "restantes": 33580
   }
  ]
 }
