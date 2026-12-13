@@ -1,40 +1,24 @@
-# Lector en frío, L70 (28-11-2026)
+# Lector en frío, 13-12-2026
 
-Nota: 8/10.
+**1. En una frase.** El cansancio de decidir todo el día tiene nombre, la fatiga de decisión, y te hace decidir peor por la noche. Me llevo tres reglas: lo importante por la mañana, lo repetido se decide una vez y no se decide con hambre ni con sueño.
 
-## 1. De qué va y qué me llevo
+**2. Por bloques.**
+- «Son las once… algo que no necesitas»: claro, me reconozco.
+- «No es falta de cabeza. Es cansancio, y tiene nombre»: bien, me deja esperando el nombre.
+- «Fatiga de decisión: cuantas más decisiones tomas, peor tomas la siguiente»: claro.
+- Jueces israelíes: se entiende. «La concedían» exige recordar «libertad condicional», que está una frase atrás. Lo entiendo, pero voy justo. Hay un salto pequeño: el ejemplo habla de comer («recién comidos»), no del número de decisiones. No me dicen que antes del descanso llevan horas decidiendo, así que tengo que deducirlo yo.
+- «Tres reglas…»: las tres se entienden a la primera y llevan ejemplos concretos (el piso, el coche; el desayuno, los días de entrenar).
+- «Cena, duerme, y mañana seguirá rebajado»: solo tiene gracia si he leído el bocadillo «Total, está rebajado». Si oigo la voz sin mirar la pantalla, «rebajado» no tiene referente, porque la voz nunca dice que lo que compras está rebajado.
+- Cierre: vuelve al gancho de las once de la noche y queda redondo. «Por no saber» desentona un poco con el «falta de cabeza» del principio, pero se entiende.
 
-Que cuantas más decisiones llevas tomadas en el día, peor decides la siguiente (fatiga de decisión), y que por eso conviene decidir lo importante por la mañana, dejar fijo lo que se repite y no decidir con hambre ni con sueño. Lo sabría contar a otro.
+**3. Gancho.** Funciona: hora concreta, una situación que reconozco y algo de culpa. Sé que va dirigido a mí, cualquiera que compra de noche. El vídeo cumple: da el nombre, una prueba y unas reglas.
 
-## 2. Frase a frase
+**4. Abandono.** Quizá hacia el segundo 15-18, en el estudio de los jueces, porque es largo y abstracto si no tienes claro qué tiene que ver la comida. Si aguanto hasta «Tres reglas», me quedo hasta el final.
 
-- **«Un juez concede más permisos después de comer que justo antes.»** Entiendo la idea y me sorprende. Tropiezo: «permisos», ¿de qué? ¿De obra, de salida de presos? No lo sé y me quedo un segundo pensándolo. El bocadillo «Denegado.» ayuda.
-- **«Lo midieron en 2011 con más de mil casos: tras el descanso, dos de cada tres salían adelante; justo antes de comer, casi ninguno.»** Se entiende la comparación. Dos pegas: «el descanso» aparece de pronto (antes era «comer»; ¿es lo mismo?) y «salían adelante» tarda en casar con «permisos concedidos». Es la frase más larga y la voz plana no ayuda.
-- **«Se llama fatiga de decisión…»** Clarísima. La mejor frase.
-- **«Tres reglas para decidir mejor.»** Salto seco del juez a mí, pero se sigue.
-- **Primera regla.** Clara; el ejemplo de las once de la noche es muy bueno.
-- **Segunda regla.** «Decide una vez lo que se repite» es abstracta al oírla; los ejemplos la salvan. «Fijo, para no pensarlo cada día» suena cortado: «Fijo» solo, con voz plana, parece palabra suelta.
-- **Tercera regla.** Clara. «Vuelve a mirarlo» se entiende (la decisión).
-- **«No siempre decides mal por no saber: a veces es solo cansancio.»** Se entiende, aunque la doble negación («no siempre… por no saber») obliga a un pequeño esfuerzo de una sola escucha.
-- **Envío.** Muy reconocible y enlaza con las once de la noche.
+**5. Frases que más fallan.**
+- «Cena, duerme, y mañana seguirá rebajado.»: depende del bocadillo, porque la voz no ha dicho «rebajado» antes. Propuesta: que la voz diga al principio «…algo que no necesitas porque está rebajado», o aceptar que el remate solo funciona con la vista puesta en la pantalla.
+- «Recién comidos, la concedían en dos de cada tres casos.»: «la» queda lejos y falta el puente con la fatiga. Propuesta: «Al empezar la jornada o recién comidos, concedían la libertad en dos de cada tres casos».
+- «Justo antes del descanso, casi nunca.»: falta el porqué. Propuesta: «Tras horas decidiendo, justo antes del descanso, casi nunca».
+- «No decidías mal por no saber.»: cambia el «falta de cabeza» por «no saber». Es menor, pero el eco quedaría más limpio con la misma expresión.
 
-Nada depende de la imagen.
-
-## 3. El gancho
-
-Me quedo: es un dato que contradice lo que creo de un juez. No sé todavía que va para mí hasta «Tres reglas para decidir mejor» (hacia el segundo 17), pero la definición me retiene. Cumple lo que promete.
-
-## 4. Dónde lo dejaría
-
-Si lo dejo, en la frase del estudio (segundos 5-12): cifras seguidas y un «descanso» que no sitúo. Pasado eso, llego al final.
-
-## 5. Frases que más fallan
-
-1. «Un juez concede más permisos después de comer que justo antes.» No sé qué permisos. Propuesta: «Un juez concede más permisos a los presos después de comer que justo antes.»
-2. «tras el descanso, dos de cada tres salían adelante» Cambia «comer» por «descanso» y «salían adelante» es vago. Propuesta: «después de comer concedían dos de cada tres; justo antes, casi ninguno.»
-3. «Fijo, para no pensarlo cada día.» «Fijo» suelto suena cortado. Propuesta: «Déjalo fijo y no lo pienses cada día.»
-4. «No siempre decides mal por no saber: a veces es solo cansancio.» Doble negación. Propuesta: «A veces no decides mal por no saber, sino por cansancio.»
-
-## 6. Nota
-
-8/10. Se entiende de una sola escucha; lo flojo está en el tramo del estudio.
+**6. Nota: 8/10.** Se entiende entero solo oyendo la voz. Los fallos son el remate de «rebajado», que depende del bocadillo, y el puente entre la comida de los jueces y la fatiga.

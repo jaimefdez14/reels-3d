@@ -1,40 +1,25 @@
-# Lector en frío, L64 (28-11-2026)
+# Lector en frío, 13-12-2026
 
-Nota: 8/10.
+**1. En una frase.** Un hábito no se coge en 21 días sino en unos 66 de media; para aguantar hasta ahí, hazlo pequeño, únelo a algo que ya haces y no lo dejes por fallar un día. Me llevo el número 66 y las tres reglas.
 
-## 1. De qué va y qué me llevo
+**2. Frase a frase.**
+- Gimnasio en enero, a final de mes lo dejas: claro, me reconozco. El bocadillo «Mañana sin falta» refuerza sin estorbar.
+- «Te habían dicho… 21 días. Esa cuenta está mal.»: claro, buen giro.
+- Estudio de Londres, 66 días de media, de 18 a más de 200: claro. Lo de «más de 200» suena a dato real y da autoridad.
+- «Tres reglas para llegar al día 66»: claro, sé que viene una lista.
+- Regla 1 (pequeño, diez minutos de paseo frente a una hora de gimnasio): clara.
+- Regla 2: «Después del café o al lavarte los dientes» va sin verbo, pero se entiende como ejemplo. «Así no dependes de acordarte»: claro.
+- Regla 3: «En el estudio» remite bien al de Londres. «Lo que lo estropea»: «lo» se refiere al hábito; se entiende, aunque cuesta un instante.
+- «Te faltaban seis semanas»: **aquí me pierdo un poco.** Tengo que hacer la cuenta (66 días menos el mes de enero) y oyéndolo una sola vez no la hago. Me suena a cifra nueva que no sé de dónde sale. Pienso «¿no eran 66 días?».
 
-Que un hábito no se asienta en 21 días sino en unos 66 de media, y que para aguantar hasta ahí conviene que sea pequeño, a la misma hora y no abandonar por fallar un día. Lo sabría contar a otra persona.
+**3. Gancho.** Funciona porque me reconozco, pero es una situación plana; la tensión de verdad («21 días… está mal») llega en la tercera frase, hacia el segundo 5. Sé que va dirigido a quien empieza propósitos y los deja. El vídeo cumple lo que promete.
 
-## 2. Bloque a bloque
+**4. Abandono.** Quizá hacia el segundo 2-3 si no me reconozco en lo del gimnasio; si paso de ahí, aguanto hasta el final.
 
-- «Un hábito no se crea en 21 días. De media, hacen falta 66.» Se entiende a la primera. «66» queda sin unidad, pero se sobreentiende «días» porque viene pegado.
-- Bocadillo «Tres semanas y listo.»: refuerza el mito; si no lo veo no pierdo nada.
-- «Lo midieron en 2009 en una universidad de Londres: a unos les bastaron 18 días y otros necesitaron más de 200.» Se entiende. «Lo midieron» no dice a quién ni qué hábito, pero como dato de autoridad vale. Es la frase más larga y con tres cifras seguidas (2009, 18, 200): oída de corrido, el año compite con los días.
-- «Tres reglas para aguantar hasta el final.» Primer tropiezo: ¿el final de qué? Acabo de oír que va de 18 a más de 200, así que no sé cuál es mi final. Se intuye («hasta que salga solo»), pero no se dice.
-- «La primera: que sea pequeño. Diez minutos al día se aguantan mejor que una hora.» Claro y concreto.
-- «La segunda: siempre a la misma hora. Después del café o al llegar a casa. Así no tienes que acordarte.» Pequeño salto: «después del café» no es una hora, es un momento. Se entiende igual.
-- «La tercera: si fallas un día, retómalo al día siguiente. En el estudio, saltarse un día no cambió el resultado.» Claro. «El estudio» remite bien al de Londres. «No cambió el resultado» es algo abstracto: ¿qué resultado?
-- «No te faltaba fuerza de voluntad: te faltaban semanas.» La mejor frase. Cierra el gancho.
-- «Mándaselo a ese amigo que lo deja a las tres semanas.» «Lo» no tiene referente exacto, pero se entiende; enlaza con el 21.
+**5. Frases que más fallan.**
+- «Te faltaban seis semanas.»: la cifra no se ha dicho antes y obliga a hacer la cuenta. Propuesta: «Te faltaban otros cuarenta días».
+- «Te apuntas al gimnasio en enero. A finales de mes ya no vas.»: correcto pero sin sorpresa; el choque de los 21 días llega tarde. Propuesta: adelantarlo («Un hábito no se coge en 21 días»).
+- «Lo que lo estropea es dejarlo por un día malo.»: dos «lo» seguidos sin nombre. Propuesta: «Lo que estropea el hábito es dejarlo por un día malo».
+- «Después del café o al lavarte los dientes.»: sin verbo, oído suelto queda raro. Propuesta: «Por ejemplo, después del café».
 
-## 3. El gancho
-
-Me quedo: desmiente algo que he oído mil veces y da la cifra en dos segundos. Va dirigido a quien ha intentado un hábito y lo ha dejado, o sea, casi todos. Cumple lo que promete: da el dato y tres reglas.
-
-## 4. Dónde dejaría de ver
-
-Riesgo en el segundo 12-15, en la frase del estudio: es larga y ya tengo el dato. Si llego a «Tres reglas», acabo el vídeo. Las reglas son sensatas pero conocidas; me retiene el ritmo, no la sorpresa.
-
-## 5. Frases que más fallan
-
-1. «Tres reglas para aguantar hasta el final.» No sé qué final. Propuesta: «Tres reglas para aguantar esos 66 días.»
-2. «Lo midieron en 2009 en una universidad de Londres: a unos les bastaron 18 días y otros necesitaron más de 200.» Tres cifras seguidas; el año estorba al oído. Propuesta: quitar «en 2009».
-3. «En el estudio, saltarse un día no cambió el resultado.» «Resultado» es vago. Propuesta: «En el estudio, quien se saltó un día tardó lo mismo.» (solo si el dato lo permite).
-4. «La segunda: siempre a la misma hora. Después del café o al llegar a casa.» Hora y momento no son lo mismo. Propuesta: «siempre en el mismo momento».
-
-Ninguna impide entender el vídeo; son ajustes, no errores graves.
-
-## 6. Nota
-
-8/10. Se entiende entero solo oyendo la voz; el único punto donde dudo de verdad es «hasta el final».
+**6. Nota:** 8/10.

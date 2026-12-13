@@ -1,127 +1,139 @@
 {
- "id": "L66",
- "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
- "titulo": "El efecto Hawthorne",
- "tema": "Hábitos",
- "idea": "L66, 13-12-2026: reescrito. Efecto Hawthorne (Western Electric, Hawthorne Works, cerca de Chicago, años veinte): subir o bajar la luz mejoraba la producción; la explicación más conocida es que los trabajadores se sabían observados (hoy discutida).",
- "situacion": "En casa el informe no avanza; en la biblioteca lo terminas en dos horas.",
- "lines": [
-  {
-   "show": "En casa, el informe no avanza. / *En la biblioteca lo terminas en dos horas.*",
-   "pause": 0.45,
-   "bocadillo": "Cinco minutos de móvil."
-  },
-  {
-   "show": "No es la biblioteca. / *Es que allí te ve gente.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Hace un siglo, / en una fábrica cerca de Chicago, / subieron la luz / y los obreros rindieron más. / *La bajaron, y también rindieron más.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Se llama efecto Hawthorne, / por el nombre de la fábrica. / *No era la luz:* / *era saber que alguien los miraba.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Tres formas de aprovecharlo.",
-   "pause": 0.3
-  },
-  {
-   "show": "La primera: // *dile a alguien qué vas a hacer y para cuándo.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Quedar mal contigo mismo es fácil. / *Quedar mal con otro* / *da bastante más vergüenza.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La segunda: // *trabaja donde te vean.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Una biblioteca, una cafetería, / *un compañero en la mesa de al lado.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La tercera: // *enseña cada viernes lo que llevas hecho.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Aunque nadie te lo pida. / *Saber que lo vas a enseñar* / *ya te pone a trabajar el jueves.*",
-   "pause": 0.3
-  },
-  {
-   "show": "A solas te lo perdonas casi todo. / *Con alguien mirando, bastante menos.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Mándaselo a ese amigo / *que estará pendiente de que lo hagas.*",
-   "pause": 0.3
-  }
- ],
- "texto_publicacion": "En casa el informe no avanza; en la biblioteca lo terminas en dos horas. Se llama efecto Hawthorne: no es el sitio, es saber que alguien está mirando. Tres formas de usarlo a tu favor.\n\n#habitos #productividad #psicologia #disciplina",
- "version_anterior": {
-  "fecha": "13-12-2026",
+  "id": "L66",
+  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+  "titulo": "El efecto Hawthorne",
+  "tema": "Hábitos",
+  "idea": "L66, 13-12-2026: reescrito. Efecto Hawthorne (Western Electric, Hawthorne Works, cerca de Chicago, años veinte): subir o bajar la luz mejoraba la producción; la explicación más conocida es que los trabajadores se sabían observados (hoy discutida).",
+  "situacion": "En casa el informe no avanza; en la biblioteca lo terminas en dos horas.",
   "lines": [
-   {
-    "show": "En una fábrica subieron la luz / y se produjo más. / *La bajaron, y también se produjo más.*",
-    "pause": 0.45,
-    "bocadillo": "Que nos están mirando."
-   },
-   {
-    "show": "Se llama efecto Hawthorne, / *por esa fábrica de Chicago* / *que se estudió hace un siglo.*",
-    "pause": 0.3
-   },
-   {
-    "show": "Lo que influía no era la luz: / *era saber que alguien estaba mirando.*",
-    "pause": 0.3
-   },
-   {
-    "show": "Tres formas de usarlo a tu favor.",
-    "pause": 0.3
-   },
-   {
-    "show": "La primera: // *dile a alguien lo que vas a hacer.*",
-    "pause": 0.3,
-    "pausa_media": 0.45
-   },
-   {
-    "show": "Y para cuándo. / *Fallarle a otro cuesta más que fallarte a ti.*",
-    "pause": 0.3
-   },
-   {
-    "show": "La segunda: // *trabaja con gente delante.*",
-    "pause": 0.3,
-    "pausa_media": 0.45
-   },
-   {
-    "show": "En una biblioteca o con un compañero al lado / *avanzas más que en el sofá.*",
-    "pause": 0.3
-   },
-   {
-    "show": "La tercera: // *enseña tus avances cada semana.*",
-    "pause": 0.3,
-    "pausa_media": 0.45
-   },
-   {
-    "show": "Aunque nadie te los pida. / *Basta con saber que los vas a enseñar.*",
-    "pause": 0.3
-   },
-   {
-    "show": "A solas te lo perdonas casi todo. / *Con alguien mirando, bastante menos.*",
-    "pause": 0.3
-   },
-   {
-    "show": "Mándaselo a ese amigo / *con el que te vas a apuntar al gimnasio.*",
-    "pause": 0.3
-   }
+    {
+      "show": "En casa, el informe no avanza. / *En la biblioteca lo terminas en dos horas.*",
+      "pause": 0.45,
+      "bocadillo": "Cinco minutos de móvil."
+    },
+    {
+      "show": "No es la biblioteca. / *Es que allí te ve gente.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Hace un siglo, / en una fábrica cerca de Chicago, / subieron la luz / y los obreros rindieron más. / *La bajaron, y también rindieron más.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Se llama efecto Hawthorne, / por el nombre de la fábrica. / *No era la luz:* / *era saber que alguien los miraba.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Tres formas de aprovecharlo.",
+      "pause": 0.3
+    },
+    {
+      "show": "La primera: // *dile a alguien qué vas a hacer y para cuándo.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Quedar mal contigo mismo es fácil. / *Quedar mal con otro* / *da bastante más vergüenza.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La segunda: // *trabaja donde te vean.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Una biblioteca, una cafetería, / *un compañero en la mesa de al lado.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La tercera: // *enseña cada viernes lo que llevas hecho.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Aunque nadie te lo pida. / *Como el viernes lo enseñas,* / *el jueves ya estás trabajando.*",
+      "pause": 0.3
+    },
+    {
+      "show": "A solas te lo perdonas casi todo. / *Con alguien mirando, bastante menos.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Mándaselo a ese amigo / *que solo rinde en la biblioteca.*",
+      "pause": 0.3
+    }
+  ],
+  "texto_publicacion": "En casa el informe no avanza; en la biblioteca lo terminas en dos horas. Se llama efecto Hawthorne: no es el sitio, es saber que alguien está mirando. Tres formas de usarlo a tu favor.\n\n#habitos #productividad #psicologia #disciplina",
+  "version_anterior": {
+    "fecha": "13-12-2026",
+    "lines": [
+      {
+        "show": "En una fábrica subieron la luz / y se produjo más. / *La bajaron, y también se produjo más.*",
+        "pause": 0.45,
+        "bocadillo": "Que nos están mirando."
+      },
+      {
+        "show": "Se llama efecto Hawthorne, / *por esa fábrica de Chicago* / *que se estudió hace un siglo.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Lo que influía no era la luz: / *era saber que alguien estaba mirando.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Tres formas de usarlo a tu favor.",
+        "pause": 0.3
+      },
+      {
+        "show": "La primera: // *dile a alguien lo que vas a hacer.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Y para cuándo. / *Fallarle a otro cuesta más que fallarte a ti.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La segunda: // *trabaja con gente delante.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "En una biblioteca o con un compañero al lado / *avanzas más que en el sofá.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La tercera: // *enseña tus avances cada semana.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Aunque nadie te los pida. / *Basta con saber que los vas a enseñar.*",
+        "pause": 0.3
+      },
+      {
+        "show": "A solas te lo perdonas casi todo. / *Con alguien mirando, bastante menos.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Mándaselo a ese amigo / *con el que te vas a apuntar al gimnasio.*",
+        "pause": 0.3
+      }
+    ]
+  },
+  "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+  "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio).",
+  "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos). Lector en frío (lector.md): aplicados solo errores de comprensión oída (referentes, cifras sin unidad, contradicciones).",
+  "lector_13_12": [
+    {
+      "linea": 10,
+      "antes": "*Saber que lo vas a enseñar* / *ya te pone a trabajar el jueves.*",
+      "despues": "*Como el viernes lo enseñas,* / *el jueves ya estás trabajando.*"
+    },
+    {
+      "linea": 12,
+      "antes": "*que estará pendiente de que lo hagas.*",
+      "despues": "*que solo rinde en la biblioteca.*"
+    }
   ]
- },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
- "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio).",
- "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

@@ -1,39 +1,28 @@
-# Lector en frío, L71 (28-11-2026)
+# Lector en frío, 13-12-2026
 
-Nota: 8/10.
+**1. De qué va.** Va del efecto halo: una cualidad que te gusta de alguien te hace suponer que tiene todas las demás. Me llevo tres reglas para que no me engañe: separar lo que he visto de lo que supongo, pedir una prueba y puntuar cada cosa por separado.
 
-## 1. De qué va
+**2. Frase a frase.**
+- «Entrevistas a alguien… ya has decidido que vale.» Clarísimo. Me sitúa como entrevistador.
+- Bocadillo «Este me encanta.» Encaja sin voz.
+- «Se llama efecto halo…» Se entiende bien. Es el concepto con nombre.
+- «Lo describió un psicólogo en 1920.» Bien, aunque sin nombre suena vago.
+- «Los oficiales veían a los soldados con buena planta también más listos y mejores mandos.» **Aquí me pierdo.** De oído, «veían a… también más listos» se tuerce: tengo que reordenarla en la cabeza y para entonces la voz ya va por la frase siguiente. Tampoco se dice que esos oficiales fueran los del estudio.
+- «Tres reglas para que no te engañe.» El sujeto implícito (el efecto) se deduce, sin problema.
+- Primera regla, con el ejemplo de puntual / sabe trabajar: muy clara, la mejor del vídeo.
+- Segunda regla: clara. «Un encargo de una tarde» se entiende.
+- Tercera regla: «Primero el trato, después el resultado.» ¿Qué resultado? Supongo que el de la prueba, pero no lo une nada.
+- «Funciona también al revés…» Se entiende, aunque llega después de las reglas, como algo añadido.
+- Cierre: se entiende, pero no vuelve a la entrevista del gancho.
 
-Que alguien te caiga bien no demuestra que trabaje bien (efecto halo), y me llevo tres reglas para no confundirlo: separar lo visto de lo supuesto, pedir una prueba y puntuar trato y resultado aparte. Lo sabría contar.
+**3. Gancho.** Funciona: es una escena que reconozco y lleva una pequeña acusación («ya has decidido»). Parece dirigido a quien contrata; si no he hecho entrevistas, me engancha algo menos. El vídeo cumple lo que promete.
 
-## 2. Frase a frase
+**4. Cuándo lo dejaría.** Hacia el segundo 12-14, en la frase de los oficiales, si me cuesta seguirla. Si aguanto, llego al final, porque «Tres reglas» me vuelve a enganchar.
 
-- Gancho: se entiende a la primera y me reconozco. El bocadillo refuerza, no hace falta para entender.
-- «Se llama efecto halo: una cualidad que ves a simple vista…»: claro. Definición corta y bien puesta.
-- «Lo describió un psicólogo en 1920 con oficiales que puntuaban a sus soldados»: aquí me pierdo un poco. Oigo oficiales y soldados, pero no qué pasó ni qué se descubrió. Queda como dato suelto.
-- «Tres reglas para que no te engañe»: tras la frase del psicólogo, «te engañe» tarda un instante en volver al efecto halo. Se salva.
-- Primera regla: la idea es clara. «Que es puntual y habla bien lo has visto» cuesta de oído: empieza por «Que…» y hasta el final no sé qué se dice de ello. Con voz plana, más.
-- Segunda regla: la más clara y la más útil. «Un encargo corto» se entiende.
-- Tercera regla: se entiende, pero se parece mucho a la primera (separar). «Sin que una nota arrastre a la otra» es algo abstracto, aunque se sigue.
-- Cierre: vuelve al gancho, limpio. El envío funciona.
+**5. Frases que más fallan.**
+- «Los oficiales veían a los soldados con buena planta también más listos y mejores mandos.» Tiene una sintaxis de texto escrito y no se sigue de oído. Propuesta: «Pidió a unos oficiales que puntuaran a sus soldados: a los de buena planta los veían también más listos.»
+- «Lo describió un psicólogo en 1920.» Sin nombre no da autoridad. Propuesta: «Lo describió el psicólogo Edward Thorndike en 1920.»
+- «Primero el trato, después el resultado, y que una nota no arrastre a la otra.» A «el resultado» le falta el referente. Propuesta: «…después el resultado de la prueba…»
+- «Mándaselo a ese amigo que se fía de cualquiera que le caiga bien.» Se entiende, pero se aleja de la entrevista. Es un detalle menor.
 
-No hay nada que dependa de la imagen.
-
-## 3. El gancho
-
-Me quedo: es una afirmación sobre mí y es verdad. No sé del todo a quién va (¿quien contrata, quien elige compañero, quien busca un fontanero?), pero me vale para cualquiera. Cumple lo que promete.
-
-## 4. Dónde dejaría de ver
-
-Si lo dejo, en el segundo 12-15, en la frase de 1920: es el único momento sin utilidad inmediata. Si paso de ahí, llego al final.
-
-## 5. Frases que más fallan
-
-1. «Lo describió un psicólogo en 1920 con oficiales que puntuaban a sus soldados.» No dice qué vio. Propuesta: «Lo describió un psicólogo en 1920: los oficiales ponían mejor nota en todo a los soldados con buena planta.»
-2. «Que es puntual y habla bien lo has visto.» Orden difícil de oído. Propuesta: «Has visto que es puntual y que habla bien.»
-3. «Tres reglas para que no te engañe.» Referente algo lejano. Propuesta: «Tres reglas para que el efecto halo no te engañe.»
-4. «Primero el trato y después el resultado, sin que una nota arrastre a la otra.» Abstracta y repite la primera regla. Propuesta: «Una nota para el trato y otra para el resultado.»
-
-## 6. Nota
-
-8/10. Se entiende solo oyéndolo; fallos menores, ninguno impide seguir el vídeo.
+**6. Nota: 8/10.**

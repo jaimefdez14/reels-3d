@@ -1,39 +1,26 @@
-# Lector en frío, L66 (28-11-2026)
+# Lector en frío, 13-12-2026
 
-Nota: 8/10.
+**1. De qué va.** Rindes más cuando alguien te ve (el efecto Hawthorne), y hay tres formas de usarlo: contarle a alguien qué vas a hacer y para cuándo, trabajar donde te vean y enseñar cada viernes lo que llevas hecho. Me llevo esas tres cosas.
 
-## 1. De qué va
+**2. Por bloques.**
+- «En casa, el informe no avanza. En la biblioteca lo terminas en dos horas.» Lo entiendo: me ha pasado. «El informe» sirve, aunque suena más a trabajo que a estudios.
+- Bocadillo «Cinco minutos de móvil.»: solo funciona si se ve que el muñeco está en casa. Si sale mientras la voz habla de la biblioteca, no sé si se distrae en casa o en la biblioteca. Depende de la imagen.
+- «No es la biblioteca. Es que allí te ve gente.» Clara. Es el giro.
+- Fábrica cerca de Chicago, sube la luz, baja la luz, rinden más igual. Se entiende bien porque la paradoja es sencilla. Con «por el nombre de la fábrica» oigo «Hawthorne», pero con voz sintética no sabría escribirlo. Da igual.
+- «No era la luz: era saber que alguien los miraba.» Clara. Une la historia con el gancho.
+- La primera y la segunda: claras. Lo de «quedar mal contigo mismo / con otro» funciona.
+- La tercera: «ya te pone a trabajar el jueves» me obliga a pensar medio segundo (si lo enseñas el viernes, el jueves te pones las pilas). Hay un pequeño salto, pero se pilla.
+- El cierre que vuelve a «a solas te lo perdonas casi todo»: bien.
+- «Mándaselo a ese amigo que estará pendiente de que lo hagas»: «lo hagas» no tiene un referente claro (¿hacer qué? ¿el informe? ¿lo que le has dicho?). Y no queda claro si se lo mando para que me vigile o porque él lo necesita.
 
-Rendimos más cuando sabemos que alguien nos mira (efecto Hawthorne), y me llevo tres maneras de aprovecharlo: decir a alguien lo que voy a hacer y para cuándo, trabajar con gente delante y enseñar mis avances cada semana. Lo sabría contar después.
+**3. Gancho.** Me quedo: la comparación casa/biblioteca la reconozco al instante y quiero saber por qué pasa. Va dirigido a quien trabaja o estudia y procrastina en casa. El vídeo cumple lo que promete.
 
-## 2. Bloque a bloque
+**4. Abandono.** Hacia el segundo 12-15, en «Hace un siglo, en una fábrica cerca de Chicago», hay un pequeño riesgo: suena a clase de historia. La paradoja de la luz me retiene. Probablemente lo vería entero.
 
-- **«En una fábrica subieron la luz y se produjo más. La bajaron, y también.»** Lo entiendo: con más luz y con menos, se produjo más. «Y también» es muy elíptico para una voz plana; si me distraigo medio segundo, no sé qué «también».
-- **Bocadillo «Que nos están mirando.»** Se entiende y adelanta la respuesta. No hace falta para seguir la voz.
-- **«Se llama efecto Hawthorne, por esa fábrica de Chicago que se estudió hace un siglo.»** Claro. El nombre, dicho por una voz sintética en castellano, no lo retendría; no impide entender.
-- **«Lo que influía no era la luz: era saber que alguien estaba mirando.»** La frase más clara del vídeo. Aquí lo entiendo todo.
-- **«Tres formas de usarlo a tu favor.»** Bien, aunque no dice para qué: deduzco que para cumplir lo que me propongo.
-- **La primera.** Clara. «Fallarle a otro cuesta más que fallarte a ti» se entiende a la primera.
-- **La segunda.** Clara y con imagen (biblioteca, sofá).
-- **La tercera.** La más floja: «tus avances» ¿de qué?, ¿a quién se los enseño? «Basta con saber que los vas a enseñar» repite el verbo y queda abstracto.
-- **«A solas te lo perdonas casi todo. Con alguien mirando, bastante menos.»** Se entiende; buen resumen.
-- **Envío.** Se entiende y enlaza con la primera forma. El gimnasio aparece de nuevas, pero funciona.
+**5. Frases que más fallan.**
+- «Mándaselo a ese amigo que estará pendiente de que lo hagas.»: el objeto de «lo hagas» es vago y el envío es ambiguo. Propuesta: «Mándaselo al amigo al que vas a contarle tu plazo».
+- «Saber que lo vas a enseñar ya te pone a trabajar el jueves.»: el salto al jueves se entiende con retraso. Propuesta: «Como lo enseñas el viernes, el jueves ya estás trabajando».
+- Bocadillo «Cinco minutos de móvil.»: sin la imagen de casa no se sabe dónde ocurre. Que salga cuando se ve claramente que está en casa.
+- «Se llama efecto Hawthorne, por el nombre de la fábrica.»: es correcta, pero con voz plana el nombre se pierde. No es grave.
 
-## 3. El gancho
-
-Me quedo: es una pequeña paradoja y se resuelve pronto. No dice a quién va dirigido hasta «a tu favor» (segundo 15, más o menos). Cumple lo que promete.
-
-## 4. Dónde lo dejaría
-
-Si acaso, hacia el segundo 8-10, en la frase de Chicago: es dato de contexto y todavía no sé qué gano yo. Superado eso, llego al final.
-
-## 5. Frases que más fallan
-
-1. **«La bajaron, y también.»** Demasiado elíptica al oído. Propuesta: «La bajaron, y se produjo más todavía» o «La bajaron, y volvió a subir la producción».
-2. **«La tercera: enseña tus avances cada semana.»** Falta a quién. Propuesta: «enséñale a alguien tus avances cada semana».
-3. **«Tres formas de usarlo a tu favor.»** No dice para qué. Propuesta: «Tres formas de usarlo para cumplir lo que te propones».
-4. **«por esa fábrica de Chicago que se estudió hace un siglo.»** Larga para lo que aporta. Propuesta: «por una fábrica de Chicago, hace un siglo».
-
-## 6. Nota
-
-8/10. Se entiende solo oyendo; ningún punto depende de la imagen.
+**6. Nota:** 8/10.

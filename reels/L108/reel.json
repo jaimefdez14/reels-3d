@@ -1,117 +1,125 @@
 {
- "id": "L108",
- "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
- "titulo": "El sesgo del statu quo",
- "tema": "Trabajo",
- "idea": "L108, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md). Reescrito el 13-12-2026.",
- "situacion": "Llevas cinco años en un trabajo que no te gusta y este año tampoco vas a mirar ofertas.",
- "lines": [
-  {
-   "show": "Llevas cinco años en un trabajo / que no te gusta. / *Y este año tampoco vas a mirar ofertas.*",
-   "pause": 0.45,
-   "bocadillo": "Mejor lo malo conocido."
-  },
-  {
-   "show": "No es que estés bien. / *Es que cambiar da pereza.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Se llama sesgo del statu quo. / *Dos economistas lo midieron en 1988:* / *lo que ya tienes te parece mejor* / *solo porque es lo que tienes.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Tres preguntas para hacerte una vez al año.",
-   "pause": 0.3
-  },
-  {
-   "show": "La primera: // *¿volvería a elegir este trabajo hoy?*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Si te lo ofrecieran mañana, / ¿dirías que sí? / *Si la respuesta es no, te quedas por inercia.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La segunda: // *¿qué he aprendido este año?*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Si tu currículum no ha cambiado / en doce meses, / *tú tampoco.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La tercera: // *¿cuánto me pagarían fuera?*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Haz dos entrevistas al año, / aunque no pienses irte. / *Con esa cifra,* / *hablas con tu jefe de otra manera.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Quedarte también es una decisión. / *Que sea tuya, no de la pereza.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Mándaselo a ese amigo / *que lleva años diciendo que se va a ir.*",
-   "pause": 0.3
-  }
- ],
- "texto_publicacion": "Llevas cinco años en un trabajo que no te gusta y este año tampoco vas a mirar ofertas. Se llama sesgo del statu quo y lo midieron dos economistas en 1988. Tres preguntas para hacerte una vez al año.\n\n#trabajo #carrera #decisiones #crecimientopersonal",
- "version_anterior": {
-  "fecha": "13-12-2026",
+  "id": "L108",
+  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+  "titulo": "El sesgo del statu quo",
+  "tema": "Trabajo",
+  "idea": "L108, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md). Reescrito el 13-12-2026.",
+  "situacion": "Llevas cinco años en un trabajo que no te gusta y este año tampoco vas a mirar ofertas.",
   "lines": [
-   {
-    "show": "Te quedas en un trabajo / *solo porque cambiar da pereza.*",
-    "pause": 0.45,
-    "bocadillo": "Mejor lo malo conocido."
-   },
-   {
-    "show": "Se llama sesgo del statu quo. / *Lo midieron dos economistas en 1988:* / *la opción que ya tienes parece mejor solo por ser la tuya.*",
-    "pause": 0.3
-   },
-   {
-    "show": "Tres preguntas para hacerte cada año.",
-    "pause": 0.3
-   },
-   {
-    "show": "La primera: // *¿volvería a elegir este trabajo hoy?*",
-    "pause": 0.3,
-    "pausa_media": 0.45
-   },
-   {
-    "show": "Si no, / *te quedas por pereza.*",
-    "pause": 0.3
-   },
-   {
-    "show": "La segunda: // *¿qué he aprendido este año?*",
-    "pause": 0.3,
-    "pausa_media": 0.45
-   },
-   {
-    "show": "Si no has aprendido nada, / *ese año lo has perdido.*",
-    "pause": 0.3
-   },
-   {
-    "show": "La tercera: // *¿cuánto me pagarían fuera?*",
-    "pause": 0.3,
-    "pausa_media": 0.45
-   },
-   {
-    "show": "Haz dos entrevistas y entérate de cuánto te ofrecen. / *Con esa cifra, hablas con tu jefe de otra manera.*",
-    "pause": 0.3
-   },
-   {
-    "show": "Quedarte también es una decisión.",
-    "pause": 0.3
-   },
-   {
-    "show": "Mándaselo a ese amigo / *que lleva años diciendo que se va a ir.*",
-    "pause": 0.3
-   }
-  ]
- },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
+    {
+      "show": "Llevas cinco años en un trabajo / que no te gusta. / *Y este año tampoco vas a mirar ofertas.*",
+      "pause": 0.45,
+      "bocadillo": "Mejor lo malo conocido."
+    },
+    {
+      "show": "No es que estés bien. / *Es que cambiar da pereza.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Se llama sesgo del statu quo. / *Dos economistas lo midieron en 1988:* / *lo que ya tienes te parece mejor* / *solo porque es lo que tienes.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Tres preguntas para hacerte una vez al año.",
+      "pause": 0.3
+    },
+    {
+      "show": "La primera: // *¿volvería a elegir este trabajo hoy?*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Si te lo ofrecieran mañana, / ¿dirías que sí? / *Si la respuesta es no, te quedas por inercia.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La segunda: // *¿qué he aprendido este año?*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Si tu currículum no ha cambiado / en doce meses, / *tú tampoco.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La tercera: // *¿cuánto me pagarían fuera?*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Haz dos entrevistas al año, / aunque no pienses irte. / *Con lo que te ofrezcan fuera,* / *hablas con tu jefe de otra manera.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Quedarte también es una decisión. / *Que sea tuya, no de la pereza.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Mándaselo a ese amigo / *que lleva años diciendo que se va a ir.*",
+      "pause": 0.3
+    }
+  ],
+  "texto_publicacion": "Llevas cinco años en un trabajo que no te gusta y este año tampoco vas a mirar ofertas. Se llama sesgo del statu quo y lo midieron dos economistas en 1988. Tres preguntas para hacerte una vez al año.\n\n#trabajo #carrera #decisiones #crecimientopersonal",
+  "version_anterior": {
+    "fecha": "13-12-2026",
+    "lines": [
+      {
+        "show": "Te quedas en un trabajo / *solo porque cambiar da pereza.*",
+        "pause": 0.45,
+        "bocadillo": "Mejor lo malo conocido."
+      },
+      {
+        "show": "Se llama sesgo del statu quo. / *Lo midieron dos economistas en 1988:* / *la opción que ya tienes parece mejor solo por ser la tuya.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Tres preguntas para hacerte cada año.",
+        "pause": 0.3
+      },
+      {
+        "show": "La primera: // *¿volvería a elegir este trabajo hoy?*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Si no, / *te quedas por pereza.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La segunda: // *¿qué he aprendido este año?*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Si no has aprendido nada, / *ese año lo has perdido.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La tercera: // *¿cuánto me pagarían fuera?*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Haz dos entrevistas y entérate de cuánto te ofrecen. / *Con esa cifra, hablas con tu jefe de otra manera.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Quedarte también es una decisión.",
+        "pause": 0.3
+      },
+      {
+        "show": "Mándaselo a ese amigo / *que lleva años diciendo que se va a ir.*",
+        "pause": 0.3
+      }
+    ]
+  },
+  "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+  "lector_13_12": [
+    {
+      "linea": 9,
+      "antes": "*Con esa cifra,* / *hablas con tu jefe de otra manera.*",
+      "despues": "*Con lo que te ofrezcan fuera,* / *hablas con tu jefe de otra manera.*"
+    }
+  ],
+  "revision_13_12": " Lector en frío (lector.md): aplicados solo errores de comprensión oída (referentes, cifras sin unidad, contradicciones)."
 }

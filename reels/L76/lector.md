@@ -1,36 +1,26 @@
-# Lector en frío, L76 (28-11-2026)
+# Lector en frío, 13-12-2026
 
-Nota: 8/10.
+**1. De qué va y qué me llevo.** Lo barato puede salir caro: hay que mirar cuánto cuesta cada uso, no el precio. Me llevo tres reglas: calcula los usos antes de comprar, gasta más en lo que usas a diario y alquila o pide prestado lo que usarás una vez.
 
-## 1. De qué va
+**2. Frase a frase.**
+- Zapatillas de 30 € que se rompen a los tres meses: claro y reconocible.
+- El bocadillo «Las baratas, que son iguales» se entiende sin voz como lo que pensaba el personaje al comprar. Si no lo leo, no pierdo nada.
+- «Las de 90 te habrían durado dos años»: claro, porque «las de» remite a las zapatillas.
+- «Casi tres veces más caras»: me lo creo, pero no lo puedo comprobar de oído (son 10 € al mes frente a unos 3,75 €). Es un salto para el que va con prisa; el dato vale.
+- «Coste por uso: lo que pagas, dividido entre las veces que lo usas»: muy claro. Es el concepto.
+- Regla 1: clara. En «Si no sabes cuándo te lo vas a poner, ya tienes la respuesta», la respuesta (no lo compres) hay que deducirla. Funciona, pero «poner» deja fuera lo que no es ropa.
+- Regla 2: clara. «Unos zapatos de 120 euros… menos de 20 céntimos al día en dos años» es la tercera cifra del vídeo. Se entiende, pero ya voy cargado de números. El cambio de «zapatillas» a «zapatos» no confunde.
+- Regla 3 y el traje de boda: es la regla más clara de las tres.
+- Cierre: vuelve bien al gancho. El envío al amigo de «la etiqueta puesta» enlaza con la regla 1, no con las zapatillas, pero se reconoce al momento.
 
-Lo barato no es lo que cuesta poco sino lo que usas mucho: divide el precio entre las veces que lo vas a usar antes de comprar. Lo sabría contar después de oírlo una vez.
+**3. Gancho.** La primera frase es una situación plana: me quedo por lo reconocible, no por la tensión. La tensión llega en la tercera frase («casi tres veces más caras»), hacia el segundo 6. Se ve que va dirigido a cualquiera que compra barato. El vídeo cumple lo que promete.
 
-## 2. Frase a frase
+**4. Cuándo dejaría de verlo.** Hacia el segundo 3 o 4 si la segunda frase no me engancha. Pasado el «casi tres veces más caras», lo veo entero.
 
-- **Gancho** («Un abrigo de 200 euros puede salirte más barato que uno de 50»): se entiende y contradice lo que creo. El bocadillo «El barato, que es lo mismo» acompaña, pero no hace falta para seguir la voz.
-- **«Se llama coste por uso: lo que pagas, dividido entre las veces que lo usas»**: clarísimo.
-- **«El de 200, en 200 días, sale a un euro. El de 50, en diez días, sale a cinco»**: la cuenta se sigue de oído. Me pierdo un poco en el porqué: nadie me dice por qué el barato solo se usa diez días (¿se rompe?, ¿no me gusta?). «En diez días» suena a plazo, no a «te lo pones diez veces». Y falta «por día» o «por uso» tras «un euro».
-- **Primera regla**: se entiende. «Ya tienes la respuesta» obliga a deducir que la respuesta es «no lo compres»; con voz plana pasa rápido.
-- **Segunda regla**: la más clara; colchón, zapatos y silla se ven sin imagen. «Se amortiza solo» vale.
-- **Tercera regla** («lo de una vez, alquilado o prestado»): sin verbo y con «lo de una vez», de oído cuesta; lo entiendo solo cuando llega el traje de boda.
-- **Cierre**: «Barato no es lo que cuesta poco: es lo que se usa mucho» es la mejor frase y vuelve al gancho. El envío al amigo del armario sin estrenar es reconocible.
+**5. Frases que más fallan.**
+- «Te compras unas zapatillas de 30 euros y a los tres meses se rompen.» La cifra que sorprende no está en el arranque. Propuesta: abrir con «Las zapatillas de 30 euros te salen casi tres veces más caras que las de 90.»
+- «Las baratas te han salido casi tres veces más caras.» No se puede comprobar de oído; con el motivo dentro («por cada mes que te duran») se entendería mejor.
+- «Si no sabes cuándo te lo vas a poner, ya tienes la respuesta.» La conclusión queda implícita y la regla se limita a la ropa. Propuesta: «…no lo compres.»
+- «…salen a menos de 20 céntimos al día en dos años.» Es mucha cifra seguida y la voz plana la aplana más. Aun así se entiende.
 
-## 3. El gancho
-
-Me quedo: cifra concreta y contradicción. Va dirigido a cualquiera que compra ropa o cosas; cumple lo que promete en los primeros diez segundos.
-
-## 4. Dónde dejaría de ver
-
-No lo dejo. El punto más flojo es hacia el segundo 15-18, en las dos cuentas seguidas: si no las pillo, sigo por el «Tres reglas».
-
-## 5. Frases que más fallan
-
-1. «El de 50, en diez días, sale a cinco.» No se dice por qué solo diez ni cinco qué. Propuesta: «El de 50, si solo te lo pones diez días, sale a cinco euros cada vez.»
-2. «La tercera: lo de una vez, alquilado o prestado.» Elíptica para el oído. Propuesta: «La tercera: lo que vas a usar una sola vez, alquílalo o pídelo prestado.»
-3. «Si no sabes cuándo te lo vas a poner, ya tienes la respuesta.» La respuesta queda implícita. Propuesta: «…no lo compres.»
-4. «El de 200, en 200 días, sale a un euro.» Menor: añadir «al día».
-
-## 6. Nota
-
-8/10. Se entiende solo oyendo; los fallos son de precisión, no de comprensión.
+**6. Nota:** 8/10.

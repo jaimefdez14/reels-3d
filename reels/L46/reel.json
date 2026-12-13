@@ -1,122 +1,129 @@
 {
- "id": "L46",
- "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
- "titulo": "El efecto de dotación",
- "tema": "Negocio",
- "idea": "L46, 27-11-2026: Jaime «genera nuevos guiones». Ganchos con cifra o situación general (docs/METRICAS-2026-11-24.md), herramienta de pasos y cierre a un amigo. Guion en texto, sin escena ni voz. Reescrito el 13-12-2026.",
- "situacion": "Llevas meses con el coche anunciado: te escriben, preguntan el precio y desaparecen.",
- "lines": [
-  {
-   "show": "Llevas tres meses con el coche anunciado. / *Te escriben, preguntan el precio* / *y desaparecen.*",
-   "pause": 0.45,
-   "bocadillo": "Vale mucho más."
-  },
-  {
-   "show": "El problema no es el coche: / *es que es tuyo.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Se llama efecto de dotación: / *lo que tienes te parece que vale más / solo por tenerlo.*",
-   "pause": 0.3
-  },
-  {
-   "show": "En un experimento famoso con tazas de café, / *los dueños pedían más del doble / de lo que ofrecían los compradores.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Tres reglas para ponerle precio.",
-   "pause": 0.3
-  },
-  {
-   "show": "La primera: // *mira por cuánto se vende, / no por cuánto se anuncia.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "En un anuncio / se puede pedir lo que se quiera. / *El precio de verdad es el que alguien paga.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La segunda: // *pregúntate si lo comprarías tú.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Si ese anuncio fuera de otro, / ¿pagarías lo que pides? / *Si dudas, ya tienes la respuesta.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La tercera: // *ponle fecha de caducidad a tu precio.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Si en dos semanas no hay ninguna oferta, / *bájalo un diez por ciento y vuelve a probar.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Los recuerdos que tienes en ese coche / *no los paga nadie.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Mándaselo a ese amigo / *que lleva meses con el coche en venta.*",
-   "pause": 0.3
-  }
- ],
- "texto_publicacion": "Llevas tres meses con el coche anunciado: te escriben, preguntan el precio y desaparecen. El problema no es el coche: es que es tuyo. Se llama efecto de dotación. Tres reglas para ponerle precio a lo que vendes.\n\n#psicologia #dinero #negocios #consumo",
- "version_anterior": {
-  "fecha": "13-12-2026",
+  "id": "L46",
+  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+  "titulo": "El efecto de dotación",
+  "tema": "Negocio",
+  "idea": "L46, 27-11-2026: Jaime «genera nuevos guiones». Ganchos con cifra o situación general (docs/METRICAS-2026-11-24.md), herramienta de pasos y cierre a un amigo. Guion en texto, sin escena ni voz. Reescrito el 13-12-2026.",
+  "situacion": "Llevas meses con el coche anunciado: te escriben, preguntan el precio y desaparecen.",
   "lines": [
-   {
-    "show": "Cuando vendes tu coche, / *pides más de lo que pagarías por uno igual.*",
-    "pause": 0.45,
-    "bocadillo": "Vale mucho más."
-   },
-   {
-    "show": "Se llama efecto de dotación: / *en un experimento con tazas, los dueños / pedían más del doble de lo que / ofrecían los compradores.*",
-    "pause": 0.3
-   },
-   {
-    "show": "Tres reglas para ponerle precio a tu coche.",
-    "pause": 0.3
-   },
-   {
-    "show": "La primera: // *mira lo que se ha vendido, no lo que se pide.*",
-    "pause": 0.3,
-    "pausa_media": 0.45
-   },
-   {
-    "show": "Un anuncio puede tener cualquier precio. / *Lo que cuenta es por cuánto se vende.*",
-    "pause": 0.3
-   },
-   {
-    "show": "La segunda: // *pregúntate si lo comprarías hoy a ese precio.*",
-    "pause": 0.3,
-    "pausa_media": 0.45
-   },
-   {
-    "show": "Si tú no lo pagas, / *no esperes que lo pague otro.*",
-    "pause": 0.3
-   },
-   {
-    "show": "La tercera: // *ponle fecha límite al precio.*",
-    "pause": 0.3,
-    "pausa_media": 0.45
-   },
-   {
-    "show": "Si en dos semanas no te ha llegado ninguna oferta, / *baja el precio un diez por ciento y vuelve a probar.*",
-    "pause": 0.3
-   },
-   {
-    "show": "Lo que tienes siempre vale más para ti / *que para quien lo mira desde fuera.*",
-    "pause": 0.3
-   },
-   {
-    "show": "Mándaselo a ese amigo / *que lleva meses con el coche en venta.*",
-    "pause": 0.3
-   }
+    {
+      "show": "Llevas tres meses con el coche anunciado. / *Te escriben, preguntan el precio* / *y desaparecen.*",
+      "pause": 0.45,
+      "bocadillo": "Vale mucho más."
+    },
+    {
+      "show": "El problema no es el coche: / *es que es tuyo.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Se llama efecto de dotación: / *lo que tienes te parece que vale más / solo por tenerlo.*",
+      "pause": 0.3
+    },
+    {
+      "show": "En un experimento famoso con tazas de café, / *los dueños pedían más del doble / de lo que ofrecían los compradores.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Tres reglas para ponerle precio.",
+      "pause": 0.3
+    },
+    {
+      "show": "La primera: // *mira por cuánto se venden / los coches como el tuyo,* / *no por cuánto se anuncian.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "En un anuncio / se puede pedir lo que se quiera. / *El precio de verdad es el que alguien paga.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La segunda: // *pregúntate si lo comprarías tú.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Si ese anuncio fuera de otro, / ¿pagarías lo que pides? / *Si dudas, ya tienes la respuesta.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La tercera: // *ponle fecha de caducidad a tu precio.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Si en dos semanas no hay ninguna oferta, / *bájalo un diez por ciento y vuelve a probar.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Los recuerdos que tienes en ese coche / *no los paga nadie.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Mándaselo a ese amigo / *que lleva meses con el coche en venta.*",
+      "pause": 0.3
+    }
+  ],
+  "texto_publicacion": "Llevas tres meses con el coche anunciado: te escriben, preguntan el precio y desaparecen. El problema no es el coche: es que es tuyo. Se llama efecto de dotación. Tres reglas para ponerle precio a lo que vendes.\n\n#psicologia #dinero #negocios #consumo",
+  "version_anterior": {
+    "fecha": "13-12-2026",
+    "lines": [
+      {
+        "show": "Cuando vendes tu coche, / *pides más de lo que pagarías por uno igual.*",
+        "pause": 0.45,
+        "bocadillo": "Vale mucho más."
+      },
+      {
+        "show": "Se llama efecto de dotación: / *en un experimento con tazas, los dueños / pedían más del doble de lo que / ofrecían los compradores.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Tres reglas para ponerle precio a tu coche.",
+        "pause": 0.3
+      },
+      {
+        "show": "La primera: // *mira lo que se ha vendido, no lo que se pide.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Un anuncio puede tener cualquier precio. / *Lo que cuenta es por cuánto se vende.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La segunda: // *pregúntate si lo comprarías hoy a ese precio.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Si tú no lo pagas, / *no esperes que lo pague otro.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La tercera: // *ponle fecha límite al precio.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Si en dos semanas no te ha llegado ninguna oferta, / *baja el precio un diez por ciento y vuelve a probar.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Lo que tienes siempre vale más para ti / *que para quien lo mira desde fuera.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Mándaselo a ese amigo / *que lleva meses con el coche en venta.*",
+        "pause": 0.3
+      }
+    ]
+  },
+  "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+  "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos). Lector en frío (lector.md): aplicados solo errores de comprensión oída (referentes, cifras sin unidad, contradicciones).",
+  "lector_13_12": [
+    {
+      "linea": 5,
+      "antes": "*mira por cuánto se vende, / no por cuánto se anuncia.*",
+      "despues": "*mira por cuánto se venden / los coches como el tuyo,* / *no por cuánto se anuncian.*"
+    }
   ]
- },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
- "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

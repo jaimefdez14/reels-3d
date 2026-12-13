@@ -1,63 +1,27 @@
-# Lector en frío, L108 (04-12-2026)
+# Lector en frío, 13-12-2026
 
-Nota: 7/10.
+**1. En una frase.** Si sigues en un trabajo que no te gusta, a lo mejor no es porque estés bien, sino por pereza (el sesgo del statu quo). Me llevo tres preguntas para hacerme una vez al año: ¿lo volvería a elegir?, ¿qué he aprendido?, ¿cuánto me pagarían fuera?
 
-## 1. De qué va y qué me llevo
-De por qué seguimos en un trabajo por pura inercia (el sesgo del statu quo) y tres preguntas para hacerse cada año y decidir si quedarse: ¿lo volvería a elegir?, ¿qué he aprendido?, ¿cuánto me pagarían fuera?
+**2. Frase a frase.**
+- «Llevas cinco años… tampoco vas a mirar ofertas»: claro. Me habla a mí.
+- «No es que estés bien. Es que cambiar da pereza»: claro y con fuerza.
+- «Se llama sesgo del statu quo»: se entiende. Con voz sintética, «statu quo» puede sonar raro, pero el contexto lo salva.
+- «Dos economistas lo midieron en 1988: lo que ya tienes te parece mejor…»: se entiende. El orden chirría un poco: primero «lo midieron» y después qué es. El dato de 1988 sin nombres suena algo vago, pero da autoridad.
+- «Tres preguntas para hacerte una vez al año»: anuncio claro.
+- Primera: se entiende. Paso de «volvería» (yo) a «si te lo ofrecieran» (tú) dentro de la misma pregunta; al oírlo no confunde, pero es un pequeño salto.
+- Segunda: «Si tu currículum no ha cambiado en doce meses, tú tampoco». Muy buena.
+- Tercera: «Haz dos entrevistas al año…» se entiende. «Con esa cifra» queda algo lejos de «¿cuánto me pagarían fuera?», porque en medio va lo de las entrevistas, pero se recupera.
+- Cierre: «Quedarte también es una decisión. Que sea tuya, no de la pereza» vuelve al gancho. Bien.
+- El bocadillo «Mejor lo malo conocido» refuerza la idea; si no lo ves, no pierdes nada.
 
-## 2. Frase a frase
-- «Te quedas en un trabajo solo porque cambiar da pereza.» Clara. Me habla a mí, que tengo trabajo. Suena a acusación, funciona.
-- «Se llama sesgo del statu quo.» Clara: le pone nombre a lo anterior.
-- «Lo midieron dos economistas en 1988: la opción que ya tienes parece mejor solo por ser la tuya.» Se entiende. El año y «dos economistas» dan autoridad sin nombres que no retendría.
-- «Tres preguntas para hacerte cada año.» Clara, anuncia la lista.
-- «La primera: ¿volvería a elegirlo hoy? Si no, ya tienes una respuesta.» La pregunta se entiende (elegir el trabajo). «Ya tienes una respuesta» es vaga: ¿respuesta a qué? Nadie ha planteado la pregunta de fondo («¿me voy o me quedo?»). Suena a frase hecha y no dice nada.
-- «La segunda: ¿qué he aprendido este año? Si no has aprendido nada, estás perdiendo tiempo, no solo sueldo.» Salto: «no solo sueldo» da por hecho que ya pierdo sueldo, y eso no se ha dicho todavía (lo insinúa la tercera). Oyéndolo, me paro a pensar y pierdo el hilo.
-- «La tercera: ¿cuánto me pagarían fuera? Pregunta en dos entrevistas.» Ambigua al oído: ¿hacer dos entrevistas?, ¿preguntar algo en dos entrevistas? Con voz plana, «Pregunta» puede sonar a sustantivo. Entiendo la idea tras un segundo, pero cuesta.
-- «Con esa cifra, la conversación es otra.» ¿Qué conversación? No hay referente: no se ha hablado de jefe ni de negociar. Lo intuyo (pedir subida), pero lo pongo yo.
-- «Quedarte también es una decisión.» Buen cierre, vuelve a la pereza del gancho.
-- «Mándaselo a ese amigo que lleva años diciendo que se va a ir.» Clara y reconocible.
+**3. Gancho.** Me quedo si encajo. «Cinco años» es concreto y engancha a quien está así, aunque puede echar a quien lleva dos. Sé a quién va dirigido: a quien está estancado en su trabajo. El vídeo cumple lo que promete.
 
-## 3. Gancho
-Sí me retiene: es directo y me señala. Va a gente con trabajo estable que no se mueve. El vídeo cumple: nombra el mecanismo y da herramienta.
+**4. Abandono.** Hacia el segundo 8-10, en «Dos economistas lo midieron en 1988», si el dato me suena a teoría. Si paso de ahí, la lista me retiene hasta el final.
 
-## 4. Dónde dejaría de ver
-Hacia el segundo 30-35, en «Pregunta en dos entrevistas / la conversación es otra», si me pierdo; aunque al ser el último punto, probablemente aguanto hasta el final.
+**5. Frases que más fallan.**
+- «Dos economistas lo midieron en 1988: lo que ya tienes te parece mejor solo porque es lo que tienes.» Primero llega «lo midieron» y después la definición. Propuesta: decir primero la definición y después el dato.
+- «¿volvería a elegir este trabajo hoy? Si te lo ofrecieran mañana…» Cambia de «yo» a «tú» y repite la idea («hoy» y «mañana»). Funciona, pero sobra un poco.
+- «Con esa cifra, hablas con tu jefe de otra manera.» El referente queda lejos. Propuesta: «Con lo que te ofrezcan fuera, hablas con tu jefe de otra manera».
+- «Llevas cinco años…»: la cifra exacta puede excluir a parte del público. Es poca cosa.
 
-## 5. Frases que fallan
-1. «Si no, ya tienes una respuesta.» Vaga, sin pregunta previa. Propuesta: «Si no, ya sabes que te quedas por pereza.»
-2. «estás perdiendo tiempo, no solo sueldo.» Da por hecho una pérdida de sueldo no dicha. Propuesta: «Si no has aprendido nada, ese año lo has perdido.»
-3. «Pregunta en dos entrevistas.» Ambigua al oído. Propuesta: «Haz dos entrevistas y pregunta la cifra.»
-4. «Con esa cifra, la conversación es otra.» Sin referente. Propuesta: «Con esa cifra, hablas con tu jefe de otra manera.»
-
-## 6. Nota
-7/10. Se entiende la idea y la estructura; fallan los remates de las tres preguntas, que es justo lo que uno se guardaría.
-
-## Segunda lectura, otro lector (04-12-2026)
-
-Nota: 8/10.
-
-1. **De qué va:** de que muchos siguen en su trabajo por pura inercia (el sesgo del statu quo) y de tres preguntas para hacerse cada año y saber si te quedas por elección o por pereza. Me llevo las tres preguntas, sobre todo la de pedir la cifra fuera para negociar.
-
-2. **Frase a frase:**
-- «Te quedas en un trabajo solo porque cambiar da pereza.» Claro. Suena a acusación; si no es mi caso, puedo pasar.
-- Bocadillo «Mejor lo malo conocido»: lo leo y encaja.
-- «Se llama sesgo del statu quo. Lo midieron dos economistas en 1988…» Se entiende. «Lo midieron» queda vago (¿cómo?), pero no me pierdo; la explicación siguiente es buena.
-- «Tres preguntas para hacerte cada año.» Claro.
-- «¿Volvería a elegirlo hoy? Si no, te quedas por pereza.» Paso de «te» a «volvería» (primera persona) sin aviso; lo saco por contexto. «Elegirlo» = el trabajo, se entiende.
-- «¿Qué he aprendido este año? Si no has aprendido nada, ese año lo has perdido.» Claro y duro.
-- «¿Cuánto me pagarían fuera? Haz dos entrevistas y pregunta la cifra.» «Fuera» se entiende (otra empresa). «Pregunta la cifra»: ¿a quién?, ¿en la entrevista? Me chirría; en una entrevista te la dicen o la negocias.
-- «Con ella, hablas con tu jefe de otra manera.» «Ella» tarda en asociarse a «la cifra»; oyéndolo una vez dudo medio segundo.
-- «Quedarte también es una decisión.» Buen cierre, vuelve al gancho.
-- Envío: claro y reconocible.
-
-3. **Gancho:** funciona a medias: tensión por la acusación y el nombre del sesgo llega pronto (segundo 4-5). Sé a quién va: gente con años en el mismo trabajo. Cumple lo que promete.
-
-4. **Abandono:** si me voy, en el segundo 2-3, si no me siento aludido. Después, el nombre del sesgo y la cifra 1988 me retienen.
-
-5. **Frases que más fallan:**
-- «Haz dos entrevistas y pregunta la cifra.» No se sabe a quién se pregunta. Propuesta: «Haz dos entrevistas y entérate de cuánto te ofrecen.»
-- «Con ella, hablas con tu jefe de otra manera.» Referente lejano. Propuesta: «Con esa cifra, hablas con tu jefe de otra manera.»
-- «¿Volvería a elegirlo hoy?» Salto de persona y «lo» poco anclado. Propuesta: «¿Volvería a elegir este trabajo hoy?»
-- «Lo midieron dos economistas en 1988» (menor): «lo» y «midieron» vagos; no es un error, solo pierde fuerza.
-
-6. **Nota:** 8/10.
+**6. Nota: 8/10.** Se entiende entero solo oyéndolo. Los fallos son de orden y de referente, no de comprensión.

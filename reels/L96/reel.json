@@ -1,123 +1,130 @@
 {
- "id": "L96",
- "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
- "titulo": "Las ventanas rotas",
- "tema": "Trabajo",
- "idea": "L96, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md). Reescrito el 13-12-2026.",
- "situacion": "Alguien deja una taza sucia en el fregadero de la oficina, nadie dice nada y a la semana hay diez.",
- "lines": [
-  {
-   "show": "En la oficina, alguien deja una taza sucia / en el fregadero. / *Nadie dice nada.*",
-   "pause": 0.45
-  },
-  {
-   "show": "A la semana hay diez. / *Y ya no friega nadie.*",
-   "pause": 0.3,
-   "bocadillo": "Total, si ya está así."
-  },
-  {
-   "show": "Se llama teoría de las ventanas rotas. / *La propusieron un politólogo* / *y un criminólogo en 1982.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Una ventana rota que nadie arregla / *invita a romper las demás.*",
-   "pause": 0.3
-  },
-  {
-   "show": "En un equipo pasa lo mismo. / *Tres reglas para que el desorden* / *no empiece en el tuyo.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La primera: // *arregla lo pequeño el mismo día.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "El primer plazo que alguien se salta / sin que nadie diga nada / *es la primera ventana rota.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "La segunda: // *normas claras desde el primer día.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Poner una norma cuesta un minuto. / *Quitar una costumbre, meses.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La tercera: // *que el jefe dé ejemplo.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Si el que manda llega a las diez, / *la reunión de las nueve empieza a las diez.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Lo pequeño importa: / *el desorden siempre empieza por ahí.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Mándaselo a ese jefe / *que deja pasar las cosas pequeñas.*",
-   "pause": 0.3
-  }
- ],
- "texto_publicacion": "Alguien deja una taza sucia en el fregadero de la oficina y nadie dice nada. A la semana hay diez. Se llama teoría de las ventanas rotas y la propusieron un politólogo y un criminólogo en 1982. Tres reglas para que el desorden no empiece en tu equipo.\n\n#trabajo #liderazgo #equipo #organizacion",
- "version_anterior": {
-  "fecha": "13-12-2026",
+  "id": "L96",
+  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+  "titulo": "Las ventanas rotas",
+  "tema": "Trabajo",
+  "idea": "L96, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md). Reescrito el 13-12-2026.",
+  "situacion": "Alguien deja una taza sucia en el fregadero de la oficina, nadie dice nada y a la semana hay diez.",
   "lines": [
-   {
-    "show": "Una ventana rota sin arreglar / *acaba llenando la calle de ventanas rotas.*",
-    "pause": 0.45,
-    "bocadillo": "Total, ya está así."
-   },
-   {
-    "show": "Se llama teoría de las ventanas rotas. / *La propusieron un politólogo y un criminólogo en 1982:* / *el desorden pequeño invita al grande.*",
-    "pause": 0.3
-   },
-   {
-    "show": "En un equipo pasa lo mismo. / *Tres reglas para que el desorden no empiece en el tuyo.*",
-    "pause": 0.3
-   },
-   {
-    "show": "La primera: // *arregla lo pequeño enseguida.*",
-    "pause": 0.3,
-    "pausa_media": 0.45
-   },
-   {
-    "show": "Un plazo que alguien se salta sin que nadie diga nada / *es una ventana rota.*",
-    "pause": 0.3
-   },
-   {
-    "show": "La segunda: // *las normas, desde el primer día.*",
-    "pause": 0.3,
-    "pausa_media": 0.45
-   },
-   {
-    "show": "Cambiar una costumbre / *cuesta más que poner una norma.*",
-    "pause": 0.3
-   },
-   {
-    "show": "La tercera: // *el jefe da ejemplo.*",
-    "pause": 0.3,
-    "pausa_media": 0.45
-   },
-   {
-    "show": "Si el que manda llega tarde, / *nadie llega a su hora.*",
-    "pause": 0.3
-   },
-   {
-    "show": "Los detalles no son pequeños: / *por ellos empieza todo.*",
-    "pause": 0.3
-   },
-   {
-    "show": "Mándaselo a ese jefe / *que deja pasar las cosas pequeñas.*",
-    "pause": 0.3
-   }
+    {
+      "show": "En la oficina, alguien deja una taza sucia / en el fregadero. / *Nadie dice nada.*",
+      "pause": 0.45
+    },
+    {
+      "show": "A la semana hay diez. / *Y ya no friega nadie.*",
+      "pause": 0.3,
+      "bocadillo": "Total, si ya está así."
+    },
+    {
+      "show": "Se llama teoría de las ventanas rotas. / *La propusieron un politólogo* / *y un criminólogo en 1982.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Una ventana rota que nadie arregla / *invita a romper las demás.*",
+      "pause": 0.3
+    },
+    {
+      "show": "En un equipo pasa lo mismo. / *Tres reglas para que el desorden* / *no empiece en tu equipo.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La primera: // *arregla lo pequeño el mismo día.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "El primer plazo que alguien se salta / sin que nadie diga nada / *es la primera ventana rota.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "La segunda: // *normas claras desde el primer día.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Poner una norma cuesta un minuto. / *Quitar una costumbre, meses.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La tercera: // *que el jefe dé ejemplo.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Si el que manda llega a las diez, / *la reunión de las nueve empieza a las diez.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Lo pequeño importa: / *el desorden siempre empieza por ahí.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Mándaselo a ese jefe / *que deja pasar las cosas pequeñas.*",
+      "pause": 0.3
+    }
+  ],
+  "texto_publicacion": "Alguien deja una taza sucia en el fregadero de la oficina y nadie dice nada. A la semana hay diez. Se llama teoría de las ventanas rotas y la propusieron un politólogo y un criminólogo en 1982. Tres reglas para que el desorden no empiece en tu equipo.\n\n#trabajo #liderazgo #equipo #organizacion",
+  "version_anterior": {
+    "fecha": "13-12-2026",
+    "lines": [
+      {
+        "show": "Una ventana rota sin arreglar / *acaba llenando la calle de ventanas rotas.*",
+        "pause": 0.45,
+        "bocadillo": "Total, ya está así."
+      },
+      {
+        "show": "Se llama teoría de las ventanas rotas. / *La propusieron un politólogo y un criminólogo en 1982:* / *el desorden pequeño invita al grande.*",
+        "pause": 0.3
+      },
+      {
+        "show": "En un equipo pasa lo mismo. / *Tres reglas para que el desorden no empiece en el tuyo.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La primera: // *arregla lo pequeño enseguida.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Un plazo que alguien se salta sin que nadie diga nada / *es una ventana rota.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La segunda: // *las normas, desde el primer día.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Cambiar una costumbre / *cuesta más que poner una norma.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La tercera: // *el jefe da ejemplo.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Si el que manda llega tarde, / *nadie llega a su hora.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Los detalles no son pequeños: / *por ellos empieza todo.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Mándaselo a ese jefe / *que deja pasar las cosas pequeñas.*",
+        "pause": 0.3
+      }
+    ]
+  },
+  "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+  "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos). Lector en frío (lector.md): aplicados solo errores de comprensión oída (referentes, cifras sin unidad, contradicciones).",
+  "lector_13_12": [
+    {
+      "linea": 4,
+      "antes": "no empiece en el tuyo.",
+      "despues": "no empiece en tu equipo."
+    }
   ]
- },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
- "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

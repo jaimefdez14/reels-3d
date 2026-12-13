@@ -1,43 +1,26 @@
-# Lector en frío, L69 (28-11-2026)
+# Lector en frío, 13-12-2026
 
-Nota: 8/10.
+**1. De qué va.** Si un compañero no te traga, pídele un favor pequeño en vez de hacérselo tú, porque a quien ayudamos le cogemos aprecio (efecto Benjamin Franklin), y tres reglas: pide poco, pregúntale por lo que domina y cuéntale cómo salió.
 
-## 1. De qué va y qué me llevo
+**2. Frase a frase.**
+- «Necesitas que un compañero te ayude y no os lleváis bien»: situación clara y reconocible.
+- «Lo lógico sería hacerle tú un favor. Funciona mejor al revés: pídele tú uno»: se entiende y sorprende. El «tú… tú» repetido se oye algo pesado, pero no despista.
+- «Se llama efecto Benjamin Franklin… acabaron siendo amigos»: la anécdota se sigue bien. «Un libro raro» se entiende (poco común), aunque con voz plana puede sonar a «extraño».
+- «A quien ayudamos le acabamos cogiendo aprecio»: es la clave y llega bien. Es el «por eso» del vídeo.
+- «Tres reglas para usarlo en el trabajo. La primera: pide algo pequeño. Un consejo, una opinión, un archivo. Nada que le quite más de cinco minutos»: claro. «Un archivo» es el ejemplo más flojo: pedir un archivo no parece pedir ayuda.
+- «La segunda: pregúntale por lo que domina… Excel»: clarísimo. «A nadie le molesta… lo que mejor se le da»: bien.
+- «La tercera: cuéntale cómo salió»: durante medio segundo no sé qué «salió». Lo aclara la frase siguiente («para qué te sirvió»).
+- «El compañero que no te miraba ahora te pregunta qué tal va lo tuyo»: cierra el círculo. «No te miraba» remite al bocadillo «Ni me mira», pero se entiende igual por «no os lleváis bien».
+- «Mándaselo a ese amigo al que le cuesta pedir cualquier cosa»: el envío se desvía un poco. El vídeo trata de ganarte a alguien que te cae mal, no de la vergüenza de pedir.
 
-Que pedir un favor pequeño a alguien hace que le caigas mejor (efecto Benjamin Franklin), y tres reglas para usarlo en el trabajo: pedir algo pequeño, pedir lo que esa persona domina, y dar las gracias contando el resultado. Lo sabría contar a otro.
+**3. Gancho.** Me quedo. Va dirigido a quien trabaja con alguien que no le traga, y la contradicción («funciona al revés») engancha. El vídeo cumple lo que promete: da el mecanismo, la historia y las reglas.
 
-## 2. Frase a frase
+**4. Abandono.** Hacia el segundo 30-33, en «La tercera: cuéntale cómo salió»: la tensión ya bajó y es la regla menos sorprendente. Probablemente lo vería entero.
 
-- «Si quieres caerle bien a alguien, pídele un favor.» Se entiende a la primera y contradice lo esperado. Bien.
-- Bocadillo «¿Me dejaría ese libro?»: aparece antes de saber quién habla ni qué libro; durante dos segundos no tiene referente. Se resuelve solo con la frase del libro.
-- «Se llama efecto Benjamin Franklin.» «Se llama» no tiene sujeto claro: lo anterior era un consejo, no un fenómeno. Se entiende, con un pequeño tropiezo.
-- «Franklin tenía un rival en política y le pidió prestado un libro raro.» Claro. «Raro» se oye como «extraño», no como «difícil de encontrar».
-- «El rival se lo dejó, y acabaron siendo amigos.» Claro.
-- «A quien ayudamos le cogemos aprecio.» Es la clave del vídeo y es la frase más difícil de oír: orden invertido, corta, y con voz plana se escapa. Aquí me pierdo un instante: ¿quién ayuda a quién?
-- «Tres reglas para usarlo en el trabajo.» Claro; «usarlo» remite al efecto, bien.
-- Primera regla: clara. «Algo que no lleve más de cinco minutos» ayuda.
-- Segunda regla: clara, y la justificación convence.
-- Tercera: «cuenta cómo te fue» se entiende. «Saber que su ayuda sirvió es lo que hace que quiera repetir» es larga y con sujeto tácito («quiera» ¿quién?); se entiende por contexto.
-- «Pedir ayuda no te hace quedar peor: te acerca a quien te la da.» Buen cierre, vuelve al gancho.
-- Envío: claro y reconocible.
+**5. Frases que fallan.**
+- «Cuéntale cómo salió»: el sujeto queda en el aire. Propuesta: «cuéntale cómo te fue con su ayuda».
+- «Mándaselo a ese amigo al que le cuesta pedir cualquier cosa»: no encaja del todo con el gancho. Propuesta: «Mándaselo a quien tenga un compañero que ni le mira».
+- «Un consejo, una opinión, un archivo»: «un archivo» no suena a favor. Propuesta: «cinco minutos de su tiempo».
+- «Le pidió prestado un libro raro»: «raro» es ambiguo. Propuesta: «un libro difícil de encontrar».
 
-Ninguna frase depende de la imagen, salvo el bocadillo, que depende de la voz.
-
-## 3. El gancho
-
-Me quedo: es una afirmación contraintuitiva y corta. Va dirigido a cualquiera; el «en el trabajo» llega tarde (hacia el segundo 18), pero no molesta. Cumple lo que promete: explica por qué y cómo.
-
-## 4. Dónde dejaría de ver
-
-No lo dejaría antes del final. El punto más flojo es hacia el segundo 15-18, entre la anécdota y las reglas, si no cazo «A quien ayudamos le cogemos aprecio»: sin esa frase, la historia de Franklin queda como curiosidad y no como explicación.
-
-## 5. Frases que más fallan
-
-1. «A quien ayudamos le cogemos aprecio.» Es el mecanismo y pasa demasiado deprisa, con el orden invertido. Propuesta: «Cuando ayudamos a alguien, le cogemos aprecio.»
-2. «Saber que su ayuda sirvió es lo que hace que quiera repetir.» Sujeto tácito y construcción pesada al oído. Propuesta: «Si sabe que su ayuda sirvió, querrá ayudarte otra vez.»
-3. «Se llama efecto Benjamin Franklin.» Sin sujeto. Propuesta: «Esto se llama efecto Benjamin Franklin.»
-4. «le pidió prestado un libro raro.» «Raro» suena a «extraño». Propuesta: «un libro difícil de encontrar».
-
-## 6. Nota
-
-8/10. Se entiende oyéndolo una vez; lo único que puede escaparse es la frase del mecanismo.
+**6. Nota:** 9/10.

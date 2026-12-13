@@ -1,36 +1,23 @@
-# Lector en frío, L75 (28-11-2026)
+# Lector en frío, 13-12-2026
 
-Nota: 8/10.
+**1. En una frase.** Los precios acabados en ,99 te engañan porque te quedas con la primera cifra (el «efecto del dígito izquierdo»); me llevo tres reglas: redondear hacia arriba, sumar entero y redondear a lo grande en compras grandes.
 
-## 1. De qué va y qué me llevo
+**2. Por bloques.**
+- Zapatillas a 49,99 / «cuarenta y tantos» / «Cuestan cincuenta. Les falta un céntimo»: se entiende. «Cuestan cincuenta» y justo después «les falta un céntimo» suena un poco contradictorio oído de corrido (¿cuestan 50 o 49,99?); se capta la intención, pero tropieza medio segundo.
+- Nombre del efecto y explicación: clara. «Por eso casi nada cuesta veinte euros y casi todo 19,95»: buen «por eso», lo entiendo.
+- Regla 1: clara. «Dilo así antes de pagar»: entiendo que es decir el precio redondeado en voz alta o en la cabeza; vale.
+- Regla 2: clara. Lo del tique que no cuadra con la cuenta que llevabas lo reconozco.
+- Regla 3: «redondea a los miles» encaja con el coche (19.900 → 20.000), pero la cuota de 299 → 300 **no es redondear a los miles**: es redondear a la centena. Salto lógico: la regla dice una cosa y el segundo ejemplo hace otra.
+- Cierre: «Un céntimo menos en la etiqueta no es un euro menos en tu bolsillo» vuelve al gancho; «cuarenta y pico» enlaza con las zapatillas. Bien.
 
-Los precios acabados en ,99 parecen más baratos porque nos quedamos con la primera cifra; me llevo que hay que redondear hacia arriba y decir el número redondo antes de comprar.
+**3. Gancho.** Funciona: precio cotidiano y un «no, cuestan cincuenta» que contradice lo que pienso. Va a cualquiera que compra. El vídeo cumple: da el mecanismo y las tres reglas.
 
-## 2. Frase a frase
+**4. Abandono.** Probablemente no lo dejaría; si acaso hacia el segundo 30-35, en la regla 3, porque la regla 1 ya decía «redondea» y la 3 suena a repetición de la 1.
 
-- «9,99 euros te parece mucho menos que diez, y la diferencia es un céntimo.» Se entiende a la primera. El bocadillo «No llega ni a diez.» encaja y no hace falta para seguir la voz.
-- «Se llama efecto del dígito izquierdo: leemos de izquierda a derecha y nos quedamos con la primera cifra.» Claro. «Dígito» y «cifra» para lo mismo en una frase: oído pasa, porque la segunda lo explica.
-- «Por eso casi nada cuesta veinte euros y casi todo cuesta 19,95.» La mejor frase: lo reconozco al instante.
-- Primera regla: clara. «Dilo así» se entiende (decir «veinte»).
-- Segunda regla: clara y útil. «Veintitantos» suena natural.
-- Tercera regla: aquí me pierdo un poco. «Mira el precio completo» me hace esperar otra cosa (el precio con extras, IVA, matriculación) y el ejemplo es otra vez redondear. Suena a la primera regla repetida con un coche.
-- «Un céntimo menos en la etiqueta no es un euro menos en tu bolsillo.» Oída una vez, tengo que pararme a pensarla: dos «menos» y una negación. Intuyo la idea, no la cazo limpia.
-- Cierre con «diecinueve y pico»: se entiende y tiene gracia.
+**5. Frases que más fallan.**
+- «La tercera: en las compras grandes, redondea a los miles.» + «una cuota de doscientos noventa y nueve son trescientos euros»: la cuota no encaja con «miles». Propuesta: «en las compras grandes, redondea a lo grande» o quitar «a los miles».
+- La regla 3 se parece mucho a la 1 (las dos son «redondea»); falta decir qué la hace distinta (p. ej., que en lo grande el redondeo son cientos o miles de euros, o que la cuota se repite cada mes).
+- «Cuestan cincuenta. Les falta un céntimo.»: choque leve. Propuesta: «Son cincuenta. Les falta un céntimo.»
+- «Dilo así antes de pagar.»: «así» es un poco vago oído; se entiende, pero «Dilo redondeado antes de pagar» no deja duda.
 
-## 3. El gancho
-
-Me quedo: la cifra es concreta y me pilla en falta. Va a cualquiera que compra. Cumple lo que promete; las tres reglas llegan pronto.
-
-## 4. Dónde dejaría de ver
-
-Si acaso, hacia el segundo 38-42, en la tercera regla: tengo la sensación de que ya me lo han dicho.
-
-## 5. Frases que más fallan
-
-1. «La tercera: en lo caro, mira el precio completo.» Promete algo distinto de lo que da el ejemplo y repite la primera regla. Propuesta: «La tercera: en lo caro, redondea al millar.»
-2. «Un céntimo menos en la etiqueta no es un euro menos en tu bolsillo.» Demasiado enrevesada para oírla una vez. Propuesta: «Un céntimo menos en la etiqueta no te ahorra un euro.»
-3. «9,99 euros te parece mucho menos que diez» — leve: «mucho menos» exagera un poco; «te parece bastante menos que diez» sería más creíble. No es un error.
-
-## 6. Nota
-
-8/10. Se entiende entero solo con la voz; lo único que falla de verdad es la tercera regla, que no se distingue de la primera.
+**6. Nota:** 8/10.
