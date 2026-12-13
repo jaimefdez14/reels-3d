@@ -1,28 +1,27 @@
-# Lector en frío, 13-12-2026
+# Lector en frío (segundo), 13-12-2026
 
-1. **De qué va:** En cualquier grupo, unos pocos (la raíz cuadrada del total) hacen la mitad del trabajo, la «ley de Price». Me llevo tres cosas: localizarlos, dedicar mis mejores horas a la parte de mi trabajo que da resultado y, si dirijo, cuidarlos. Sabría contarlo.
+**1. En una frase.** En cualquier oficina unos pocos (la raíz cuadrada del total) hacen la mitad del trabajo, se llama ley de Price, y me llevo tres usos: localizar a esos pocos, dar mis mejores horas a la parte de mi trabajo que rinde y, si mando, no perderlos.
 
-2. **Frase a frase:**
-- «En tu oficina hay cuatro o cinco personas que sacan adelante casi todo» + «Pregúntale a Marta»: lo entiendo y me reconozco.
-- «No es casualidad. Tiene nombre: la ley de Price»: bien, promete un concepto.
-- «Derek Price… 1963 contando artículos: si hay cien autores, diez firman la mitad. Diez: la raíz cuadrada de cien»: se entiende, pero llega muy junto: nombre, profesión, año, método, cifra y raíz. Con voz plana, «la raíz cuadrada» puede pasar sin que la retenga.
-- «Fuera de la ciencia no se cumple al pie de la letra…»: bien, matiza.
-- «Con ella puedes hacer tres cosas»: «ella» va a la ley; lo sigo, aunque la frase anterior acaba en «tu oficina».
-- **«La primera: averigua quiénes son esos diez»**: aquí tropiezo. Al principio eran «cuatro o cinco» en mi oficina; ahora son «diez», que eran los autores del ejemplo de cien. ¿Mi oficina tiene cien personas? Choca.
-- «casi nunca están en todas las reuniones»: claro y útil.
-- «La segunda: mira qué parte de tu trabajo da resultado…»: salto de los demás a mí mismo, pero se entiende. «Dale las mejores horas del día»: bien.
-- «La tercera… se va medio departamento»: claro, buena imagen.
-- «El trabajo nunca se reparte a partes iguales. El sueldo, casi siempre sí»: el mejor momento, se queda.
-- Cierre: claro y conecta con el principio.
+**2. Por bloques.**
+- «En tu oficina hay cuatro o cinco personas…» + «Pregúntale a Marta.»: clarísimo, lo reconozco al instante.
+- «No es casualidad. Tiene nombre: la ley de Price.»: bien, promete explicación.
+- «Derek Price la describió en 1963 contando artículos…»: «artículos» suena a artículos de prensa o de tienda; no sé que son artículos científicos hasta que oigo «fuera de la ciencia» dos frases después.
+- «Diez: la raíz cuadrada de cien.»: lo entiendo, pero nadie me dice que la regla ES la raíz cuadrada; tengo que deducirlo. Tampoco sé por qué en mi oficina son «cuatro o cinco» (falta «en una oficina de veinte»).
+- «Fuera de la ciencia… muy parecido.»: bien.
+- Primera: entendido. «Fíjate en lo que no hacen: casi nunca están en todas las reuniones»: lo entiendo, pero no sé qué hago yo con eso (¿imitarlos?).
+- Segunda: salto. La ley hablaba de personas y ahora habla de tareas de mi agenda. Se entiende la idea, pero ya no es «esta ley».
+- Tercera: clara. «Se va medio departamento» choca con lo anterior: si cuatro o cinco hacen la mitad, uno solo no es medio departamento. Se oye como exageración.
+- Cierre trabajo/sueldo: lo mejor del vídeo. El envío vuelve bien al gancho.
 
-3. **Gancho:** Sí, me quedo: es reconocible y va a quien trabaja en oficina. Cumple lo prometido: da nombre y explicación.
+**3. Gancho.** Sí me quedo: me identifico y el bocadillo de Marta lo remata. Va a quien trabaja en oficina. Cumple a medias: promete una ley y la ley queda algo borrosa.
 
-4. **Abandono:** Por el segundo 8-12, en el bloque de Derek Price/1963/artículos, si la cifra no se ve en pantalla. Suena a clase de historia.
+**4. Abandono.** Hacia el segundo 8-10, en «1963 contando artículos… raíz cuadrada»: es el tramo más de dato y menos de mí. Si paso ese bache, llego al final.
 
-5. **Frases que fallan:**
-- «averigua quiénes son esos diez»: contradice los «cuatro o cinco» del gancho. Propuesta: «averigua quiénes son esos pocos» (o «esos cuatro o cinco»).
-- «Derek Price, historiador de la ciencia, la describió en 1963 contando artículos»: demasiados datos seguidos para el oído. Propuesta: quitar uno (el año o la profesión).
-- «Diez: la raíz cuadrada de cien»: suelta, sin decir para qué sirve. Propuesta: «Diez, la raíz cuadrada de cien: cuantos más sois, más pocos lo hacen todo», o simplemente aceptarlo si se ve en pantalla.
-- «Con ella puedes hacer tres cosas»: «ella» queda lejos. Propuesta: «Con esta ley puedes hacer tres cosas».
+**5. Frases que fallan.**
+- «Derek Price la describió en 1963 contando artículos»: no se sabe qué artículos. Propuesta: «contando artículos científicos».
+- «Diez: la raíz cuadrada de cien.»: la regla no se enuncia. Propuesta: «La raíz cuadrada de cien: esa es la regla».
+- «Cuando se va uno, no se va una persona: se va medio departamento.»: contradice la cifra de antes.
+- «La segunda: mira qué parte de tu trabajo da resultado.»: cambia de personas a tareas sin avisar.
+- «Y fíjate en lo que no hacen…»: dato sin consecuencia práctica para mí.
 
-6. **Nota:** 7/10. Se entiende la idea y las tres cosas; resta el choque «cuatro o cinco» / «diez» y el bloque de datos de Price, demasiado denso para oírlo una vez.
+**6. Nota:** 8/10.

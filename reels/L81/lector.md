@@ -1,25 +1,24 @@
-# Lector en frío, 13-12-2026
+# Lector en frío (segundo), 13-12-2026
 
-**1. De qué va.** En los equipos la gente se calla los problemas por miedo; según un estudio de Google, lo que distingue a los mejores equipos es poder reconocer errores sin miedo, y hay tres reglas para conseguirlo. Me llevo: el jefe confiesa primero, agradecer las malas noticias y cerrar con una pregunta más diez segundos de silencio.
+**1. En una frase.** En los equipos la gente se calla los problemas por miedo. Google vio que los mejores equipos son los que pueden decir «algo va mal» sin miedo. Me llevo tres reglas: que el jefe reconozca antes que nadie sus errores, que se agradezcan las malas noticias y que cada reunión termine preguntando qué se escapa y aguantando diez segundos de silencio.
 
 **2. Por bloques.**
-- Reunión, «¿alguien ve algún problema?», silencio, estalla tres semanas después: claro y reconocible.
-- «Google estudió 180 equipos… Y no era el talento»: se entiende. «Era poder decir que te has equivocado sin miedo a quedar mal»: se entiende, pero hay un pequeño salto. El gancho iba de **avisar de un problema que todos ven**, y el hallazgo va de **reconocer tus propios errores**. Lo uno lleva a lo otro, pero no es lo mismo.
-- «El estudio se llamó Proyecto Aristóteles»: llega tarde y corta el hilo entre el hallazgo y las reglas. Para entonces ya he pensado en otra cosa.
-- «Tres reglas para conseguirlo»: el «lo» va lejos, aunque se recupera.
-- Regla 1: clara. «Cuenta un error tuyo de esta semana»: se da por hecho que quien escucha es el jefe; si no lo soy, me descoloca un poco.
-- Regla 2: muy clara, es la mejor frase del vídeo.
-- Regla 3: **«cierra cada reunión con una pregunta»: ¿cuál?** La pregunta solo sale en el bocadillo. Si solo oigo la voz, me quedo sin la herramienta, que es lo que guardaría. «Alguien acaba hablando»: se entiende.
-- Cierre: «solo te enteras más tarde» vuelve bien al gancho. El envío es concreto y funciona.
+- Reunión, silencio, el problema estalla: se entiende sin imagen. El bocadillo «Mejor no digo nada» lo refuerza, pero no hace falta.
+- Proyecto Aristóteles, 180 equipos, «no era el talento»: está claro. «Era poder decir que algo va mal…» se entiende como la respuesta. Echo de menos un nombre para la idea, porque no sé cómo llamarlo cuando quiera contarlo.
+- «Tres reglas para conseguirlo»: el «lo» se refiere a la frase anterior, que es larga. Lo pillo, aunque justo.
+- Regla 1: se entiende. Aquí hay un salto: «Cuenta un error tuyo de esta semana» da por hecho que yo soy el jefe, y al final me piden mandárselo «a ese jefe», o sea, que no lo soy. Sin saber a quién se dirige, me descoloca un poco.
+- Regla 2: clara y con una buena causa y efecto.
+- Regla 3: se entiende. «Se hacen eternos» se refiere a los diez segundos y está bien. El bocadillo repite la pregunta, nada se pierde.
+- Cierre: «no tiene menos problemas: solo te enteras más tarde» vuelve al gancho (las tres semanas). Funciona.
 
-**3. Gancho.** Sí me retiene: es una escena que todos hemos vivido. Va dirigido a quien trabaja en equipo, y sobre todo a jefes. Cumple lo que promete, salvo en el detalle de la pregunta.
+**3. Gancho.** Me quedo: es una escena que todos hemos vivido, y «estalla» tiene tensión. Al principio no sé si va para el jefe o para el empleado. El vídeo cumple lo que promete: explica por qué pasa y cómo evitarlo.
 
-**4. Abandono.** Hacia el segundo 12-14, en «El estudio se llamó Proyecto Aristóteles»: es un dato suelto que frena justo cuando espero las reglas. Si sigo viendo, aguanto hasta el final.
+**4. Abandono.** Hacia el segundo 22-25, al llegar a «Cuenta un error tuyo», si no soy jefe pienso «esto no va conmigo». Si lo soy, llego al final.
 
 **5. Frases que fallan.**
-- «La tercera: cierra cada reunión con una pregunta.» Sin la imagen no sé qué pregunta es. Propuesta: que la voz la diga: «con esta pregunta: ¿qué se nos está escapando?».
-- «El estudio se llamó Proyecto Aristóteles.» Está mal colocada. Mejor integrarla: «Google estudió 180 equipos en el Proyecto Aristóteles…».
-- «Era poder decir que te has equivocado sin miedo a quedar mal.» No encaja del todo con el gancho, que va de avisar de un problema. Algo como «poder decir "me he equivocado" o "esto va mal" sin miedo» uniría las dos cosas.
-- «Cuenta un error tuyo de esta semana…» El «tú» pasa de repente a ser el jefe. Sirve, pero es un cambio brusco.
+- «Cuenta un error tuyo de esta semana y verás cómo aparecen los de los demás.» Cambia el destinatario a jefe y choca con el envío final. Propuesta corta: «Si diriges un equipo, cuenta un error tuyo de esta semana…»
+- «Era poder decir que algo va mal, o que te has equivocado, sin miedo a quedar mal.» Es larga para oírla una sola vez y tiene dos «mal» seguidos. Le falta el nombre del concepto.
+- «Tres reglas para conseguirlo en tu equipo.» El «lo» está lejos de lo que sustituye. Propuesta: «Tres reglas para que en tu equipo se pueda hablar.»
+- «cierra cada reunión preguntando qué se os está escapando.» Es correcta, pero el «os» cuesta oyéndola. Se salva con el bocadillo.
 
-**6. Nota: 7/10.** Se entiende casi todo, pero la herramienta de la tercera regla depende de la pantalla.
+**6. Nota:** 8/10.
