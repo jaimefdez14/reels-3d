@@ -58,8 +58,8 @@ E.obj('compra', 'contador', { t0: w(1, 15), t1: w(3, 0), sale: 0.2, x: 310, y: -
 E.obj('rotCompra', 'rotulo', { t0: w(1, 18), t1: w(3, 0), sale: 0.2, x: 310, y: 0, texto: 'LO QUE COMPRA', size: 26, col: GRIS, peso: 700, pop: true, caja: [-110, -16, 220, 32] });
 E.sfx(w(1, 22), 'whoosh'); E.temblor(w(1, 22) + 0.5, 8, 0.3);
 // «pérdida de poder adquisitivo»
-E.obj('rotNombre', 'rotulo', { t0: w(2, 1), t1: w(3, 0), sale: 0.25, x: 20, y: -320, texto: 'PÉRDIDA DE PODER ADQUISITIVO', size: 33, col: AM, peso: 700, pop: true, caja: [-290, -20, 580, 40] });
-E.obj('chNombre', 'chispas', { t0: w(2, 5), t1: w(2, 5) + 0.8, x: 20, y: -320, r0: 220, r1: 340, inspeccion: false });
+E.obj('rotNombre', 'rotulo', { t0: w(2, 1), t1: w(3, 0), sale: 0.25, x: 110, y: -320, texto: 'PÉRDIDA DE PODER ADQUISITIVO', size: 30, col: AM, peso: 700, pop: true, caja: [-265, -18, 530, 36] });
+E.obj('chNombre', 'chispas', { t0: w(2, 5), t1: w(2, 5) + 0.8, x: 110, y: -320, r0: 220, r1: 340, inspeccion: false });
 E.golpe(w(2, 5), 0.05); E.destello(w(2, 5), 0.1);
 E.obj('chSaldo', 'chispas', { t0: w(2, 9), t1: w(2, 9) + 0.8, x: 240, y: -460, r0: 160, r1: 260, inspeccion: false });
 E.temblor(w(2, 15), 8, 0.3);
@@ -112,8 +112,6 @@ E.numero(3, N[2].T, N[2].S, { desde: 'pila2', hacia: 'bRinde' });
 E.figura('yo3', { t0: N[2].S - 0.1, t1: TC, sale: 0.2, x: YX, talla: TALLA, cara: true,
   poses: [[0, 'de_pie'], [w(8, 2), 'pensar'], [w(8, 6), 'senalar'], [w(8, 12), 'ofrecer'], [w(9, 0), 'pensar'], [w(9, 11), 'manos_cabeza']],
   sonrisa: [[0, 0.4], [w(8, 6), 0.8], [w(9, 0), 0], [w(9, 11), -1.2]] });
-E.obj('cal3', 'dias', { t0: N[2].S, t1: w(8, 6), sale: 0.2, x: 110, y: -470, letras: ['E', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'], gap: 46, pop: true,
-  luz: [[w(8, 2), -1], [w(8, 5) + 0.2, 11, 'lin']], caja: [-270, -28, 540, 56] });
 E.obj('rotRinde', 'rotulo', { t0: w(8, 7), t1: TC, sale: 0.2, x: -60, y: -470, texto: 'RINDE', size: 30, col: AM, peso: 700, pop: true, caja: [-60, -18, 120, 36] });
 E.obj('bRinde', 'barra', { t0: N[2].S - 0.1, t1: TC, sale: 0.2, x: 140, y: -400, w: 420, h: 56, pop: true, f: [[w(8, 7), 0], [w(8, 11) + 0.3, 0.35, 'out']], caja: [-210, -28, 420, 56] });
 E.sfx(w(8, 7), 'fill');
