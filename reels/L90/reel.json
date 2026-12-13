@@ -16,11 +16,11 @@
    "pause": 0.3
   },
   {
-   "show": "Jeff Bezos escribió en 2016 / que casi todas las decisiones / *deberían tomarse con un 70 %* / *de la información que te gustaría tener.*",
+   "show": "Jeff Bezos escribió en 2016 / que casi todas las decisiones / hay que tomarlas / *con un 70 %* / *de la información que querrías tener.*",
    "pause": 0.3
   },
   {
-   "show": "Y las separaba en dos: / *puertas de ida y vuelta* / *y puertas de un solo sentido.*",
+   "show": "Y las dividía en dos: / *puertas por las que puedes volver* / *y puertas que se cierran detrás de ti.*",
    "pause": 0.3
   },
   {
@@ -33,16 +33,16 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Cambiar de proveedor, de horario / o de programa se puede deshacer. / Si sale mal, vuelves al de antes. / *Esas, decídelas rápido.*",
+   "show": "Cambiar de proveedor, de horario / o de programa se puede deshacer. / Si sale mal, vuelves al de antes. / *Esas decisiones, tómalas rápido.*",
    "pause": 0.3
   },
   {
-   "show": "La segunda: // *lo que no tiene vuelta, con calma.*",
+   "show": "La segunda: // *lo que no tiene vuelta atrás, con calma.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Firmar una hipoteca, vender tu empresa. / *Esas, y solo esas, merecen semanas.*",
+   "show": "Firmar una hipoteca, vender tu empresa. / *Esas decisiones, y solo esas,* / *merecen semanas.*",
    "pause": 0.3
   },
   {
@@ -117,5 +117,6 @@
    }
   ]
  },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+ "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

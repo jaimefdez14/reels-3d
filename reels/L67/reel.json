@@ -16,7 +16,7 @@
    "pause": 0.3
   },
   {
-   "show": "Tiene nombre: efecto foco. / Creemos que los demás nos miran / *mucho más de lo que nos miran.*",
+   "show": "Tiene nombre: el efecto foco. / Creemos que nos miran mucho más / *de lo que en realidad nos miran.*",
    "pause": 0.3
   },
   {
@@ -24,7 +24,7 @@
    "pause": 0.3
   },
   {
-   "show": "Creían que se fijaría la mitad. / *Se fijó uno de cada cuatro.*",
+   "show": "Creían que se daría cuenta media clase. / *Se dio cuenta uno de cada cuatro.*",
    "pause": 0.3
   },
   {
@@ -37,7 +37,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Lo que crees que han notado, / *lo ha notado la mitad como mucho.*",
+   "show": "Si crees que lo ha notado todo el mundo, / *como mucho lo ha notado la mitad.*",
    "pause": 0.3
   },
   {
@@ -46,7 +46,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Con una disculpa basta. / *Pedirlo tres veces solo sirve / para que se acuerden.*",
+   "show": "Con una disculpa basta. / *Pedir perdón tres veces solo sirve / para que se acuerden.*",
    "pause": 0.3
   },
   {
@@ -59,7 +59,7 @@
    "pause": 0.3
   },
   {
-   "show": "Él tampoco sabe la tuya. / *Cada uno está pendiente de su camisa.*",
+   "show": "Él tampoco sabe cuál llevabas tú. / *Cada uno está pendiente de la suya.*",
    "pause": 0.3
   },
   {
@@ -126,5 +126,6 @@
    }
   ]
  },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+ "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

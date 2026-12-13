@@ -12,11 +12,11 @@
    "bocadillo": "Ni me mira."
   },
   {
-   "show": "Lo lógico sería hacerle tú un favor. / *Funciona mejor al revés: pídeselo.*",
+   "show": "Lo lógico sería hacerle tú un favor. / *Funciona mejor al revés: pídele tú uno.*",
    "pause": 0.3
   },
   {
-   "show": "Se llama efecto Benjamin Franklin. / Franklin tenía un rival en política / *y le pidió prestado un libro raro.*",
+   "show": "Se llama efecto Benjamin Franklin. / Franklin tenía un rival político / *y le pidió prestado un libro raro.*",
    "pause": 0.3
   },
   {
@@ -60,7 +60,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Dale las gracias y dile para qué sirvió. / *La próxima vez te ayudará con ganas.*",
+   "show": "Dale las gracias / y cuéntale para qué te sirvió. / *La próxima vez te ayudará con ganas.*",
    "pause": 0.3
   },
   {
@@ -131,5 +131,6 @@
    }
   ]
  },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+ "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

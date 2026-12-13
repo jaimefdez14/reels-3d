@@ -16,7 +16,7 @@
    "pause": 0.3
   },
   {
-   "show": "La cuota es fija, / *pero al principio pagas sobre todo intereses.* / Al 3 % y a treinta años, / *más de la mitad de cada cuota se la queda el banco.*",
+   "show": "La cuota es fija, / *pero al principio pagas sobre todo intereses.* / Al 3 % y a treinta años, / *más de la mitad de las primeras cuotas* / *se la queda el banco.*",
    "pause": 0.3
   },
   {
@@ -24,21 +24,21 @@
    "pause": 0.3
   },
   {
-   "show": "La primera: // *devuelve antes, y cuanto antes, mejor.*",
+   "show": "La primera: // *amortiza antes de tiempo, / y cuanto antes, mejor.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Diez mil euros devueltos el primer año / *te ahorran más de 12.000 euros de intereses.*",
+   "show": "Adelantar diez mil euros el primer año / *te ahorra más de 12.000 euros de intereses.*",
    "pause": 0.3
   },
   {
-   "show": "La segunda: // *pide quitar años, no bajar la cuota.*",
+   "show": "La segunda: // *reduce el plazo, no la cuota.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Bajar la cuota te alivia el mes. / *Quitar años es lo que ahorra intereses.*",
+   "show": "Bajar la cuota te da un respiro cada mes. / *Acortar el plazo es lo que ahorra intereses.*",
    "pause": 0.3
   },
   {
@@ -47,7 +47,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "La TAE suma el interés y las comisiones. / *Es lo que te cuesta de verdad al año.*",
+   "show": "La TAE incluye el interés y las comisiones: / *es lo que te cuesta de verdad* / *la hipoteca cada año.*",
    "pause": 0.3
   },
   {
@@ -118,5 +118,6 @@
    }
   ]
  },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+ "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

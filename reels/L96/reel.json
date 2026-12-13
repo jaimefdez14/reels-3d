@@ -13,7 +13,7 @@
   {
    "show": "A la semana hay diez. / *Y ya no friega nadie.*",
    "pause": 0.3,
-   "bocadillo": "Total, ya está así."
+   "bocadillo": "Total, si ya está así."
   },
   {
    "show": "Se llama teoría de las ventanas rotas. / *La propusieron un politólogo* / *y un criminólogo en 1982.*",
@@ -47,7 +47,7 @@
    "pause": 0.3
   },
   {
-   "show": "La tercera: // *el jefe da ejemplo.*",
+   "show": "La tercera: // *que el jefe dé ejemplo.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
@@ -56,7 +56,7 @@
    "pause": 0.3
   },
   {
-   "show": "Los detalles no son pequeños: / *por ahí empieza todo.*",
+   "show": "Lo pequeño importa: / *el desorden siempre empieza por ahí.*",
    "pause": 0.3
   },
   {
@@ -118,5 +118,6 @@
    }
   ]
  },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+ "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

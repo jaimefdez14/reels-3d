@@ -1,118 +1,119 @@
 {
-  "id": "L59",
-  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
-  "titulo": "El método Ivy Lee",
-  "tema": "Trabajo",
-  "idea": "L59, 13-12-2026: reescrito. Método Ivy Lee (seis tareas, en orden, una cada vez). La anécdota de Schwab y los 25.000 dólares es la versión que se cuenta; va con «según se cuenta».",
-  "situacion": "Llegas a la oficina, abres el correo y a las doce aún no has empezado lo importante.",
-  "lines": [
-    {
-      "show": "Llegas a la oficina y abres el correo. / *A las doce, lo importante sigue sin empezar.*",
-      "pause": 0.45,
-      "bocadillo": "Ahora me pongo."
-    },
-    {
-      "show": "Hace un siglo, a un empresario del acero / *le pasaba exactamente lo mismo.*",
-      "pause": 0.3
-    },
-    {
-      "show": "Un asesor, Ivy Lee, le propuso un método. / *Según se cuenta, le pagó por él* / *25.000 dólares.*",
-      "pause": 0.3
-    },
-    {
-      "show": "Es el método Ivy Lee: / *tres pasos que caben en un pósit.*",
-      "pause": 0.3
-    },
-    {
-      "show": "El primero: // *por la noche, apunta seis tareas.*",
-      "pause": 0.3,
-      "pausa_media": 0.45
-    },
-    {
-      "show": "Las seis más importantes de mañana. / *Ni siete ni veinte: seis.*",
-      "pause": 0.3
-    },
-    {
-      "show": "El segundo: // *ordénalas.*",
-      "pause": 0.3,
-      "pausa_media": 0.45
-    },
-    {
-      "show": "Arriba, la que más cuenta. / *Casi siempre es la que más pereza te da.*",
-      "pause": 0.3
-    },
-    {
-      "show": "El tercero: // *una cada vez.*",
-      "pause": 0.3,
-      "pausa_media": 0.45
-    },
-    {
-      "show": "No pases a la segunda / *hasta acabar la primera.* / Ni el correo ni el móvil. / *Lo que no acabes pasa a la lista de mañana.*",
-      "pause": 0.3
-    },
-    {
-      "show": "Al día siguiente, a las doce, / lo importante ya está hecho. / *Y el correo sigue ahí. Siempre sigue ahí.*",
-      "pause": 0.3
-    },
-    {
-      "show": "Mándaselo a ese compañero / *que tiene veinte pestañas abiertas.*",
-      "pause": 0.3
-    }
-  ],
-  "texto_publicacion": "Llegas a la oficina, abres el correo y a las doce lo importante sigue sin empezar. Hace un siglo, Ivy Lee le enseñó a un empresario del acero un método de tres pasos y, según se cuenta, cobró 25.000 dólares por él.\n\n#productividad #trabajo #organizacion #habitos",
-  "version_anterior": {
-    "fecha": "13-12-2026",
-    "lines": [
-      {
-        "show": "En 1918, una lista de seis tareas / *le valió a un asesor 25.000 dólares.*",
-        "pause": 0.45,
-        "bocadillo": "Págueme lo que crea que vale."
-      },
-      {
-        "show": "Se llamaba Ivy Lee y, según se cuenta, / *se la enseñó a un magnate del acero.*",
-        "pause": 0.3
-      },
-      {
-        "show": "Tres meses después, / *el empresario le mandó el cheque.* / *El método tiene tres pasos.*",
-        "pause": 0.3
-      },
-      {
-        "show": "El primero: // *por la noche, apunta seis tareas.*",
-        "pause": 0.3,
-        "pausa_media": 0.45
-      },
-      {
-        "show": "Las seis más importantes de mañana. / *Ni una más.*",
-        "pause": 0.3
-      },
-      {
-        "show": "El segundo: // *ordénalas por importancia.*",
-        "pause": 0.3,
-        "pausa_media": 0.45
-      },
-      {
-        "show": "Arriba, la que más cuenta, / *aunque sea la que menos te apetece.*",
-        "pause": 0.3
-      },
-      {
-        "show": "El tercero: // *empieza por la primera* / *y no pases a la segunda hasta acabarla.*",
-        "pause": 0.3,
-        "pausa_media": 0.45
-      },
-      {
-        "show": "Lo que quede sin hacer / *pasa a la lista del día siguiente.*",
-        "pause": 0.3
-      },
-      {
-        "show": "Seis tareas en orden / *rinden más que veinte a la vez.*",
-        "pause": 0.3
-      },
-      {
-        "show": "Mándaselo a ese amigo / *que empieza el día sin saber por dónde empezar.*",
-        "pause": 0.3
-      }
-    ]
+ "id": "L59",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El método Ivy Lee",
+ "tema": "Trabajo",
+ "idea": "L59, 13-12-2026: reescrito. Método Ivy Lee (seis tareas, en orden, una cada vez). La anécdota de Schwab y los 25.000 dólares es la versión que se cuenta; va con «según se cuenta».",
+ "situacion": "Llegas a la oficina, abres el correo y a las doce aún no has empezado lo importante.",
+ "lines": [
+  {
+   "show": "Llegas a la oficina y abres el correo. / *A las doce, lo importante sigue sin empezar.*",
+   "pause": 0.45,
+   "bocadillo": "Ahora me pongo."
   },
-  "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
-  "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio)."
+  {
+   "show": "Hace un siglo, a un empresario del acero / *le pasaba exactamente lo mismo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Un asesor llamado Ivy Lee / le propuso un método. / *Según se cuenta, el empresario* / *le pagó 25.000 dólares por él.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Es el método Ivy Lee: / *tres pasos que caben en un pósit.*",
+   "pause": 0.3
+  },
+  {
+   "show": "El primero: // *por la noche, apunta seis tareas.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Las seis más importantes de mañana. / *Ni siete ni veinte: seis.*",
+   "pause": 0.3
+  },
+  {
+   "show": "El segundo: // *ordénalas.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Arriba, la que más importa. / *Casi siempre es la que más pereza te da.*",
+   "pause": 0.3
+  },
+  {
+   "show": "El tercero: // *de una en una.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "No pases a la segunda / *hasta acabar la primera.* / Ni correo ni móvil. / *Lo que no acabes pasa a la lista de mañana.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Al día siguiente, a las doce, / lo importante ya está hecho. / *Y el correo sigue ahí. Siempre sigue ahí.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que tiene veinte pestañas abiertas.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Llegas a la oficina, abres el correo y a las doce lo importante sigue sin empezar. Hace un siglo, Ivy Lee le enseñó a un empresario del acero un método de tres pasos y, según se cuenta, cobró 25.000 dólares por él.\n\n#productividad #trabajo #organizacion #habitos",
+ "version_anterior": {
+  "fecha": "13-12-2026",
+  "lines": [
+   {
+    "show": "En 1918, una lista de seis tareas / *le valió a un asesor 25.000 dólares.*",
+    "pause": 0.45,
+    "bocadillo": "Págueme lo que crea que vale."
+   },
+   {
+    "show": "Se llamaba Ivy Lee y, según se cuenta, / *se la enseñó a un magnate del acero.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Tres meses después, / *el empresario le mandó el cheque.* / *El método tiene tres pasos.*",
+    "pause": 0.3
+   },
+   {
+    "show": "El primero: // *por la noche, apunta seis tareas.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Las seis más importantes de mañana. / *Ni una más.*",
+    "pause": 0.3
+   },
+   {
+    "show": "El segundo: // *ordénalas por importancia.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Arriba, la que más cuenta, / *aunque sea la que menos te apetece.*",
+    "pause": 0.3
+   },
+   {
+    "show": "El tercero: // *empieza por la primera* / *y no pases a la segunda hasta acabarla.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Lo que quede sin hacer / *pasa a la lista del día siguiente.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Seis tareas en orden / *rinden más que veinte a la vez.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Mándaselo a ese amigo / *que empieza el día sin saber por dónde empezar.*",
+    "pause": 0.3
+   }
+  ]
+ },
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+ "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio).",
+ "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

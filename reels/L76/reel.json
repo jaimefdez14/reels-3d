@@ -12,7 +12,7 @@
    "bocadillo": "Las baratas, que son iguales."
   },
   {
-   "show": "Las de 90 te habrían durado dos años. / *Las baratas te han salido casi tres veces más caras.*",
+   "show": "Las de 90 te habrían durado dos años. / *Las baratas te han salido* / *casi tres veces más caras.*",
    "pause": 0.3
   },
   {
@@ -24,7 +24,7 @@
    "pause": 0.3
   },
   {
-   "show": "La primera: // *cuenta los usos antes de pagar.*",
+   "show": "La primera: // *calcula cuántas veces lo vas a usar / antes de pagar.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
@@ -38,16 +38,16 @@
    "pausa_media": 0.45
   },
   {
-   "show": "El colchón, los zapatos, la silla en la que trabajas. / Unos zapatos de 120 euros que te pones a diario / *salen a menos de 20 céntimos por día en dos años.*",
+   "show": "El colchón, los zapatos, / la silla en la que trabajas. / Unos zapatos de 120 euros / que te pones a diario / *salen a menos de 20 céntimos al día* / *en dos años.*",
    "pause": 0.3
   },
   {
-   "show": "La tercera: // *lo de una vez, alquilado o prestado.*",
+   "show": "La tercera: // *lo que vas a usar una vez, / alquílalo o pídelo prestado.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Un traje que compras para una sola boda / *lo pagas entero por un solo día.*",
+   "show": "Un traje que compras para una boda / *lo pagas entero por un solo día.*",
    "pause": 0.3
   },
   {
@@ -118,5 +118,6 @@
    }
   ]
  },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+ "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

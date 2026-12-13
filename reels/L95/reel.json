@@ -16,19 +16,19 @@
    "pause": 0.3
   },
   {
-   "show": "Se llama efecto IKEA: / valoramos más lo que hemos hecho nosotros, / *aunque esté peor hecho.*",
+   "show": "Se llama efecto IKEA: / valoramos más lo que montamos nosotros, / *aunque quede peor.*",
    "pause": 0.3
   },
   {
-   "show": "En un estudio publicado en 2012, / la gente pagaba más / por una caja que había montado ella / *que por la misma caja ya montada.*",
+   "show": "En un estudio de 2012, / la gente pagaba más / por una caja que había montado ella / *que por la misma caja ya montada.*",
    "pause": 0.3
   },
   {
-   "show": "En el trabajo pasa igual con los proyectos. / *Tres reglas para que no te ciegue.*",
+   "show": "En el trabajo pasa igual con los proyectos. / *Tres reglas para que no te nuble el juicio.*",
    "pause": 0.3
   },
   {
-   "show": "La primera: // *deja que tu equipo construya.*",
+   "show": "La primera: // *deja que tu equipo ponga su parte.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
@@ -132,5 +132,6 @@
    }
   ]
  },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+ "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

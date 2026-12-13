@@ -1,122 +1,123 @@
 {
-  "id": "L65",
-  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
-  "titulo": "La curva del olvido",
-  "tema": "Hábitos",
-  "idea": "L65, 13-12-2026: reescrito. Curva del olvido de Ebbinghaus (1885), medida en sí mismo con sílabas sin sentido: al día siguiente había olvidado alrededor de dos tercios. Repaso espaciado: al día, a la semana, al mes.",
-  "situacion": "Te pasas la tarde estudiando y a la semana no te acuerdas de casi nada.",
-  "lines": [
-    {
-      "show": "Te pasas la tarde estudiando / *y a la semana no te acuerdas de casi nada.*",
-      "pause": 0.45,
-      "bocadillo": "Esto me lo sabía."
-    },
-    {
-      "show": "No es que tengas mala memoria. / *Le pasa a todo el mundo, y tiene nombre.*",
-      "pause": 0.3
-    },
-    {
-      "show": "Se llama curva del olvido. / *La midió Hermann Ebbinghaus en 1885,* / aprendiéndose él mismo / *listas de sílabas sin sentido.*",
-      "pause": 0.3
-    },
-    {
-      "show": "Al día siguiente / *ya había olvidado más de la mitad.*",
-      "pause": 0.3
-    },
-    {
-      "show": "Tres repasos para que no se te escape.",
-      "pause": 0.3
-    },
-    {
-      "show": "El primero: // *al día siguiente.*",
-      "pause": 0.3,
-      "pausa_media": 0.45
-    },
-    {
-      "show": "Diez minutos, sin abrir los apuntes. / *Intenta recordarlo tú solo.* / Lo que no te salga / *es lo que hay que repasar.*",
-      "pause": 0.3
-    },
-    {
-      "show": "El segundo: // *a la semana.*",
-      "pause": 0.3,
-      "pausa_media": 0.45
-    },
-    {
-      "show": "Esta vez te costará menos. / *Lo repasado se olvida más despacio.*",
-      "pause": 0.3
-    },
-    {
-      "show": "El tercero: // *al mes.*",
-      "pause": 0.3,
-      "pausa_media": 0.45
-    },
-    {
-      "show": "Tres repasos cortos / *valen más que otra tarde entera.*",
-      "pause": 0.3
-    },
-    {
-      "show": "No necesitabas estudiar más horas. / *Necesitabas volver a mirarlo a tiempo,* / *antes de que se borre.*",
-      "pause": 0.3
-    },
-    {
-      "show": "Mándaselo a ese amigo / *que se lo estudia todo la noche de antes.*",
-      "pause": 0.3
-    }
-  ],
-  "texto_publicacion": "Te pasas la tarde estudiando y a la semana no te acuerdas de casi nada. Se llama curva del olvido y la midió Hermann Ebbinghaus en 1885. Tres repasos para que no se te escape.\n\n#aprendizaje #estudio #habitos #crecimientopersonal",
-  "version_anterior": {
-    "fecha": "13-12-2026",
-    "lines": [
-      {
-        "show": "Mañana habrás olvidado / *más de la mitad de lo que aprendas hoy.*",
-        "pause": 0.45,
-        "bocadillo": "Si ayer me lo sabía."
-      },
-      {
-        "show": "Se llama curva del olvido. / *La midió el psicólogo Ebbinghaus en 1885* / *aprendiéndose listas de sílabas.*",
-        "pause": 0.3
-      },
-      {
-        "show": "Lo que no se repasa se pierde rápido. / *Con tres repasos se evita.*",
-        "pause": 0.3
-      },
-      {
-        "show": "El primero: // *al día siguiente.*",
-        "pause": 0.3,
-        "pausa_media": 0.45
-      },
-      {
-        "show": "Diez minutos, sin mirar los apuntes. / *Intenta recordarlo tú.*",
-        "pause": 0.3
-      },
-      {
-        "show": "El segundo: // *a la semana.*",
-        "pause": 0.3,
-        "pausa_media": 0.45
-      },
-      {
-        "show": "Te costará menos, / *y lo que falle es lo que hay que releer.*",
-        "pause": 0.3
-      },
-      {
-        "show": "El tercero: // *al mes.*",
-        "pause": 0.3,
-        "pausa_media": 0.45
-      },
-      {
-        "show": "Con tres repasos espaciados / *se te queda más que con una tarde entera estudiando.*",
-        "pause": 0.3
-      },
-      {
-        "show": "No hace falta estudiar más horas: / *hace falta repasar a tiempo.*",
-        "pause": 0.3
-      },
-      {
-        "show": "Mándaselo a ese amigo / *que lo estudia todo la noche de antes.*",
-        "pause": 0.3
-      }
-    ]
+ "id": "L65",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La curva del olvido",
+ "tema": "Hábitos",
+ "idea": "L65, 13-12-2026: reescrito. Curva del olvido de Ebbinghaus (1885), medida en sí mismo con sílabas sin sentido: al día siguiente había olvidado alrededor de dos tercios. Repaso espaciado: al día, a la semana, al mes.",
+ "situacion": "Te pasas la tarde estudiando y a la semana no te acuerdas de casi nada.",
+ "lines": [
+  {
+   "show": "Te pasas la tarde estudiando / *y a la semana no te acuerdas de casi nada.*",
+   "pause": 0.45,
+   "bocadillo": "Esto me lo sabía."
   },
-  "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
-  "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio)."
+  {
+   "show": "No es que tengas mala memoria. / *Le pasa a todo el mundo, y tiene nombre.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Se llama curva del olvido. / *La midió Hermann Ebbinghaus en 1885,* / consigo mismo, / *con listas de sílabas sin sentido.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Al día siguiente / *ya había olvidado más de la mitad.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres repasos para que no se te escape.",
+   "pause": 0.3
+  },
+  {
+   "show": "El primero: // *al día siguiente.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Diez minutos, sin abrir los apuntes. / *Intenta recordarlo tú solo.* / Lo que no te salga / *es lo que hay que repasar.*",
+   "pause": 0.3
+  },
+  {
+   "show": "El segundo: // *a la semana.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Esta vez te costará menos. / *Lo que ya has repasado* / *se olvida más despacio.*",
+   "pause": 0.3
+  },
+  {
+   "show": "El tercero: // *al mes.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Tres repasos cortos / *valen más que otra tarde entera.*",
+   "pause": 0.3
+  },
+  {
+   "show": "No necesitabas estudiar más horas. / *Necesitabas repasarlo a tiempo,* / *antes de que se te borrara.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese amigo / *que se lo estudia todo la noche de antes.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Te pasas la tarde estudiando y a la semana no te acuerdas de casi nada. Se llama curva del olvido y la midió Hermann Ebbinghaus en 1885. Tres repasos para que no se te escape.\n\n#aprendizaje #estudio #habitos #crecimientopersonal",
+ "version_anterior": {
+  "fecha": "13-12-2026",
+  "lines": [
+   {
+    "show": "Mañana habrás olvidado / *más de la mitad de lo que aprendas hoy.*",
+    "pause": 0.45,
+    "bocadillo": "Si ayer me lo sabía."
+   },
+   {
+    "show": "Se llama curva del olvido. / *La midió el psicólogo Ebbinghaus en 1885* / *aprendiéndose listas de sílabas.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Lo que no se repasa se pierde rápido. / *Con tres repasos se evita.*",
+    "pause": 0.3
+   },
+   {
+    "show": "El primero: // *al día siguiente.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Diez minutos, sin mirar los apuntes. / *Intenta recordarlo tú.*",
+    "pause": 0.3
+   },
+   {
+    "show": "El segundo: // *a la semana.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Te costará menos, / *y lo que falle es lo que hay que releer.*",
+    "pause": 0.3
+   },
+   {
+    "show": "El tercero: // *al mes.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Con tres repasos espaciados / *se te queda más que con una tarde entera estudiando.*",
+    "pause": 0.3
+   },
+   {
+    "show": "No hace falta estudiar más horas: / *hace falta repasar a tiempo.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Mándaselo a ese amigo / *que lo estudia todo la noche de antes.*",
+    "pause": 0.3
+   }
+  ]
+ },
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+ "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio).",
+ "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

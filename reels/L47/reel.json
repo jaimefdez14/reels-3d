@@ -16,11 +16,11 @@
    "pause": 0.3
   },
   {
-   "show": "Hay un orden para salir: / *se llama método de la avalancha.*",
+   "show": "Para salir de ahí hay un orden: / *se llama método de la avalancha.*",
    "pause": 0.3
   },
   {
-   "show": "Primero se ataca la deuda / *que más intereses te cobra.*",
+   "show": "Consiste en pagar primero la deuda / *que más intereses te cobra.*",
    "pause": 0.3
   },
   {
@@ -37,21 +37,21 @@
    "pause": 0.3
   },
   {
-   "show": "El segundo: // *paga el mínimo de todas menos de una.*",
+   "show": "El segundo: // *paga el mínimo en todas menos en una.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "A la que más intereses tiene, / *todo lo que te sobre del mes.*",
+   "show": "Y a esa, la que más intereses tiene, / *todo lo que te sobre a final de mes.*",
    "pause": 0.3
   },
   {
-   "show": "El tercero: // *cuando caiga una, empuja la siguiente.*",
+   "show": "El tercero: // *cuando liquides una, pasa a la siguiente.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Lo que pagabas por la que has liquidado, / *se lo sumas a la siguiente.* / Cada deuda cae antes que la anterior: / *por eso se llama avalancha.*",
+   "show": "Lo que pagabas por la que has liquidado, / *se lo sumas a la siguiente.* / Cada deuda cae más rápido que la anterior: / *por eso se llama avalancha.*",
    "pause": 0.3
   },
   {
@@ -117,5 +117,6 @@
    }
   ]
  },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+ "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

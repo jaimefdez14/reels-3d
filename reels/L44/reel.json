@@ -12,11 +12,11 @@
    "bocadillo": "Ahí no se pierde nada."
   },
   {
-   "show": "Aun así, has perdido dinero. / Con los precios subiendo un 3 % al año, / *esos 10.000 compran lo mismo que 8.600 hace cinco años.*",
+   "show": "Aun así, has perdido dinero. / Si los precios suben un 3 % al año, / *hoy esos 10.000 compran* / *lo que compraban 8.600 hace cinco años.*",
    "pause": 0.3
   },
   {
-   "show": "Se llama pérdida de poder adquisitivo: / *el número no baja, / lo que compras con él, sí.*",
+   "show": "Se llama pérdida de poder adquisitivo: / *la cifra no baja; / lo que compras con ella, sí.*",
    "pause": 0.3
   },
   {
@@ -24,12 +24,12 @@
    "pause": 0.3
   },
   {
-   "show": "La primera: // *separa el dinero por plazos.*",
+   "show": "La primera: // *separa el dinero / según cuándo lo vayas a necesitar.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Tres meses de gastos, a mano. / *Ese sí puede estar quieto: es para imprevistos.*",
+   "show": "Tres meses de gastos, siempre a mano. / *Ese dinero sí puede estar parado:* / *es para imprevistos.*",
    "pause": 0.3
   },
   {
@@ -42,7 +42,7 @@
    "pause": 0.3
   },
   {
-   "show": "La tercera: // *una vez al año, compara con los precios.*",
+   "show": "La tercera: // *una vez al año, compáralo / con lo que han subido los precios.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
@@ -55,7 +55,7 @@
    "pause": 0.3
   },
   {
-   "show": "Mándaselo a ese amigo / *que presume de no haber tocado nunca sus ahorros.*",
+   "show": "Mándaselo a ese amigo / *que presume de no haber tocado nunca* / *sus ahorros.*",
    "pause": 0.3
   }
  ],
@@ -113,5 +113,6 @@
    }
   ]
  },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+ "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }

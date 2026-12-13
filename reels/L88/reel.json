@@ -7,11 +7,11 @@
  "situacion": "Con un plazo para el viernes trabajas como nunca; con uno para dentro de una hora te quedas mirando la pantalla.",
  "lines": [
   {
-   "show": "Con un plazo para el viernes, / *trabajas como nunca.*",
+   "show": "Si tienes que entregarlo el viernes, / *trabajas como nunca.*",
    "pause": 0.45
   },
   {
-   "show": "Con un plazo para dentro de una hora, / *te quedas mirando la pantalla.*",
+   "show": "Si es para dentro de una hora, / *te quedas en blanco mirando la pantalla.*",
    "pause": 0.3,
    "bocadillo": "No me sale nada."
   },
@@ -24,7 +24,7 @@
    "pause": 0.3
   },
   {
-   "show": "Contigo pasa igual: / la presión te ayuda hasta un punto, / *y a partir de ahí te hunde.*",
+   "show": "A ti te pasa lo mismo: / la presión te ayuda hasta cierto punto, / *y a partir de ahí te hunde.*",
    "pause": 0.3
   },
   {
@@ -41,16 +41,16 @@
    "pause": 0.3
   },
   {
-   "show": "La segunda: // *la prisa, para lo fácil.*",
+   "show": "La segunda: // *deja las prisas para lo fácil.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Contestar correos con prisa sale bien. / *Un presupuesto con prisa sale con errores.*",
+   "show": "Un correo contestado deprisa sale bien. / *Un presupuesto hecho deprisa* / *sale con errores.*",
    "pause": 0.3
   },
   {
-   "show": "La tercera: // *si te bloqueas, parte la tarea.*",
+   "show": "La tercera: // *si te bloqueas, divide la tarea en trozos.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
@@ -59,7 +59,7 @@
    "pause": 0.3
   },
   {
-   "show": "Más presión no es más rendimiento: / *pasado ese punto, es menos.*",
+   "show": "Más presión no significa rendir más: / *pasado ese punto, rindes menos.*",
    "pause": 0.3
   },
   {
@@ -121,5 +121,6 @@
    }
   ]
  },
- "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+ "revision_13_12": "Un corrector nativo (corrector.md) y un lector en frío (lector.md) por guion; aplicados solo errores (calcos, concordancia, referentes, datos)."
 }
