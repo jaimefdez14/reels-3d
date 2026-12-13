@@ -1,79 +1,126 @@
 {
- "id": "L60",
- "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
- "titulo": "La ley de Price",
- "tema": "Trabajo",
- "idea": "L60, 28-11-2026: Jaime «prepara 30 guiones». Molde de L41 (docs/METRICAS-2026-11-28.md): contradicción en el gancho, concepto con nombre, tres reglas y envío. Guion en texto, sin escena ni voz.",
- "situacion": "En tu departamento hay dos o tres personas que sacan casi todo el trabajo y el resto acompaña.",
- "lines": [
-  {
-   "show": "En una empresa de cien personas, / *diez hacen la mitad del trabajo.*",
-   "pause": 0.45,
-   "bocadillo": "¿Y los otros noventa?"
+  "id": "L60",
+  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+  "titulo": "La ley de Price",
+  "tema": "Trabajo",
+  "idea": "L60, 13-12-2026: reescrito. Ley de Price (Derek de Solla Price, 1963): la mitad de los artículos científicos los firma la raíz cuadrada del número de autores. Fuera de la ciencia es una aproximación y se dice así.",
+  "situacion": "En tu oficina hay cuatro o cinco personas que sacan adelante casi todo.",
+  "lines": [
+    {
+      "show": "En tu oficina hay cuatro o cinco personas / *que sacan adelante casi todo.*",
+      "pause": 0.45,
+      "bocadillo": "Pregúntale a Marta."
+    },
+    {
+      "show": "No es casualidad. / *Tiene nombre: ley de Price.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Derek Price, historiador de la ciencia, / la describió en 1963 contando artículos: / con cien autores, / *la mitad de los artículos los firman diez.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Diez: la raíz cuadrada de cien. / *Fuera de la ciencia no es exacta,* / *pero se parece mucho a tu oficina.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Tres cosas que hacer con ella.",
+      "pause": 0.3
+    },
+    {
+      "show": "La primera: // *averigua quiénes son esos diez.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Y fíjate en lo que no hacen: / *casi nunca están en todas las reuniones.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La segunda: // *mira qué parte de tu trabajo da resultado.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Suele ser una parte pequeña de tu agenda. / *Dale las mejores horas del día.*",
+      "pause": 0.3
+    },
+    {
+      "show": "La tercera: // *si diriges un equipo, cuida a esos pocos.*",
+      "pause": 0.3,
+      "pausa_media": 0.45
+    },
+    {
+      "show": "Cuando se va uno, / no se va una persona: / *se va medio departamento.*",
+      "pause": 0.3
+    },
+    {
+      "show": "El trabajo nunca se reparte a partes iguales. / *El sueldo, casi siempre sí.*",
+      "pause": 0.3
+    },
+    {
+      "show": "Mándaselo a ese compañero / *que saca adelante medio departamento.*",
+      "pause": 0.3
+    }
+  ],
+  "texto_publicacion": "En tu oficina hay cuatro o cinco personas que sacan adelante casi todo. Tiene nombre: ley de Price. Fuera de la ciencia es una aproximación, pero se parece mucho a tu oficina. Tres cosas que hacer con ella.\n\n#trabajo #productividad #equipo #liderazgo",
+  "version_anterior": {
+    "fecha": "13-12-2026",
+    "lines": [
+      {
+        "show": "En una empresa de cien personas, / *diez hacen la mitad del trabajo.*",
+        "pause": 0.45,
+        "bocadillo": "¿Y los otros noventa?"
+      },
+      {
+        "show": "Se llama ley de Price: / *la mitad del trabajo la hace* / *la raíz cuadrada de la plantilla.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Un físico la formuló en 1963 / contando artículos de científicos, / *y en muchas empresas pasa algo parecido.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Tres cosas que puedes hacer con ella.",
+        "pause": 0.3
+      },
+      {
+        "show": "La primera: // *averigua quiénes son esos diez.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Fíjate en cómo trabajan / *y en qué no pierden el tiempo.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La segunda: // *mira qué parte de tu trabajo da resultado.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Dedícale más horas a eso / *y menos a lo que nadie echa en falta.*",
+        "pause": 0.3
+      },
+      {
+        "show": "La tercera: // *si tienes equipo, cuida a esos pocos.*",
+        "pause": 0.3,
+        "pausa_media": 0.45
+      },
+      {
+        "show": "Cuando se va uno de ellos, / *se nota como si se fueran muchos.*",
+        "pause": 0.3
+      },
+      {
+        "show": "El trabajo nunca se reparte / *a partes iguales.*",
+        "pause": 0.3
+      },
+      {
+        "show": "Mándaselo a ese compañero / *que saca adelante medio departamento.*",
+        "pause": 0.3
+      }
+    ]
   },
-  {
-   "show": "Se llama ley de Price: / *la mitad del trabajo la hace* / *la raíz cuadrada de la plantilla.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Un físico la formuló en 1963 / contando artículos de científicos, / *y en muchas empresas pasa algo parecido.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Tres cosas que puedes hacer con ella.",
-   "pause": 0.3
-  },
-  {
-   "show": "La primera: // *averigua quiénes son esos diez.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Fíjate en cómo trabajan / *y en qué no pierden el tiempo.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La segunda: // *mira qué parte de tu trabajo da resultado.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Dedícale más horas a eso / *y menos a lo que nadie echa en falta.*",
-   "pause": 0.3
-  },
-  {
-   "show": "La tercera: // *si tienes equipo, cuida a esos pocos.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
-  },
-  {
-   "show": "Cuando se va uno de ellos, / *se nota como si se fueran muchos.*",
-   "pause": 0.3
-  },
-  {
-   "show": "El trabajo nunca se reparte / *a partes iguales.*",
-   "pause": 0.3
-  },
-  {
-   "show": "Mándaselo a ese compañero / *que saca adelante medio departamento.*",
-   "pause": 0.3
-  }
- ],
- "texto_publicacion": "En una empresa de cien personas, diez hacen la mitad del trabajo. Se llama ley de Price: un físico la formuló en 1963 contando artículos de científicos, y en muchas empresas pasa algo parecido. Es una aproximación, no una ley exacta.\n\n#trabajo #productividad #equipo #liderazgo",
- "corrector": [
-  {
-   "ronda": 1,
-   "nota": "regla 25: un corrector nativo, una vez; solo errores (calco, referente, giro que aquí no se usa)",
-   "cambios": []
-  }
- ],
- "lector": [
-  {
-   "ronda": 1,
-   "nota_lector": 8,
-   "nota": "regla 25: un lector en frío, una vez; solo se cambia lo que no se entiende oyéndolo (referente, contradicción, elipsis); pasa por un corrector nuevo (regla 18)",
-   "cambios": []
-  }
- ],
- "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio)."
+  "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco.",
+  "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio)."
 }

@@ -3,16 +3,24 @@
  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
  "titulo": "El método de la avalancha",
  "tema": "Dinero",
- "idea": "L47, 27-11-2026: Jaime «genera nuevos guiones». Ganchos con cifra o situación general (docs/METRICAS-2026-11-24.md), herramienta de pasos y cierre a un amigo. Guion en texto, sin escena ni voz.",
- "situacion": "Pagas el mínimo de la tarjeta cada mes y la deuda no baja.",
+ "idea": "L47, 27-11-2026: Jaime «genera nuevos guiones». Ganchos con cifra o situación general (docs/METRICAS-2026-11-24.md), herramienta de pasos y cierre a un amigo. Guion en texto, sin escena ni voz. Reescrito el 13-12-2026.",
+ "situacion": "Debes 3.000 euros en la tarjeta, pagas cada mes y la deuda casi no baja.",
  "lines": [
   {
-   "show": "Una tarjeta al 20 % / *te cobra 200 euros al año por cada mil que debes.*",
+   "show": "Debes 3.000 euros en la tarjeta, / al 20 % de interés. / *Pagas 60 al mes y la deuda casi no baja.*",
    "pause": 0.45,
    "bocadillo": "Solo pago el mínimo."
   },
   {
-   "show": "Se llama método de la avalancha / *y sirve para salir de deudas: / pagar antes la que más intereses tiene.*",
+   "show": "De esos 60, unos 50 son intereses. / *A ese ritmo, tardas nueve años en pagarla.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Hay un orden para salir: / *se llama método de la avalancha.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Primero se ataca la deuda / *que más intereses te cobra.*",
    "pause": 0.3
   },
   {
@@ -20,34 +28,34 @@
    "pause": 0.3
   },
   {
-   "show": "El primero: // *apunta todas tus deudas / y lo que te cobran de intereses.*",
+   "show": "El primero: // *pon todas tus deudas en una lista.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Tarjeta, préstamo del coche, compras a plazos. / *Cada una con su interés.*",
+   "show": "La tarjeta, el préstamo del coche, / el móvil a plazos. / *Cada una con su interés al lado.*",
    "pause": 0.3
   },
   {
-   "show": "El segundo: // *paga la cuota mínima de todas.*",
+   "show": "El segundo: // *paga el mínimo de todas menos de una.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Y todo lo que te sobre del mes, / *a la que más intereses tenga.*",
+   "show": "A la que más intereses tiene, / *todo lo que te sobre del mes.*",
    "pause": 0.3
   },
   {
-   "show": "El tercero: // *cuando liquides una, pasa a la siguiente.*",
+   "show": "El tercero: // *cuando caiga una, empuja la siguiente.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Lo que pagabas por la que has liquidado, / *súmaselo a la siguiente.*",
+   "show": "Lo que pagabas por la que has liquidado, / *se lo sumas a la siguiente.* / Cada deuda cae antes que la anterior: / *por eso se llama avalancha.*",
    "pause": 0.3
   },
   {
-   "show": "Pagar solo el mínimo / *es la forma más lenta de salir de una deuda.*",
+   "show": "Pagar solo el mínimo / *es justo lo que el banco espera que hagas.*",
    "pause": 0.3
   },
   {
@@ -55,82 +63,59 @@
    "pause": 0.3
   }
  ],
- "corrector": [
-  {
-   "ronda": 1,
-   "nota": "regla 25: solo errores (calco, referente que falla, palabra que aquí no se usa); los cambios de gusto no se aplican",
-   "cambios": [
-    {
-     "linea": 0,
-     "antes": "Una tarjeta al 20 % anual / *te cobra 200 euros al año por cada mil que debes.*",
-     "despues": "Una tarjeta al 20 % / *te cobra 200 euros al año por cada mil que debes.*"
-    },
-    {
-     "linea": 1,
-     "antes": "Se llama método de la avalancha: / *pagar primero la deuda que más cuesta.*",
-     "despues": "Se llama método de la avalancha: / *pagar antes la deuda que más intereses tiene.*"
-    },
-    {
-     "linea": 3,
-     "antes": "El primero: // *apunta todas tus deudas con su interés.*",
-     "despues": "El primero: // *apunta todas tus deudas / y lo que te cobran de intereses.*"
-    },
-    {
-     "linea": 4,
-     "antes": "Tarjeta, préstamo del coche, compras a plazos. / *Cada una con lo que te cobra al año.*",
-     "despues": "Tarjeta, préstamo del coche, compras a plazos. / *Cada una con lo que te cobran al año.*"
-    },
-    {
-     "linea": 6,
-     "antes": "Y lo que te sobre, / *a la que cobra más intereses.*",
-     "despues": "Y lo que te sobre, / *a la que tenga más intereses.*"
-    },
-    {
-     "linea": 0,
-     "antes": "Solo es el pago mínimo.",
-     "despues": "Solo pago el mínimo.",
-     "bocadillo": true
-    }
-   ]
-  }
- ],
- "lector": [
-  {
-   "ronda": 1,
-   "nota": "7/10; cambios por frases que no se entendían oyéndolas o no cuadraban; pasan por un corrector nuevo (regla 18)",
-   "cambios": [
-    {
-     "linea": 1,
-     "antes": "Se llama método de la avalancha: / *pagar antes la deuda que más intereses tiene.*",
-     "despues": "Se llama método de la avalancha / *y sirve para salir de deudas: / pagar antes la que más intereses tiene.*"
-    },
-    {
-     "linea": 4,
-     "antes": "Tarjeta, préstamo del coche, compras a plazos. / *Cada una con lo que te cobran al año.*",
-     "despues": "Tarjeta, préstamo del coche, compras a plazos. / *Cada una con su interés.*"
-    },
-    {
-     "linea": 5,
-     "antes": "El segundo: // *paga el mínimo de todas.*",
-     "despues": "El segundo: // *paga la cuota mínima de todas.*"
-    },
-    {
-     "linea": 6,
-     "antes": "Y lo que te sobre, / *a la que tenga más intereses.*",
-     "despues": "Y todo lo que te sobre del mes, / *a la que más intereses tenga.*"
-    },
-    {
-     "linea": 7,
-     "antes": "El tercero: // *cuando termines una, sigue con la siguiente.*",
-     "despues": "El tercero: // *cuando liquides una, pasa a la siguiente.*"
-    },
-    {
-     "linea": 8,
-     "antes": "Lo que pagabas por la primera, / *súmalo a la segunda.*",
-     "despues": "Lo que pagabas por la que has liquidado, / *súmaselo a la siguiente.*"
-    }
-   ]
-  }
- ],
- "texto_publicacion": "Una tarjeta al 20 % te cobra 200 euros al año por cada mil que debes. El método de la avalancha sirve para salir de deudas en tres pasos: primero la que más intereses tiene.\n\nNo es asesoramiento financiero.\n\n#finanzaspersonales #deudas #dinero #ahorro"
+ "texto_publicacion": "Debes 3.000 euros en la tarjeta al 20 % de interés y pagas 60 al mes: unos 50 son intereses y tardarías nueve años en pagarla. Hay un orden para salir de deudas: el método de la avalancha, en tres pasos.\n\nNo es asesoramiento financiero.\n\n#finanzaspersonales #deudas #dinero #ahorro",
+ "version_anterior": {
+  "fecha": "13-12-2026",
+  "lines": [
+   {
+    "show": "Una tarjeta al 20 % / *te cobra 200 euros al año por cada mil que debes.*",
+    "pause": 0.45,
+    "bocadillo": "Solo pago el mínimo."
+   },
+   {
+    "show": "Se llama método de la avalancha / *y sirve para salir de deudas: / pagar antes la que más intereses tiene.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Se hace en tres pasos.",
+    "pause": 0.3
+   },
+   {
+    "show": "El primero: // *apunta todas tus deudas / y lo que te cobran de intereses.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Tarjeta, préstamo del coche, compras a plazos. / *Cada una con su interés.*",
+    "pause": 0.3
+   },
+   {
+    "show": "El segundo: // *paga la cuota mínima de todas.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Y todo lo que te sobre del mes, / *a la que más intereses tenga.*",
+    "pause": 0.3
+   },
+   {
+    "show": "El tercero: // *cuando liquides una, pasa a la siguiente.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Lo que pagabas por la que has liquidado, / *súmaselo a la siguiente.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Pagar solo el mínimo / *es la forma más lenta de salir de una deuda.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Mándaselo a ese amigo / *que paga el mínimo de la tarjeta cada mes.*",
+    "pause": 0.3
+   }
+  ]
+ },
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
 }

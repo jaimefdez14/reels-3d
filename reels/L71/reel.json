@@ -3,20 +3,24 @@
  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
  "titulo": "El efecto halo",
  "tema": "Crecimiento",
- "idea": "L71, 28-11-2026: Jaime «prepara 30 guiones». Molde de L41 (docs/METRICAS-2026-11-28.md): contradicción en el gancho, concepto con nombre, tres reglas y envío. Guion en texto, sin escena ni voz.",
- "situacion": "Alguien te cae bien en los primeros cinco minutos y ya das por hecho que es bueno en lo suyo.",
+ "idea": "L71, 28-11-2026: Jaime «prepara 30 guiones». Molde de L41 (docs/METRICAS-2026-11-28.md): contradicción en el gancho, concepto con nombre, tres reglas y envío. Reescrito el 13-12-2026 desde la situación.",
+ "situacion": "Entrevistas a alguien simpático y puntual y antes de leer su currículum ya has decidido que es bueno.",
  "lines": [
   {
-   "show": "Si alguien te cae bien, / *das por hecho que también trabaja bien.*",
-   "pause": 0.45,
-   "bocadillo": "Qué majo. Seguro que es bueno."
+   "show": "Entrevistas a alguien que llega puntual, / *sonríe y habla de maravilla.*",
+   "pause": 0.45
   },
   {
-   "show": "Se llama efecto halo: / *una cualidad que ves a simple vista* / *te hace suponer todas las demás.*",
+   "show": "Y antes de mirar su currículum / *ya has decidido que es bueno.*",
+   "pause": 0.3,
+   "bocadillo": "Este me encanta."
+  },
+  {
+   "show": "Se llama efecto halo: / una cualidad que salta a la vista / *te hace imaginar todas las demás.*",
    "pause": 0.3
   },
   {
-   "show": "Lo describió un psicólogo en 1920 / *con oficiales que puntuaban a sus soldados.*",
+   "show": "Lo describió un psicólogo en 1920. / *Al soldado con buena planta, / sus oficiales lo veían* / *también listo y buen líder.*",
    "pause": 0.3
   },
   {
@@ -24,12 +28,12 @@
    "pause": 0.3
   },
   {
-   "show": "La primera: // *separa lo que has visto* / *de lo que supones.*",
+   "show": "La primera: // *separa lo que has visto de lo que supones.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Que es puntual y habla bien lo has visto. / *Que sea bueno en lo suyo, todavía no.*",
+   "show": "Que es puntual, lo has visto. / *Que sabe hacer su trabajo, todavía no.*",
    "pause": 0.3
   },
   {
@@ -38,7 +42,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Un trabajo anterior o un encargo corto / *dicen más que una buena conversación.*",
+   "show": "Un encargo corto de una tarde / *dice más que una hora de buena conversación.*",
    "pause": 0.3
   },
   {
@@ -47,33 +51,76 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Primero el trato y después el resultado, / *sin que una nota arrastre a la otra.*",
+   "show": "Primero el trato, después el resultado, / *y que una nota no arrastre a la otra.*",
    "pause": 0.3
   },
   {
-   "show": "Caer bien y trabajar bien / *son dos cosas distintas.*",
+   "show": "Funciona también al revés: / *al que te cae mal le ves todos los defectos.*",
    "pause": 0.3
   },
   {
-   "show": "Mándaselo a ese amigo / *que se fía de todo el que le cae bien.*",
+   "show": "Mándaselo a ese amigo / *que se fía de cualquiera que le cae bien.*",
    "pause": 0.3
   }
  ],
- "texto_publicacion": "Si alguien te cae bien, das por hecho que también trabaja bien. Se llama efecto halo y lo describió un psicólogo en 1920. Tres reglas para que no te engañe.\n\n#psicologia #trabajo #liderazgo #decisiones",
- "corrector": [
-  {
-   "ronda": 1,
-   "nota": "regla 25: un corrector nativo, una vez; solo errores (calco, referente, giro que aquí no se usa)",
-   "cambios": []
-  }
- ],
- "lector": [
-  {
-   "ronda": 1,
-   "nota_lector": 8,
-   "nota": "regla 25: un lector en frío, una vez; solo se cambia lo que no se entiende oyéndolo (referente, contradicción, elipsis); pasa por un corrector nuevo (regla 18)",
-   "cambios": []
-  }
- ],
- "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio)."
+ "texto_publicacion": "Alguien llega puntual, sonríe y habla de maravilla, y ya has decidido que es bueno en lo suyo. Se llama efecto halo, lo describió un psicólogo en 1920, y hay tres reglas para que no te engañe.\n\n#psicologia #trabajo #sesgos #crecimientopersonal",
+ "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio).",
+ "version_anterior": {
+  "fecha": "13-12-2026",
+  "lines": [
+   {
+    "show": "Si alguien te cae bien, / *das por hecho que también trabaja bien.*",
+    "pause": 0.45,
+    "bocadillo": "Qué majo. Seguro que es bueno."
+   },
+   {
+    "show": "Se llama efecto halo: / *una cualidad que ves a simple vista* / *te hace suponer todas las demás.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Lo describió un psicólogo en 1920 / *con oficiales que puntuaban a sus soldados.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Tres reglas para que no te engañe.",
+    "pause": 0.3
+   },
+   {
+    "show": "La primera: // *separa lo que has visto* / *de lo que supones.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Que es puntual y habla bien lo has visto. / *Que sea bueno en lo suyo, todavía no.*",
+    "pause": 0.3
+   },
+   {
+    "show": "La segunda: // *pide una prueba.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Un trabajo anterior o un encargo corto / *dicen más que una buena conversación.*",
+    "pause": 0.3
+   },
+   {
+    "show": "La tercera: // *puntúa cada cosa por separado.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Primero el trato y después el resultado, / *sin que una nota arrastre a la otra.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Caer bien y trabajar bien / *son dos cosas distintas.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Mándaselo a ese amigo / *que se fía de todo el que le cae bien.*",
+    "pause": 0.3
+   }
+  ]
+ },
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
 }

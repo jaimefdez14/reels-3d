@@ -3,128 +3,115 @@
  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
  "titulo": "La pérdida de poder adquisitivo",
  "tema": "Dinero",
- "idea": "L44, 27-11-2026: Jaime «genera nuevos guiones». Ganchos con cifra o situación general (docs/METRICAS-2026-11-24.md), herramienta de pasos y cierre a un amigo. Guion en texto, sin escena ni voz.",
- "situacion": "Guardas el dinero en la cuenta corriente y con los años da para menos.",
+ "idea": "L44, 27-11-2026: Jaime «genera nuevos guiones». Ganchos con cifra o situación general (docs/METRICAS-2026-11-24.md), herramienta de pasos y cierre a un amigo. Guion en texto, sin escena ni voz. Reescrito el 13-12-2026.",
+ "situacion": "Tienes tus ahorros en la cuenta, el saldo no baja nunca y aun así cada año compras menos con ellos.",
  "lines": [
   {
-   "show": "Mil euros en un cajón / *no valen lo mismo dentro de diez años.*",
+   "show": "Tienes 10.000 euros en la cuenta / *y el saldo no ha bajado en cinco años.*",
    "pause": 0.45,
    "bocadillo": "Ahí no se pierde nada."
   },
   {
-   "show": "Si los precios suben un 3 % al año, / *en diez años valdrán unos 744 euros. / Se llama pérdida de poder adquisitivo.*",
+   "show": "Aun así, has perdido dinero. / Con los precios subiendo un 3 % al año, / *esos 10.000 compran lo mismo que 8.600 hace cinco años.*",
    "pause": 0.3
   },
   {
-   "show": "Tres reglas para evitarlo.",
+   "show": "Se llama pérdida de poder adquisitivo: / *el número no baja, / lo que compras con él, sí.*",
    "pause": 0.3
   },
   {
-   "show": "La primera: // *ten a mano tres meses de gastos.*",
+   "show": "Tres reglas para que no te pase.",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *separa el dinero por plazos.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Eso es para imprevistos, / *no para todo el dinero que tengas.*",
+   "show": "Tres meses de gastos, a mano. / *Ese sí puede estar quieto: es para imprevistos.*",
    "pause": 0.3
   },
   {
-   "show": "La segunda: // *lo que no vayas a usar en años, / que no esté parado.*",
+   "show": "La segunda: // *lo que no vas a tocar en años, / que no se quede parado.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Busca una cuenta que te dé intereses, / *o infórmate sobre una inversión / que se ajuste a lo que necesitas.*",
+   "show": "Una cuenta remunerada o un depósito / ya pagan algo. / *Al cero por ciento, pierdes seguro.*",
    "pause": 0.3
   },
   {
-   "show": "La tercera: // *una vez al año, compara lo que rinde / tu dinero con lo que han subido los precios.*",
+   "show": "La tercera: // *una vez al año, compara con los precios.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Si rinde menos de lo que suben los precios, / *pierdes aunque el saldo no baje.*",
+   "show": "Si tu dinero rinde menos / de lo que suben los precios, / *pierdes aunque el saldo crezca.*",
    "pause": 0.3
   },
   {
-   "show": "Ahorrar no es solo guardar: / *es conseguir que lo guardado no pierda valor.*",
+   "show": "Que el saldo no baje / *no quiere decir que no estés perdiendo.*",
    "pause": 0.3
   },
   {
-   "show": "Mándaselo a ese amigo / *que lo guarda todo en la cuenta corriente.*",
+   "show": "Mándaselo a ese amigo / *que presume de no haber tocado nunca sus ahorros.*",
    "pause": 0.3
   }
  ],
- "corrector": [
-  {
-   "ronda": 1,
-   "nota": "regla 25: solo errores (calco, referente que falla, palabra que aquí no se usa); los cambios de gusto no se aplican",
-   "cambios": [
-    {
-     "linea": 2,
-     "antes": "Tres reglas para que no te pase.",
-     "despues": "Tres reglas para evitarlo."
-    },
-    {
-     "linea": 4,
-     "antes": "Tres meses de gastos para imprevistos. / *Lo demás no tiene por qué estar quieto.*",
-     "despues": "Tres meses de gastos para imprevistos. / *Lo demás no tiene por qué estar parado.*"
-    },
-    {
-     "linea": 6,
-     "antes": "Busca una cuenta que te pague algo, / *o infórmate de una inversión que encaje contigo.*",
-     "despues": "Busca una cuenta que te dé intereses, / *o infórmate sobre una inversión / que se ajuste a lo que necesitas.*"
-    },
-    {
-     "linea": 8,
-     "antes": "Si rinde menos que los precios, / *pierdes aunque el saldo no baje.*",
-     "despues": "Si rinde menos de lo que suben los precios, / *pierdes aunque el saldo no baje.*"
-    },
-    {
-     "linea": 9,
-     "antes": "Ahorrar no es solo guardar: / *es que lo guardado no pierda valor.*",
-     "despues": "Ahorrar no es solo guardar: / *es conseguir que lo guardado no pierda valor.*"
-    }
-   ]
-  }
- ],
- "lector": [
-  {
-   "ronda": 1,
-   "nota": "7/10; cambios por frases que no se entendían oyéndolas o no cuadraban; pasan por un corrector nuevo (regla 18)",
-   "cambios": [
-    {
-     "linea": 1,
-     "antes": "Con una inflación del 3 % al año, / *valdrían unos 744 euros. / Se llama pérdida de poder adquisitivo.*",
-     "despues": "Si los precios suben un 3 % al año, / *valdrían unos 744 euros. / Se llama pérdida de poder adquisitivo.*"
-    },
-    {
-     "linea": 3,
-     "antes": "La primera: // *ten a mano solo lo que vayas a necesitar.*",
-     "despues": "La primera: // *ten a mano tres meses de gastos.*"
-    },
-    {
-     "linea": 4,
-     "antes": "Tres meses de gastos para imprevistos. / *Lo demás no tiene por qué estar parado.*",
-     "despues": "Eso es para imprevistos, / *no para todo el dinero que tengas.*"
-    },
-    {
-     "linea": 5,
-     "antes": "La segunda: // *no dejes parado lo que no vas a usar en años.*",
-     "despues": "La segunda: // *lo que no vayas a usar en años, / que no esté parado.*"
-    },
-    {
-     "linea": 6,
-     "antes": "Busca una cuenta que te dé intereses, / *o infórmate sobre una inversión / que se ajuste a lo que necesitas.*",
-     "despues": "Busca una cuenta que te dé intereses, / *o infórmate sobre una inversión / que se ajuste a lo que necesitas.*"
-    },
-    {
-     "linea": 7,
-     "antes": "La tercera: // *una vez al año, compara lo que rinde / con lo que suben los precios.*",
-     "despues": "La tercera: // *una vez al año, compara lo que te da / tu dinero con lo que suben los precios.*"
-    }
-   ]
-  }
- ],
- "texto_publicacion": "Mil euros en un cajón no valen lo mismo dentro de diez años: si los precios suben un 3 % al año, valdrán unos 744. Se llama pérdida de poder adquisitivo. Tres reglas para evitarlo.\n\nNo es asesoramiento financiero.\n\n#finanzaspersonales #ahorro #inflacion #dinero"
+ "texto_publicacion": "Tienes 10.000 euros en la cuenta y el saldo no ha bajado en cinco años. Aun así, has perdido dinero: con los precios subiendo un 3 % al año, compran lo mismo que 8.600 hace cinco años. Se llama pérdida de poder adquisitivo. Tres reglas para que no te pase.\n\nNo es asesoramiento financiero.\n\n#finanzaspersonales #ahorro #inflacion #dinero",
+ "version_anterior": {
+  "fecha": "13-12-2026",
+  "lines": [
+   {
+    "show": "Mil euros en un cajón / *no valen lo mismo dentro de diez años.*",
+    "pause": 0.45,
+    "bocadillo": "Ahí no se pierde nada."
+   },
+   {
+    "show": "Si los precios suben un 3 % al año, / *en diez años valdrán unos 744 euros. / Se llama pérdida de poder adquisitivo.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Tres reglas para evitarlo.",
+    "pause": 0.3
+   },
+   {
+    "show": "La primera: // *ten a mano tres meses de gastos.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Eso es para imprevistos, / *no para todo el dinero que tengas.*",
+    "pause": 0.3
+   },
+   {
+    "show": "La segunda: // *lo que no vayas a usar en años, / que no esté parado.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Busca una cuenta que te dé intereses, / *o infórmate sobre una inversión / que se ajuste a lo que necesitas.*",
+    "pause": 0.3
+   },
+   {
+    "show": "La tercera: // *una vez al año, compara lo que rinde / tu dinero con lo que han subido los precios.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Si rinde menos de lo que suben los precios, / *pierdes aunque el saldo no baje.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Ahorrar no es solo guardar: / *es conseguir que lo guardado no pierda valor.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Mándaselo a ese amigo / *que lo guarda todo en la cuenta corriente.*",
+    "pause": 0.3
+   }
+  ]
+ },
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
 }

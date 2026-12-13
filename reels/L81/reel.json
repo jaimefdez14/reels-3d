@@ -3,38 +3,46 @@
  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
  "titulo": "El Proyecto Aristóteles",
  "tema": "Trabajo",
- "idea": "L81, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
- "situacion": "En tu equipo nadie dice que se ha equivocado hasta que es demasiado tarde.",
+ "idea": "L81, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md). Reescrito el 13-12-2026.",
+ "situacion": "En la reunión el jefe pregunta si alguien ve algún problema, nadie dice nada y tres semanas después el problema estalla.",
  "lines": [
   {
-   "show": "Google estudió 180 equipos / *y lo que más importaba no era el talento.*",
+   "show": "En la reunión, el jefe pregunta / si alguien ve algún problema. / *Silencio.*",
    "pause": 0.45,
    "bocadillo": "Mejor no digo nada."
   },
   {
-   "show": "Era la seguridad psicológica: / *poder equivocarte* / *sin miedo a quedar mal.*",
+   "show": "Tres semanas después, / *el problema que todos veían estalla.*",
    "pause": 0.3
   },
   {
-   "show": "El estudio se llamó Proyecto Aristóteles. / *Tres reglas para tenerla en tu equipo.*",
+   "show": "Google estudió 180 equipos / para saber qué tenían los mejores. / *Y no era el talento.*",
    "pause": 0.3
   },
   {
-   "show": "La primera: // *el jefe es el primero* / *en reconocer sus errores.*",
+   "show": "Era poder decir que te has equivocado / *sin miedo a quedar mal.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Lo llamaron Proyecto Aristóteles. / *Tres reglas para conseguirlo en tu equipo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *el jefe se equivoca primero, y en voz alta.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Si el que manda no se equivoca nunca, / *nadie más se atreve.*",
+   "show": "Si el que manda nunca se equivoca, / *nadie más se atreve.* / Cuenta un error tuyo de esta semana / *y verás cómo aparecen los de los demás.*",
    "pause": 0.3
   },
   {
-   "show": "La segunda: // *nadie interrumpe.*",
+   "show": "La segunda: // *da las gracias por las malas noticias.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Cada uno termina lo que está diciendo / *antes de que hable el siguiente.*",
+   "show": "Si al que avisa de un problema / le cae la bronca, / *la próxima vez se calla.*",
    "pause": 0.3
   },
   {
@@ -43,11 +51,11 @@
    "pausa_media": 0.45
   },
   {
-   "show": "¿Qué se nos está escapando? / *Y espera a que alguien conteste.*",
+   "show": "¿Qué se nos está escapando? / *Y calla diez segundos.* / Se hacen eternos. / *Alguien acaba hablando.*",
    "pause": 0.3
   },
   {
-   "show": "Un equipo con miedo / *esconde los problemas hasta que estallan.*",
+   "show": "Un equipo con miedo no tiene menos problemas: / *te enteras de ellos más tarde.*",
    "pause": 0.3
   },
   {
@@ -55,47 +63,59 @@
    "pause": 0.3
   }
  ],
- "texto_publicacion": "Google estudió 180 equipos y lo que más importaba no era el talento: era poder equivocarte sin miedo a quedar mal. Lo llamaron Proyecto Aristóteles. Tres reglas para conseguirlo en tu equipo.\n\n#trabajo #equipo #liderazgo #empresa",
- "corrector": [
-  {
-   "ronda": 1,
-   "nota": "regla 25: un corrector nativo, una vez; solo errores",
-   "cambios": [
-    {
-     "antes": "La primera: // *el jefe reconoce sus errores primero.*",
-     "despues": "La primera: // *el jefe es el primero* / *en reconocer sus errores.*"
-    },
-    {
-     "antes": "Mándaselo a ese jefe / *con el que nadie se atreve a decir nada.*",
-     "despues": "Mándaselo a ese jefe / *al que nadie se atreve a decirle nada.*"
-    }
-   ]
-  }
- ],
- "lector": [
-  {
-   "ronda": 1,
-   "nota_lector": 8,
-   "cambios": [
-    {
-     "antes": "Lo llamaron Proyecto Aristóteles. / *Tres reglas para conseguirlo en tu equipo.*",
-     "despues": "El estudio se llamó Proyecto Aristóteles. / *Tres reglas para tenerla en tu equipo.*"
-    },
-    {
-     "antes": "La tercera: // *cierra con una pregunta.*",
-     "despues": "La tercera: // *cierra cada reunión con una pregunta.*"
-    }
-   ]
-  }
- ],
- "datos": {
-  "fecha": "04-12-2026",
-  "nota": "nombres, años y cifras comprobados con búsqueda web",
-  "cambios": []
+ "texto_publicacion": "En la reunión nadie dice nada y tres semanas después el problema estalla. Google estudió 180 equipos y lo que tenían los mejores no era el talento: era poder decir que te has equivocado sin miedo a quedar mal. Lo llamaron Proyecto Aristóteles. Tres reglas para conseguirlo en tu equipo.\n\n#trabajo #equipo #liderazgo #empresa",
+ "version_anterior": {
+  "fecha": "13-12-2026",
+  "lines": [
+   {
+    "show": "Google estudió 180 equipos / *y lo que más importaba no era el talento.*",
+    "pause": 0.45,
+    "bocadillo": "Mejor no digo nada."
+   },
+   {
+    "show": "Era la seguridad psicológica: / *poder equivocarte* / *sin miedo a quedar mal.*",
+    "pause": 0.3
+   },
+   {
+    "show": "El estudio se llamó Proyecto Aristóteles. / *Tres reglas para tenerla en tu equipo.*",
+    "pause": 0.3
+   },
+   {
+    "show": "La primera: // *el jefe es el primero* / *en reconocer sus errores.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Si el que manda no se equivoca nunca, / *nadie más se atreve.*",
+    "pause": 0.3
+   },
+   {
+    "show": "La segunda: // *nadie interrumpe.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Cada uno termina lo que está diciendo / *antes de que hable el siguiente.*",
+    "pause": 0.3
+   },
+   {
+    "show": "La tercera: // *cierra cada reunión con una pregunta.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "¿Qué se nos está escapando? / *Y espera a que alguien conteste.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Un equipo con miedo / *esconde los problemas hasta que estallan.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Mándaselo a ese jefe / *al que nadie se atreve a decirle nada.*",
+    "pause": 0.3
+   }
+  ]
  },
- "puntuacion": {
-  "nota_juez": 8,
-  "elegido": true,
-  "fecha": "04-12-2026"
- }
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
 }

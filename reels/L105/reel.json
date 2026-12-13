@@ -3,20 +3,32 @@
  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
  "titulo": "El efecto Mateo",
  "tema": "Trabajo",
- "idea": "L105, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md).",
- "situacion": "Al compañero que ya destaca le dan todos los proyectos buenos y a ti ninguno.",
+ "idea": "L105, 04-12-2026: Jaime «genera 30 guiones nuevos… saca los 10 mejores… genéralos en vídeo completo, de forma autónoma». Molde de L52/L41 (docs/METRICAS-2026-12-04.md). Reescrito el 13-12-2026 desde la situación.",
+ "situacion": "Un compañero hizo un buen proyecto hace dos años y desde entonces todos los buenos van para él.",
  "lines": [
   {
-   "show": "Al que ya destaca / *le llegan cada vez más oportunidades.*",
-   "pause": 0.45,
-   "bocadillo": "Otra vez él."
+   "show": "Un compañero hizo un buen proyecto / hace dos años. / *Desde entonces, todos los buenos van para él.*",
+   "pause": 0.45
   },
   {
-   "show": "Se llama efecto Mateo. / *Lo describió un sociólogo en 1968:* / *el reconocimiento va al que ya es conocido.*",
+   "show": "Y a ti te tocan / *los que nadie quiere.*",
+   "pause": 0.3,
+   "bocadillo": "Otro para mí."
+  },
+  {
+   "show": "Se llama efecto Mateo, / por la frase del Evangelio: / *al que tiene, se le dará más.*",
    "pause": 0.3
   },
   {
-   "show": "Una pequeña ventaja al principio / *se hace enorme con los años.* / *Tres reglas para que esa ventaja juegue a tu favor.*",
+   "show": "Lo describió un sociólogo en 1968: / *si dos científicos descubren lo mismo, / el mérito se lo lleva el más conocido.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Una pequeña ventaja al principio / *se hace enorme con los años.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres reglas / para que empiece a jugar a tu favor.",
    "pause": 0.3
   },
   {
@@ -25,16 +37,16 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Un proyecto corto / *que se pueda enseñar.*",
+   "show": "Un proyecto de un mes / *que se pueda enseñar con una cifra.*",
    "pause": 0.3
   },
   {
-   "show": "La segunda: // *que se sepa.*",
+   "show": "La segunda: // *que lo sepa quien decide.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Cuéntalo a quien decide. / *Lo que no se cuenta no existe.*",
+   "show": "Tres líneas a tu jefe con el resultado. / *Lo que no se cuenta, no ha pasado.*",
    "pause": 0.3
   },
   {
@@ -43,11 +55,11 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Una victoria pide otra. / *Dos seguidas ya te dan fama.*",
+   "show": "Pide el próximo proyecto / *el mismo día que entregas este.*",
    "pause": 0.3
   },
   {
-   "show": "Las oportunidades / *van a quien ya tiene alguna.*",
+   "show": "Dentro de dos años, / *los buenos proyectos te los ofrecerán a ti.*",
    "pause": 0.3
   },
   {
@@ -55,31 +67,7 @@
    "pause": 0.3
   }
  ],
- "texto_publicacion": "Al que ya destaca le llegan cada vez más oportunidades. Se llama efecto Mateo. Tres reglas para entrar en esa rueda.\n\n#trabajo #carrera #crecimientopersonal #liderazgo",
- "corrector": [
-  {
-   "ronda": 1,
-   "nota": "regla 25: un corrector nativo, una vez; solo errores",
-   "cambios": [
-    {
-     "antes": "Una victoria pide otra. / *Dos seguidas ya son una fama.*",
-     "despues": "Una victoria pide otra. / *Dos seguidas ya te dan fama.*"
-    }
-   ]
-  }
- ],
- "lector": [
-  {
-   "ronda": 1,
-   "nota_lector": 8,
-   "cambios": [
-    {
-     "antes": "*Tres reglas para entrar en esa rueda.*",
-     "despues": "*Tres reglas para que esa ventaja juegue a tu favor.*"
-    }
-   ]
-  }
- ],
+ "texto_publicacion": "Un compañero hizo un buen proyecto hace dos años y desde entonces todos los buenos van para él. Se llama efecto Mateo: al que tiene, se le dará más. Tres reglas para que empiece a jugar a tu favor.\n\n#trabajo #carrera #crecimientopersonal #productividad",
  "datos": {
   "fecha": "04-12-2026",
   "nota": "nombres, años y cifras comprobados con búsqueda web",
@@ -89,5 +77,59 @@
   "nota_juez": 7,
   "elegido": true,
   "fecha": "04-12-2026"
- }
+ },
+ "version_anterior": {
+  "fecha": "13-12-2026",
+  "lines": [
+   {
+    "show": "Al que ya destaca / *le llegan cada vez más oportunidades.*",
+    "pause": 0.45,
+    "bocadillo": "Otra vez él."
+   },
+   {
+    "show": "Se llama efecto Mateo. / *Lo describió un sociólogo en 1968:* / *el reconocimiento va al que ya es conocido.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Una pequeña ventaja al principio / *se hace enorme con los años.* / *Tres reglas para que esa ventaja juegue a tu favor.*",
+    "pause": 0.3
+   },
+   {
+    "show": "La primera: // *busca una victoria pequeña y visible.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Un proyecto corto / *que se pueda enseñar.*",
+    "pause": 0.3
+   },
+   {
+    "show": "La segunda: // *que se sepa.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Cuéntalo a quien decide. / *Lo que no se cuenta no existe.*",
+    "pause": 0.3
+   },
+   {
+    "show": "La tercera: // *encadena la siguiente.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Una victoria pide otra. / *Dos seguidas ya te dan fama.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Las oportunidades / *van a quien ya tiene alguna.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Mándaselo a ese compañero / *que siempre se queda con lo que nadie quiere.*",
+    "pause": 0.3
+   }
+  ]
+ },
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
 }

@@ -3,20 +3,28 @@
  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
  "titulo": "El efecto Benjamin Franklin",
  "tema": "Crecimiento",
- "idea": "L69, 28-11-2026: Jaime «prepara 30 guiones». Molde de L41 (docs/METRICAS-2026-11-28.md): contradicción en el gancho, concepto con nombre, tres reglas y envío. Guion en texto, sin escena ni voz.",
- "situacion": "Te cuesta pedir ayuda porque crees que molestas y que vas a quedar peor.",
+ "idea": "L69, 28-11-2026: Jaime «prepara 30 guiones». Molde de L41 (docs/METRICAS-2026-11-28.md): contradicción en el gancho, concepto con nombre, tres reglas y envío. Reescrito el 13-12-2026 desde la situación.",
+ "situacion": "Necesitas que un compañero con el que no te llevas bien te ayude.",
  "lines": [
   {
-   "show": "Si quieres caerle bien a alguien, / *pídele un favor.*",
+   "show": "Necesitas que un compañero te ayude / *y no os lleváis bien.*",
    "pause": 0.45,
-   "bocadillo": "¿Me dejaría ese libro?"
+   "bocadillo": "Ni me mira."
   },
   {
-   "show": "Se llama efecto Benjamin Franklin. / *Franklin tenía un rival en política* / *y le pidió prestado un libro raro.*",
+   "show": "Lo lógico sería hacerle tú un favor. / *Funciona mejor al revés: pídeselo.*",
    "pause": 0.3
   },
   {
-   "show": "El rival se lo dejó, / *y acabaron siendo amigos.* / *A quien ayudamos le cogemos aprecio.*",
+   "show": "Se llama efecto Benjamin Franklin. / Franklin tenía un rival en política / *y le pidió prestado un libro raro.*",
+   "pause": 0.3
+  },
+  {
+   "show": "El rival se lo dejó, / *y acabaron siendo amigos.*",
+   "pause": 0.3
+  },
+  {
+   "show": "A quien ayudamos / *le acabamos cogiendo aprecio.*",
    "pause": 0.3
   },
   {
@@ -29,29 +37,34 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Un consejo o una opinión. / *Algo que no lleve más de cinco minutos.*",
+   "show": "Un consejo, una opinión, un archivo. / *Nada que le quite más de cinco minutos.*",
    "pause": 0.3
   },
   {
-   "show": "La segunda: // *pide lo que esa persona sabe hacer bien.*",
+   "show": "La segunda: // *pregúntale por lo que domina.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "A todos nos gusta / *que nos pregunten por lo que dominamos.*",
+   "show": "Si es el que más sabe de Excel, / *pregúntale por Excel.*",
+   "pause": 0.3,
+   "bocadillo": "¿Tú cómo lo harías?"
+  },
+  {
+   "show": "A nadie le molesta que le pregunten / *por lo que mejor se le da.*",
    "pause": 0.3
   },
   {
-   "show": "La tercera: // *da las gracias y cuenta cómo te fue.*",
+   "show": "La tercera: // *cuéntale cómo salió.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Saber que su ayuda sirvió / *es lo que hace que quiera repetir.*",
+   "show": "Dale las gracias y dile para qué sirvió. / *La próxima vez te ayudará con ganas.*",
    "pause": 0.3
   },
   {
-   "show": "Pedir ayuda no te hace quedar peor: / *te acerca a quien te la da.*",
+   "show": "El compañero que no te miraba / *ahora te pregunta qué tal va lo tuyo.*",
    "pause": 0.3
   },
   {
@@ -59,26 +72,64 @@
    "pause": 0.3
   }
  ],
- "texto_publicacion": "Si quieres caerle bien a alguien, pídele un favor. Se llama efecto Benjamin Franklin: tenía un rival en política, le pidió prestado un libro y acabaron siendo amigos. Tres reglas para usarlo en el trabajo.\n\n#psicologia #trabajo #relaciones #crecimientopersonal",
- "corrector": [
-  {
-   "ronda": 1,
-   "nota": "regla 25: un corrector nativo, una vez; solo errores (calco, referente, giro que aquí no se usa)",
-   "cambios": [
-    {
-     "antes": "*Tenía un rival en política*",
-     "despues": "*Franklin tenía un rival en política*"
-    }
-   ]
-  }
- ],
- "lector": [
-  {
-   "ronda": 1,
-   "nota_lector": 8,
-   "nota": "regla 25: un lector en frío, una vez; solo se cambia lo que no se entiende oyéndolo (referente, contradicción, elipsis); pasa por un corrector nuevo (regla 18)",
-   "cambios": []
-  }
- ],
- "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio)."
+ "texto_publicacion": "Si quieres llevarte bien con un compañero, no le hagas un favor: pídeselo tú. Franklin lo hizo con un rival político y acabaron siendo amigos. Se llama efecto Benjamin Franklin, y hay tres reglas para usarlo en el trabajo.\n\n#trabajo #psicologia #relaciones #crecimientopersonal",
+ "datos": "Nombres, años y cifras comprobados el 28-11-2026 (búsqueda web y cálculo propio).",
+ "version_anterior": {
+  "fecha": "13-12-2026",
+  "lines": [
+   {
+    "show": "Si quieres caerle bien a alguien, / *pídele un favor.*",
+    "pause": 0.45,
+    "bocadillo": "¿Me dejaría ese libro?"
+   },
+   {
+    "show": "Se llama efecto Benjamin Franklin. / *Franklin tenía un rival en política* / *y le pidió prestado un libro raro.*",
+    "pause": 0.3
+   },
+   {
+    "show": "El rival se lo dejó, / *y acabaron siendo amigos.* / *A quien ayudamos le cogemos aprecio.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Tres reglas para usarlo en el trabajo.",
+    "pause": 0.3
+   },
+   {
+    "show": "La primera: // *pide algo pequeño.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Un consejo o una opinión. / *Algo que no lleve más de cinco minutos.*",
+    "pause": 0.3
+   },
+   {
+    "show": "La segunda: // *pide lo que esa persona sabe hacer bien.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "A todos nos gusta / *que nos pregunten por lo que dominamos.*",
+    "pause": 0.3
+   },
+   {
+    "show": "La tercera: // *da las gracias y cuenta cómo te fue.*",
+    "pause": 0.3,
+    "pausa_media": 0.45
+   },
+   {
+    "show": "Saber que su ayuda sirvió / *es lo que hace que quiera repetir.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Pedir ayuda no te hace quedar peor: / *te acerca a quien te la da.*",
+    "pause": 0.3
+   },
+   {
+    "show": "Mándaselo a ese amigo / *al que le cuesta pedir cualquier cosa.*",
+    "pause": 0.3
+   }
+  ]
+ },
+ "reescritura": "13-12-2026, Jaime: «reescribe todos los que puedas» (tanda antigua sin publicar). Mismo criterio que los nueve del 07-12: situación primero, 150-190 palabras, cada punto con ejemplo y golpe, humor seco."
 }
