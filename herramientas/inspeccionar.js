@@ -7,6 +7,13 @@ const { chromium } = require('playwright'); const path = require('path');
   let pageErr = null; p.on('pageerror', e => { pageErr = e.message; console.log('pageerror:', e.message); });
   await p.goto('file://' + path.join(dir, 'composition', 'index.html')); await p.evaluate(() => window.ready); if (pageErr) { console.log('ERROR: la composición falla al cargar, nada que inspeccionar:', pageErr); process.exit(2); }
   const D = await p.evaluate(() => window.DURATION); const issues = []; const seen = new Set();
+  // textos del resumen final: dos etiquetas vecinas no pueden tocarse (separación mínima de 16 px) ni salirse de la pantalla
+  (await p.evaluate(() => { const c = document.createElement('canvas').getContext('2d'); c.font = '500 30px Inter'; const out = [];
+    ITEMS.filter(it => it.tipo === 'resumen').forEach(it => { const g = it.gap || 190, L = it.items || [], ws = L.map(s => c.measureText(s).width);
+      ws.forEach((wd, i) => { const cx = it.x + (i - (L.length - 1) / 2) * g;
+        if (cx - wd / 2 < 16 || cx + wd / 2 > 1064) out.push(`${it.id}: la etiqueta «${L[i]}» se sale de la pantalla`);
+        if (i && (ws[i - 1] + wd) / 2 > g - 16) out.push(`${it.id}: «${L[i - 1]}» y «${L[i]}» se pisan (${Math.round((ws[i - 1] + wd) / 2)} px para un hueco de ${g})`); }); });
+    return out; })).forEach(m => issues.push(m));
   const ov = (a, c, pad = 0) => !(a.x + a.w + pad < c.x || c.x + c.w + pad < a.x || a.y + a.h + pad < c.y || c.y + c.h + pad < a.y);
   for (let t = 0; t < D; t += step) {
     const f = await p.evaluate((t) => window.inspect(t), +t.toFixed(2));
