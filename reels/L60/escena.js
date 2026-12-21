@@ -1,175 +1,168 @@
-// L60 · La ley de Price (estilo B; reglas 15, 20, 21, 24)
-// Idea visual: una rejilla de cien casillas (la plantilla) en la que solo diez se encienden en amarillo; esas diez
-// llenan la barra de «la mitad del trabajo». Cada regla vuelve a esos pocos: encontrarlos, mirar qué parte de tu
-// trabajo da resultado y cuidar al compañero que, si se va, deja la barra del equipo a medias.
-// Contadores que ruedan: 100, 1963 y los diez que se van encendiendo. Algo que se rellena por punto: la rejilla con su
-// contador, la lista y el reloj de los que no pierden el tiempo, la barra de «más horas a eso», la barra del equipo.
-// Regla 20: «¿Y los otros noventa?» va en bocadillo de un compañero gris durante el gancho; la voz solo narra.
+// L60 · La ley de Price (estilo B; reglas 15, 20, 21, 24), escena hecha a mano el 21-12-2026.
+// Idea visual: la oficina como rejilla de 15 personas; cuatro se encienden en amarillo y sacan «CASI TODO». Price, 1963:
+// cien autores (rejilla de 100 puntos), diez se encienden y la barra de lo firmado llega a la mitad; √100 = 10. Punto 1: la
+// lupa recorre la oficina y las reuniones bajan de 12 a 3. Punto 2: la agenda de 8 horas, dos amarillas por la mañana.
+// Punto 3: uno de los amarillos se va y medio departamento se apaga (100 % → 50 %). Cierre: resumen y envío.
+// Regla 20: «Pregúntale a Marta.» va en bocadillo del muñeco; la voz solo narra.
 const w = E.w, wf = E.wf;
 const D = TIMING.duration;
-E.config({ fondo: 'negro', sub: 'dos', cursiva: true, subY: 690, polvo: true, gancho: { lineas: [0], escala: 1.25 },
-  progreso: { n: 3, estilo: 'puntos', aparece: w(3, 0), gap: 70, y: 360 } });
+const AM = '#e6ce46', ROJO = '#e4574f', CLARO = '#c9ccca';
+const YX = -370, TALLA = 430;
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 
-// «La primera: // …» → T en «La», S en la primera palabra del punto
-const N = [4, 6, 8].map(li => ({ T: w(li, 0) - 0.05, S: w(li, 2) - 0.12 }));
+// ---------- objetos propios ----------
+// oficina: 5 x 3 personas. n = cuántas aparecen; lit = se encienden las clave; fuera = la clave 6 se va; apag = se apaga
+// medio departamento (las que dependían de ella)
+const CLAVE = [1, 6, 8, 12], DEPENDE = [0, 5, 7, 10, 11];
+E.tipo('oficina', (c, o, t) => {
+  const g = o.gap || 74, n = E.kf(o.n, t, 15), lit = cl(E.kf(o.lit, t, 0)), fu = cl(E.kf(o.fuera, t, 0)), ap = cl(E.kf(o.apag, t, 0));
+  for (let i = 0; i < 15; i++) {
+    const k = cl(n - i); if (k <= 0) continue;
+    let x = (i % 5 - 2) * g, y = (Math.floor(i / 5) - 1) * g * 1.15; const clave = CLAVE.includes(i);
+    let col = clave && lit > 0.5 ? AM : '#8d9692', a = k;
+    if (i === 6) { x += fu * 260; a *= 1 - fu; }
+    if (DEPENDE.includes(i) && ap > 0) { col = '#3a3d3c'; }
+    c.save(); c.globalAlpha *= a; const s = (0.5 + 0.5 * k) * (clave ? 1 + 0.18 * lit : 1);
+    c.translate(x, y); c.scale(s, s); c.fillStyle = col;
+    c.beginPath(); c.arc(0, -22, 12, 0, 7); c.fill(); c.beginPath(); c.roundRect(-11, -6, 22, 32, 9); c.fill(); c.restore();
+  }
+});
+// cien puntos (10 x 10): n aparecen; top enciende diez
+const DIEZ = [3, 17, 22, 38, 41, 56, 64, 79, 85, 92];
+E.tipo('cien', (c, o, t) => {
+  const g = o.gap || 26, n = E.kf(o.n, t, 100), top = cl(E.kf(o.top, t, 0));
+  for (let i = 0; i < 100; i++) { const k = cl((n - i) / 3); if (k <= 0) continue;
+    const on = DIEZ.includes(i) ? top : 0; c.fillStyle = on > 0.5 ? AM : '#6f7372';
+    c.beginPath(); c.arc((i % 10 - 4.5) * g, (Math.floor(i / 10) - 4.5) * g, 8 * k * (1 + 0.4 * on), 0, 7); c.fill(); }
+});
+// lupa (aro + mango)
+E.tipo('lupa', (c, o, t) => {
+  lineaObj(c, 9, CLARO); c.beginPath(); c.arc(0, 0, 42, 0, 7); c.stroke();
+  lineaObj(c, 14, CLARO); c.beginPath(); c.moveTo(30, 30); c.lineTo(64, 64); c.stroke();
+});
+// agenda: 8 franjas horarias; m = cuántas aparecen; buenas (0..1) pinta en amarillo las dos primeras
+E.tipo('agenda', (c, o, t) => {
+  const m = E.kf(o.m, t, 8), b = cl(E.kf(o.buenas, t, 0)), g = o.gap || 54;
+  for (let i = 0; i < 8; i++) { const k = cl(m - i); if (k <= 0) continue;
+    const x = (i - 3.5) * g; c.save(); c.globalAlpha *= k; c.fillStyle = i < 2 && b > 0.5 ? AM : '#5d6160';
+    c.beginPath(); c.roundRect(x - 22, -30, 44, 60, 8); c.fill(); c.restore();
+    if (k > 0.9) texto(c, String(9 + i), x, 52, 20, '#8d9692', 600, 'center', false, 'middle', 0); }
+});
+
+E.config({ fondo: 'negro', sub: 'dos', cursiva: true, subY: 690, polvo: true, gancho: { lineas: [0], escala: 1.2 },
+  progreso: { n: 3, estilo: 'puntos', aparece: w(4, 0), gap: 70, y: 360 } });
+
+const N = [5, 7, 9].map(li => ({ T: w(li, 0) - 0.05, S: w(li, 2) - 0.12 }));
 const fin = k => N[k].T + 0.45;
-const TC = w(10, 0) - 0.1;   // resumen
-const ROJO = '#e4574f';
-const GRIS = '#9a9c9b';
-const AM = '#e6ce46';
+const TC = w(11, 0) - 0.1;
 
 E.camara([
-  [0, [0, -380, 1.04]], [w(0, 6), [10, -385, 1.06]], [wf(0, -1), [-15, -390, 1.07]], [w(1, 0), [0, -380, 1.02]], [w(1, 8), [10, -385, 1.04]],
-  [wf(1, -1), [20, -390, 1.06]], [w(2, 0), [0, -380, 1.02]], [w(2, 6), [10, -385, 1.04]], [w(2, 12), [-10, -385, 1.05]], [N[0].T, [10, -390, 1.06]],
-  [N[0].S - 0.05, [0, -380, 1], 'lin'], [w(5, 0), [15, -385, 1.04]], [w(5, 6), [-10, -385, 1.05]], [N[1].T, [0, -390, 1.06]],
-  [N[1].S - 0.05, [0, -380, 1], 'lin'], [w(7, 0), [-15, -385, 1.04]], [w(7, 7), [15, -385, 1.05]], [N[2].T, [0, -390, 1.05]],
-  [N[2].S - 0.05, [0, -380, 1], 'lin'], [w(9, 0), [-10, -385, 1.04]], [w(9, 6), [10, -385, 1.05]], [TC - 0.1, [0, -385, 1.04]], [TC, [0, -390, 1.05]],
+  [0, [0, -380, 1.04]], [w(0, 8), [10, -390, 1.07]], [w(1, 0), [-5, -380, 1.03]], [w(1, 5), [5, -390, 1.06]],
+  [w(2, 0), [0, -380, 1.03]], [w(2, 9), [-5, -390, 1.06]], [w(3, 0), [5, -385, 1.04]], [w(3, 10), [-5, -390, 1.06]], [w(3, 19), [5, -385, 1.05]], [w(4, 0), [0, -385, 1.04]],
+  [N[0].T, [5, -390, 1.06]],
+  [N[0].S - 0.05, [0, -380, 1], 'lin'], [w(5, 5), [10, -385, 1.04]], [w(6, 0), [-10, -385, 1.06]], [w(6, 8), [5, -390, 1.05]], [N[1].T, [0, -390, 1.06]],
+  [N[1].S - 0.05, [0, -380, 1], 'lin'], [w(7, 6), [-10, -385, 1.04]], [w(8, 0), [10, -390, 1.06]], [w(8, 8), [-5, -385, 1.05]], [N[2].T, [0, -390, 1.05]],
+  [N[2].S - 0.05, [0, -380, 1], 'lin'], [w(9, 6), [-10, -385, 1.04]], [w(10, 0), [10, -390, 1.06]], [w(10, 9), [-5, -385, 1.07]], [TC - 0.1, [0, -385, 1.04]], [TC, [0, -390, 1.05]],
 ]);
 
-// rejilla de cien casillas (10 × 10): la plantilla; DIEZ = las diez que sacan la mitad del trabajo
-const DIEZ = [3, 17, 22, 38, 41, 56, 64, 79, 85, 92];
-const GX = -45, GY = -200;
-const rejilla = (id, o) => E.obj(id, 'cuadricula', Object.assign({ x: GX, y: GY, cols: 10, rows: 10, lado: 24, gap: 8, on: DIEZ, caja: [-156, -156, 312, 312] }, o));
-
 // ---------- gancho ----------
-// 0: En(0) una(1) empresa(2) de(3) cien(4) personas(5) diez(6) hacen(7) la(8) mitad(9) del(10) trabajo(11)   [bocadillo «¿Y los otros noventa?»]
-// desde el fotograma 0: el muñeco, la rejilla y el contador que rueda hasta 100; «diez»: se encienden diez casillas;
-// «la mitad del trabajo»: la barra se llena hasta la mitad; el compañero gris pregunta por los otros noventa
-E.figura('yo', { t0: 0, t1: w(1, 0) + 0.1, sale: 0.25, x: -360, talla: 420, cara: true,
-  poses: [[0, 'pensar'], [w(0, 4), 'senalar'], [w(0, 6), 'celebrar'], [w(0, 8), 'senalar'], [wf(0, -1), 'manos_cabeza']],
-  sonrisa: [[0, 0.3], [w(0, 6), 1.3], [w(0, 8), 0.6], [wf(0, -1), -0.6]] });
-rejilla('gente', { t0: 0, t1: w(2, 0), sale: 0.25, pop: true, p: [[w(0, 6) - 0.05, 0], [w(0, 6) + 0.35, 1, 'out']], apagar: [[w(1, 13), 0], [w(1, 16) + 0.3, 1, 'inout']] });
-E.obj('cien', 'contador', { t0: 0, t1: w(0, 7), sale: 0.2, x: GX, y: -460, size: 90, miles: false, pop: true,
-  v: [[0, 0], [w(0, 4) + 0.35, 100, 'out']], barrido: [w(0, 4) + 0.4], caja: [-110, -50, 220, 100] });
-E.obj('rotPers', 'rotulo', { t0: w(0, 4), t1: w(0, 7), sale: 0.2, x: GX, y: -385, texto: 'PERSONAS', size: 24, col: GRIS, pop: true, caja: [-80, -14, 160, 28] });
-E.obj('chDiez', 'chispas', { t0: w(0, 6) + 0.3, t1: w(0, 6) + 1.1, x: GX, y: GY, r0: 120, r1: 230, inspeccion: false });
-E.golpe(w(0, 6) + 0.3, 0.05); E.destello(w(0, 6) + 0.3, 0.1); E.sfx(w(0, 6) + 0.3, 'thud');
-E.obj('mitad', 'relleno', { t0: w(0, 7) - 0.05, t1: w(2, 0), sale: 0.25, x: GX, y: -455, w: 360, h: 44, pop: true, rotulo: 'LA MITAD DEL TRABAJO',
-  f: [[w(0, 8), 0], [wf(0, -1) + 0.2, 0.5, 'out']], barrido: [w(1, 8)], caja: [-200, -78, 420, 100] });
-E.sfx(w(0, 8), 'fill');
-E.temblor(wf(0, -1), 12, 0.4);
-E.figura('cB', { t0: 0, t1: w(1, 0) + 0.1, sale: 0.25, x: 410, talla: 250, color: 'gris', dir: -1, cara: true,
-  poses: [[0, 'de_pie'], [w(0, 6), 'encoger'], [w(0, 9), 'pensar']], sonrisa: [[0, 0.3], [w(0, 6), -0.4]] });
-E.obj('bocaN', 'bocadillo', { t0: w(0, 6) + 0.1, t1: w(1, 0), sale: 0.2, x: 285, y: -330, w: 330, h: 70, texto: '¿Y los otros noventa?', size: 26, pop: true,
-  on: [[w(0, 6), 0], [w(0, 6) + 0.4, 1]], caja: [-165, -35, 330, 96] });
+// 0: En(0) tu(1) oficina(2) hay(3) cuatro(4) o(5) cinco(6) personas(7) que(8) sacan(9) adelante(10) casi(11) todo(12)
+// 1: No(0) es(1) casualidad(2) Tiene(3) nombre(4) la(5) ley(6) de(7) Price(8)
+// 2: Derek(0) Price(1) la(2) describió(3) en(4) 1963(5) contando(6) artículos(7) científicos(8) si(9) hay(10) cien(11) autores(12) diez(13) firman(14) la(15) mitad(16)
+// 3: Diez(0) la(1) raíz(2) cuadrada(3) de(4) cien(5) Fuera(6) de(7) la(8) ciencia(9) no(10) se(11) cumple(12) al(13) pie(14) de(15) la(16) letra(17) pero(18) en(19) tu(20) oficina(21) pasa(22) algo(23) muy(24) parecido(25)
+// 4: Con(0) esta(1) ley(2) puedes(3) hacer(4) tres(5) cosas(6)
+E.figura('yo', { t0: 0, t1: N[0].T, sale: 0.25, x: YX, talla: TALLA, cara: true,
+  poses: [[0, 'de_pie'], [w(0, 2), 'senalar'], [w(0, 9), 'pensar'], [w(1, 0), 'encoger'], [w(1, 3), 'senalar'],
+    [w(2, 0), 'pensar'], [w(2, 13), 'senalar'], [w(3, 6), 'encoger'], [w(3, 19), 'senalar'], [w(4, 0), 'ofrecer']],
+  sonrisa: [[0, 0.4], [w(0, 9), 0], [w(1, 3), 0.8], [w(2, 13), 1.2], [w(3, 6), 0], [w(3, 19), 0.8]] });
+E.obj('ofi0', 'oficina', { t0: w(0, 1), t1: w(2, 0), sale: 0.2, x: 160, y: -290, pop: true,
+  n: [[w(0, 1), 0], [w(0, 7) + 0.3, 15, 'lin']], lit: [[w(0, 9), 0], [w(0, 10), 1]], caja: [-165, -122, 330, 236] });
+E.obj('boca0', 'bocadillo', { t0: w(0, 9), t1: w(1, 4), sale: 0.2, x: -150, y: -480, w: 260, h: 70, texto: 'Pregúntale a Marta.', size: 24, pop: true,
+  on: [[w(0, 9), 0], [w(0, 9) + 0.3, 1]], caja: [-130, -35, 260, 96] });
+E.obj('todo0', 'rotulo', { t0: w(0, 11), t1: w(2, 0), sale: 0.2, x: 140, y: -110, texto: 'CASI TODO', size: 40, col: AM, peso: 800, pop: true, caja: [-130, -24, 260, 48] });
+E.sfx(w(0, 2), 'fill'); E.sfx(w(0, 9), 'fill'); E.golpe(w(0, 12), 0.04); E.destello(w(0, 10), 0.08);
+// «Tiene nombre: la ley de Price»
+E.obj('ley1', 'rotulo', { t0: w(1, 5), t1: w(2, 0), sale: 0.2, x: 140, y: -470, texto: 'LEY DE PRICE', size: 46, col: AM, peso: 800, pop: true, caja: [-185, -27, 370, 54] });
+E.obj('ch1', 'chispas', { t0: w(1, 6), t1: w(1, 6) + 0.8, x: 140, y: -470, r0: 200, r1: 290, inspeccion: false });
+E.golpe(w(1, 6), 0.05); E.destello(w(1, 6), 0.1);
+// «Derek Price, 1963… si hay cien autores, diez firman la mitad»
+E.obj('anio2', 'contador', { t0: w(2, 1), t1: w(3, 0), sale: 0.2, x: 140, y: -470, size: 44, miles: false, pop: true, v: [[w(2, 1), 1900], [w(2, 5) + 0.3, 1963, 'out']], caja: [-85, -26, 170, 52] });
+E.obj('art2', 'rotulo', { t0: w(2, 6), t1: w(2, 10), sale: 0.2, x: 140, y: -390, texto: 'ARTÍCULOS CIENTÍFICOS', size: 30, col: CLARO, peso: 700, pop: true, caja: [-215, -18, 430, 36] });
+E.sfx(w(2, 1), 'fill'); E.sfx(w(2, 6), 'fill');
+E.obj('aut2', 'contador', { t0: w(2, 10), t1: w(3, 6), sale: 0.2, x: 140, y: -390, size: 36, pre: 'AUTORES: ', miles: false, pop: true, v: [[w(2, 10), 0], [w(2, 12) + 0.3, 100, 'out']], caja: [-140, -22, 280, 44] });
+E.obj('cien2', 'cien', { t0: w(2, 10), t1: w(3, 6), sale: 0.2, x: 140, y: -230, gap: 24, n: [[w(2, 10), 0], [w(2, 12) + 0.3, 103, 'lin']], top: [[w(2, 13), 0], [w(2, 13) + 0.2, 1]], caja: [-125, -125, 250, 250] });
+E.sfx(w(2, 10), 'fill'); E.sfx(w(2, 13), 'fill');
+E.obj('mit2', 'barra', { t0: w(2, 14), t1: w(3, 6), sale: 0.2, x: 140, y: -60, w: 300, h: 34, pop: true, f: [[w(2, 14), 0], [w(2, 16) + 0.3, 0.5, 'out']], caja: [-150, -17, 300, 34] });
+E.sfx(w(2, 14), 'fill'); E.golpe(w(2, 16) + 0.3, 0.04);
+// «Diez: la raíz cuadrada de cien… en tu oficina pasa algo muy parecido»
+E.obj('raiz3', 'rotulo', { t0: w(3, 0), t1: w(3, 6), sale: 0.2, x: 140, y: -470, texto: '√100 = 10', size: 48, col: AM, peso: 800, pop: true, caja: [-150, -28, 300, 56] });
+E.golpe(w(3, 2), 0.05); E.destello(w(3, 2), 0.08);
+E.obj('cien3', 'rotulo', { t0: w(3, 7), t1: w(3, 18), sale: 0.2, x: 140, y: -330, texto: 'FUERA DE LA CIENCIA', size: 30, col: CLARO, peso: 700, pop: true, caja: [-195, -18, 390, 36] });
+E.obj('pie3', 'rotulo', { t0: w(3, 11), t1: w(3, 18), sale: 0.2, x: 140, y: -260, texto: 'NO ES EXACTA', size: 36, col: ROJO, peso: 700, pop: true, caja: [-145, -21, 290, 42] });
+E.sfx(w(3, 7), 'fill'); E.sfx(w(3, 11), 'fill');
+E.obj('ofi3', 'oficina', { t0: w(3, 19), t1: w(4, 0), sale: 0.2, x: 140, y: -290, pop: true, n: 15, lit: [[w(3, 21), 0], [w(3, 22), 1]], caja: [-165, -122, 330, 236] });
+E.obj('casi3', 'rotulo', { t0: w(3, 23), t1: w(4, 0), sale: 0.2, x: 140, y: -470, texto: 'MUY PARECIDO', size: 40, col: AM, peso: 800, pop: true, caja: [-160, -24, 320, 48] });
+E.sfx(w(3, 19), 'fill'); E.sfx(w(3, 23), 'fill');
+// «tres cosas»
+[0, 1, 2].forEach(i => { const a = w(4, 0) + 0.3 + i * 0.13;
+  E.obj('q' + (i + 1), 'moneda', { t0: a, t1: i === 0 ? fin(0) : N[0].T - 0.05, sale: 0.2, sobrevive: i === 0, x: 30 + i * 120, y: -440, r: 40, n: '√', pop: true, sfx: i === 0,
+    s: i === 0 ? [[0, 1], [wf(4, -1), 1], [wf(4, -1) + 0.3, 1.3, 'back']] : 1, luz: i === 0 ? 1 : [[0, 1], [wf(4, -1), 1], [wf(4, -1) + 0.3, 0.4]], caja: [-40, -40, 80, 80] }); });
+E.destello(wf(4, -1), 0.12);
 
-// 1: Se(0) llama(1) ley(2) de(3) Price(4) la(5) mitad(6) del(7) trabajo(8) la(9) hace(10) la(11) raíz(12) cuadrada(13) de(14) la(15) plantilla(16)
-// el nombre a la derecha; «la mitad del trabajo»: la barra brilla; «la raíz cuadrada de la plantilla»: √100 = 10 y
-// las noventa casillas restantes se apagan
-E.figura('yo1', { t0: w(1, 0), t1: w(2, 0) + 0.1, x: -360, talla: 420, cara: true,
-  poses: [[0, 'de_pie'], [w(1, 1), 'senalar'], [w(1, 5), 'ofrecer'], [w(1, 11), 'pensar'], [w(1, 16), 'celebrar']],
-  sonrisa: [[0, 0.3], [w(1, 2), 0.8], [w(1, 11), 0.2], [w(1, 16), 1.4]] });
-E.obj('rotPrice', 'rotulo', { t0: w(1, 1) - 0.05, t1: w(2, 0), sale: 0.25, x: 310, y: -300, texto: 'LEY DE PRICE', size: 34, col: AM, peso: 700, pop: true, caja: [-165, -20, 330, 40] });
-E.obj('chPrice', 'chispas', { t0: w(1, 4), t1: w(1, 4) + 0.8, x: 310, y: -300, r0: 110, r1: 210, inspeccion: false });
-E.golpe(w(1, 4), 0.04);
-E.obj('raiz', 'rotulo', { t0: w(1, 12) - 0.1, t1: w(2, 0), sale: 0.25, x: 310, y: -180, texto: '√100 = 10', size: 48, col: AM, peso: 700, pop: true, caja: [-150, -28, 300, 56] });
-E.obj('chRaiz', 'chispas', { t0: w(1, 16), t1: w(1, 16) + 0.8, x: GX, y: GY, r0: 120, r1: 230, inspeccion: false });
-E.destello(w(1, 16), 0.1);
+// ---------- 1 · averigua quiénes son ----------
+// 5: La(0) primera(1) averigua(2) quiénes(3) son(4) esos(5) pocos(6)
+// 6: Y(0) fíjate(1) en(2) lo(3) que(4) no(5) hacen(6) casi(7) nunca(8) están(9) en(10) todas(11) las(12) reuniones(13)
+E.numero(1, N[0].T, N[0].S, { desde: 'q1', hacia: 'preg1' });
+E.figura('yo1', { t0: N[0].S - 0.1, t1: fin(1), x: YX, talla: TALLA, cara: true,
+  poses: [[0, 'de_pie'], [w(5, 2), 'pensar'], [w(5, 5), 'senalar'], [w(6, 1), 'pensar'], [w(6, 9), 'senalar']],
+  sonrisa: [[0, 0.4], [w(5, 2), 0], [w(5, 5), 0.8], [w(6, 1), 0.2], [w(6, 9), 0.9]] });
+E.obj('preg1', 'rotulo', { t0: N[0].S - 0.1, t1: fin(1), x: 140, y: -460, texto: '¿QUIÉNES SON?', size: 42, col: AM, peso: 700, pop: true, sobrevive: true, caja: [-200, -25, 400, 50] });
+E.obj('ofi1', 'oficina', { t0: N[0].S, t1: w(6, 0), sale: 0.2, x: 140, y: -270, pop: true, n: 15, lit: [[w(5, 5), 0], [w(5, 6), 1]], caja: [-165, -122, 330, 236] });
+E.obj('lupa1', 'lupa', { t0: w(5, 2), t1: w(6, 0), sale: 0.2, x: [[w(5, 2), 0], [w(5, 6), 280, 'inout']], y: -280, pop: true, inspeccion: false });
+E.sfx(w(5, 2), 'whoosh'); E.sfx(w(5, 6), 'fill'); E.destello(w(5, 6), 0.08);
+E.obj('reu1', 'contador', { t0: w(6, 1), t1: fin(1), sale: 0.2, x: 140, y: -380, size: 40, pre: 'REUNIONES: ', miles: false, pop: true, v: [[w(6, 1), 0], [w(6, 6), 12, 'out'], [w(6, 8), 12], [w(6, 13) + 0.3, 3, 'out']], caja: [-160, -24, 320, 48] });
+E.obj('bReu1', 'barra', { t0: w(6, 1), t1: fin(1), sale: 0.2, x: 140, y: -300, w: 320, h: 40, pop: true, f: [[w(6, 1), 0], [w(6, 6), 1, 'out'], [w(6, 8), 1], [w(6, 13) + 0.3, 0.25, 'out']], caja: [-160, -20, 320, 40] });
+E.obj('enfo1', 'rotulo', { t0: w(6, 9), t1: fin(1), sale: 0.2, x: 140, y: -210, texto: 'NO EN TODAS', size: 36, col: AM, peso: 800, pop: true, caja: [-130, -21, 260, 42] });
+E.sfx(w(6, 1), 'fill'); E.sfx(w(6, 8), 'fill'); E.golpe(w(6, 13) + 0.3, 0.04);
 
-// 2: Un(0) físico(1) la(2) formuló(3) en(4) 1963(5) contando(6) artículos(7) de(8) científicos(9) y(10) en(11) muchas(12) empresas(13) pasa(14) algo(15) parecido(16)
-// 3: Tres(0) cosas(1) que(2) puedes(3) hacer(4) con(5) ella(6)
-E.figura('yo2', { t0: w(2, 0) - 0.05, t1: fin(0), x: -360, cara: true,
-  poses: [[0, 'de_pie'], [w(2, 1), 'senalar'], [w(2, 6), 'pensar'], [w(2, 11), 'senalar'], [w(2, 16), 'encoger'], [w(3, 0), 'ofrecer']],
-  sonrisa: [[0, 0.2], [w(2, 1), 0.7], [w(2, 6), 0.3], [w(2, 11), 0.8], [w(3, 0), 1.2]] });
-E.figura('fisico', { t0: w(2, 0) + 0.1, t1: w(2, 10), sale: 0.25, x: 390, talla: 340, color: 'gris', dir: -1, cara: true,
-  poses: [[0, 'de_pie'], [w(2, 3), 'pensar'], [w(2, 6), 'senalar']], sonrisa: 0.6 });
-E.obj('rotFis', 'rotulo', { t0: w(2, 1) - 0.1, t1: w(2, 10), sale: 0.2, x: 390, y: -400, texto: 'FÍSICO', size: 26, col: GRIS, pop: true, caja: [-60, -15, 120, 30] });
-E.obj('anio', 'contador', { t0: w(2, 3), t1: w(2, 10), sale: 0.2, x: 60, y: -440, size: 110, miles: false, pop: true,
-  v: [[w(2, 3), 0], [w(2, 5) + 0.45, 1963, 'out']], barrido: [w(2, 5) + 0.5], caja: [-150, -58, 300, 116] });
-E.obj('chAnio', 'chispas', { t0: w(2, 5) + 0.45, t1: w(2, 5) + 1.25, x: 60, y: -440, r0: 130, r1: 230, inspeccion: false });
-E.golpe(w(2, 5) + 0.45, 0.04);
-E.obj('articulos', 'papeles', { t0: w(2, 6) - 0.1, t1: w(2, 10), sale: 0.25, x: 90, y: -14, n: 7, k: [[w(2, 6), 0], [wf(2, 9), 7, 'lin']], caja: [-95, -125, 190, 140] });
-E.obj('rotArt', 'rotulo', { t0: w(2, 7) - 0.1, t1: w(2, 10), sale: 0.2, x: 90, y: -200, texto: 'ARTÍCULOS', size: 24, col: GRIS, pop: true, caja: [-80, -14, 160, 28] });
-// «y en muchas empresas pasa algo parecido»: tres rejillas pequeñas, en cada una se encienden unas pocas
-[-130, 60, 250].forEach((x, i) => { const a = w(2, 11) + i * 0.18;
-  E.obj('emp' + i, 'cuadricula', { t0: a, t1: N[0].T - 0.05, sale: 0.2, x, y: -200, cols: 5, rows: 4, lado: 26, gap: 8, on: [[2, 13], [6, 17], [4, 10]][i], pop: true,
-    p: [[w(2, 15) + i * 0.12, 0], [w(2, 16) + 0.2 + i * 0.12, 1, 'out']], apagar: [[w(2, 15), 0], [wf(2, -1) + 0.3, 1]], caja: [-81, -64, 162, 128] }); });
-E.sfx(w(2, 15), 'fill');
-// «Tres cosas»: tres monedas con «?»
-[0, 1, 2].forEach(i => { const a = w(3, 0) + i * 0.13;
-  E.obj('q' + (i + 1), 'moneda', { t0: a, t1: i === 0 ? fin(0) : N[0].T - 0.05, sale: 0.2, sobrevive: i === 0, x: -40 + i * 100, y: -440, r: 32, n: '?', pop: true, sfx: i === 0,
-    s: i === 0 ? [[0, 1], [wf(3, -1), 1], [wf(3, -1) + 0.3, 1.3, 'back']] : 1, luz: i === 0 ? 1 : [[0, 1], [wf(3, -1), 1], [wf(3, -1) + 0.3, 0.4]], caja: [-32, -32, 64, 64] }); });
-E.destello(wf(3, -1), 0.12);
+// ---------- 2 · lo que da resultado ----------
+// 7: La(0) segunda(1) mira(2) qué(3) parte(4) de(5) tu(6) trabajo(7) da(8) resultado(9)
+// 8: Suele(0) ser(1) una(2) parte(3) pequeña(4) de(5) tu(6) agenda(7) Dale(8) las(9) mejores(10) horas(11) del(12) día(13)
+E.numero(2, N[1].T, N[1].S, { desde: 'preg1', hacia: 'preg2' });
+E.figura('yo2', { t0: N[1].S - 0.1, t1: fin(2), x: YX, talla: TALLA, cara: true,
+  poses: [[0, 'de_pie'], [w(7, 2), 'pensar'], [w(8, 0), 'senalar'], [w(8, 8), 'ofrecer'], [w(8, 11), 'celebrar']],
+  sonrisa: [[0, 0.4], [w(7, 2), 0.2], [w(8, 0), 0.8], [w(8, 11), 1.5]] });
+E.obj('preg2', 'rotulo', { t0: N[1].S - 0.1, t1: fin(2), x: 140, y: -460, texto: 'LO QUE DA RESULTADO', size: 38, col: AM, peso: 700, pop: true, sobrevive: true, caja: [-230, -23, 460, 46] });
+E.obj('ag2', 'agenda', { t0: w(7, 3), t1: fin(2), sale: 0.2, x: 140, y: -290, pop: true, m: [[w(7, 3), 0], [w(7, 7) + 0.3, 8, 'lin']], buenas: [[w(8, 3), 0], [w(8, 4), 1]], caja: [-220, -32, 440, 100] });
+E.sfx(w(7, 3), 'fill');
+E.obj('peq2', 'contador', { t0: w(8, 2), t1: fin(2), sale: 0.2, x: 140, y: -390, size: 40, pre: 'HORAS CLAVE: ', miles: false, pop: true, v: [[w(8, 2), 0], [w(8, 4) + 0.3, 2, 'out']], caja: [-170, -24, 340, 48] });
+E.obj('man2', 'rotulo', { t0: w(8, 9), t1: fin(2), sale: 0.2, x: 140, y: -160, texto: 'LAS MEJORES HORAS', size: 34, col: AM, peso: 800, pop: true, caja: [-195, -20, 390, 40] });
+E.obj('bMan2', 'barra', { t0: w(8, 9), t1: fin(2), sale: 0.2, x: 140, y: -100, w: 320, h: 30, pop: true, f: [[w(8, 9), 0], [w(8, 13) + 0.3, 1, 'out']], caja: [-160, -15, 320, 30] });
+E.sfx(w(8, 3), 'fill'); E.sfx(w(8, 9), 'fill'); E.golpe(w(8, 11), 0.05); E.destello(w(8, 11), 0.08);
 
-// ---------- 1 · averigua quiénes son esos diez ----------
-// 4: La(0) primera(1) averigua(2) quiénes(3) son(4) esos(5) diez(6)
-// 5: Fíjate(0) en(1) cómo(2) trabajan(3) y(4) en(5) qué(6) no(7) pierden(8) el(9) tiempo(10)
-E.numero(1, N[0].T, N[0].S, { desde: 'q1', hacia: 'busca' });
-E.figura('yoP1', { t0: N[0].S - 0.1, t1: fin(1), x: -360, cara: true,
-  poses: [[0, 'de_pie'], [w(4, 2), 'pensar'], [w(4, 5), 'senalar'], [wf(4, -1), 'celebrar'], [w(5, 0), 'senalar'], [w(5, 4), 'pensar'], [w(5, 8), 'senalar'], [wf(5, -1), 'celebrar']],
-  sonrisa: [[0, 0.2], [w(4, 2), 0], [w(4, 5), 0.8], [wf(4, -1), 1.5], [w(5, 0), 0.6], [wf(5, -1), 1.5]] });
-// las diez casillas se van encendiendo mientras el contador sube hasta 10
-rejilla('busca', { t0: N[0].S - 0.1, t1: w(5, 0) - 0.15, sale: 0.2, pop: true, r: 120,
-  p: [[w(4, 3), 0], [wf(4, -1), 1, 'lin']], apagar: [[w(4, 3), 0], [wf(4, -1), 0.8]] });
-E.sfx(w(4, 3), 'fill');
-E.obj('cuenta10', 'contador', { t0: w(4, 2) - 0.1, t1: w(5, 0) - 0.15, sale: 0.2, x: 310, y: -300, size: 100, miles: false, pop: true,
-  v: [[w(4, 3), 0], [wf(4, -1), 10, 'lin']], barrido: [wf(4, -1) + 0.05], caja: [-90, -55, 180, 110] });
-E.obj('rotEsos', 'rotulo', { t0: w(4, 5) - 0.1, t1: w(5, 0) - 0.15, sale: 0.2, x: 310, y: -210, texto: 'ESOS DIEZ', size: 26, col: AM, pop: true, caja: [-90, -15, 180, 30] });
-E.obj('ch1a', 'chispas', { t0: wf(4, -1), t1: wf(4, -1) + 0.8, x: GX, y: GY, r0: 120, r1: 230, inspeccion: false });
-E.golpe(wf(4, -1), 0.04);
-// «Fíjate en cómo trabajan»: una lista que se marca; «y en qué no pierden el tiempo»: el reloj se llena sin huecos
-E.figura('diez1', { t0: w(5, 0) + 0.1, t1: fin(1), x: 400, talla: 300, color: 'claro', dir: -1, cara: true,
-  poses: [[0, 'de_pie'], [w(5, 1), 'coger'], [w(5, 3), 'levantar'], [w(5, 6), 'coger'], [wf(5, -1), 'celebrar']], sonrisa: 1 });
-E.obj('como', 'lista', { t0: w(5, 0) + 0.1, t1: fin(1), x: 60, y: -390, n: 3, w: 300, gap: 62, pop: true, r: 70,
-  p: [[w(5, 1), 0], [w(5, 3) + 0.5, 3, 'lin']], brillo: [[w(5, 2), 0], [w(5, 4), 3, 'lin']], caja: [-150, -80, 300, 160] });
-E.sfx(w(5, 1), 'fill');
-E.obj('reloj', 'temporizador', { t0: w(5, 4) - 0.1, t1: fin(1), x: 60, y: -150, r: 72, pop: true, sobrevive: true,
-  p: [[w(5, 6), 0], [wf(5, -1), 1, 'out']], hecho: [[0, 0], [wf(5, -1), 1]], caja: [-90, -90, 180, 180] });
-E.sfx(w(5, 6), 'fill');
-E.obj('ch1b', 'chispas', { t0: wf(5, -1), t1: wf(5, -1) + 0.8, x: 60, y: -150, r0: 100, r1: 200, inspeccion: false });
-E.destello(wf(5, -1), 0.1);
-
-// ---------- 2 · mira qué parte de tu trabajo da resultado ----------
-// 6: La(0) segunda(1) mira(2) qué(3) parte(4) de(5) tu(6) trabajo(7) da(8) resultado(9)
-// 7: Dedícale(0) más(1) horas(2) a(3) eso(4) y(5) menos(6) a(7) lo(8) que(9) nadie(10) echa(11) en(12) falta(13)
-E.numero(2, N[1].T, N[1].S, { desde: 'reloj', hacia: 'trabajo' });
-E.figura('yoP2', { t0: N[1].S - 0.1, t1: fin(2), x: -360, cara: true,
-  poses: [[0, 'de_pie'], [w(6, 2), 'pensar'], [w(6, 4), 'senalar'], [w(6, 8), 'celebrar'], [w(7, 0), 'ofrecer'], [w(7, 5), 'senalar'], [w(7, 10), 'apartarse'], [wf(7, -1), 'celebrar']],
-  sonrisa: [[0, 0.2], [w(6, 4), 0.4], [w(6, 8), 1.5], [w(7, 0), 0.9], [w(7, 10), 0.2], [wf(7, -1), 1.3]] });
-E.obj('trabajo', 'bloques', { t0: N[1].S - 0.1, t1: fin(2), x: 70, y: -440, n: 5, w: 420, h: 84, pop: true, r: 90,
-  parte: [[w(6, 3), 0], [w(6, 5), 1, 'out']], hechos: [[w(6, 8), 0], [wf(6, -1) + 0.2, 1, 'out']], caja: [-210, -52, 420, 104] });
-E.obj('rotTu', 'rotulo', { t0: w(6, 5), t1: w(6, 8) - 0.05, sale: 0.15, x: 70, y: -350, texto: 'TU TRABAJO', size: 24, col: GRIS, pop: true, caja: [-90, -14, 180, 28] });
-E.obj('ch2a', 'chispas', { t0: wf(6, -1) + 0.2, t1: wf(6, -1) + 1.0, x: 70 - 210 + 42, y: -440, r0: 60, r1: 150, inspeccion: false });
-E.golpe(wf(6, -1) + 0.2, 0.04); E.sfx(w(6, 8), 'fill');
-E.obj('rotRes', 'rotulo', { t0: w(6, 8) - 0.05, t1: w(7, 0), sale: 0.2, x: -140 + 42, y: -340, texto: 'DA RESULTADO', size: 24, col: AM, pop: true, caja: [-105, -14, 210, 28] });
-E.obj('masH', 'relleno', { t0: w(7, 0) - 0.1, t1: fin(2), x: 80, y: -280, w: 420, h: 44, pop: true, sobrevive: true, r: 60, rotulo: 'MÁS HORAS A ESO',
-  f: [[w(7, 1), 0.3], [w(7, 4) + 0.3, 0.9, 'out']], barrido: [w(7, 4) + 0.35], caja: [-210, -78, 420, 100] });
-E.sfx(w(7, 1), 'fill');
-E.obj('menos', 'relleno', { t0: w(7, 5) - 0.1, t1: fin(2), x: 80, y: -140, w: 420, h: 44, pop: true, rotulo: 'LO QUE NADIE ECHA EN FALTA',
-  f: [[w(7, 6), 0.7], [w(7, 11) + 0.3, 0.12, 'inout']], caja: [-210, -78, 420, 100] });
-E.obj('ch2b', 'chispas', { t0: w(7, 4) + 0.3, t1: w(7, 4) + 1.1, x: 80 + 160, y: -280, r0: 60, r1: 150, inspeccion: false });
-E.temblor(w(7, 11) + 0.3, 8, 0.3);
-
-// ---------- 3 · si tienes equipo, cuida a esos pocos ----------
-// 8: La(0) tercera(1) si(2) tienes(3) equipo(4) cuida(5) a(6) esos(7) pocos(8)
-// 9: Cuando(0) se(1) va(2) uno(3) de(4) ellos(5) se(6) nota(7) como(8) si(9) se(10) fueran(11) muchos(12)
-E.numero(3, N[2].T, N[2].S, { desde: 'masH', hacia: 'equipo' });
-E.figura('yoP3', { t0: N[2].S - 0.1, t1: TC, x: -360, cara: true,
-  poses: [[0, 'de_pie'], [w(8, 2), 'senalar'], [w(8, 5), 'ofrecer'], [wf(8, -1), 'celebrar'], [w(9, 0), 'de_pie'], [w(9, 2), 'senalar'], [w(9, 6), 'manos_cabeza'], [wf(9, -1) + 0.2, 'triste']],
-  sonrisa: [[0, 0.3], [w(8, 5), 1.2], [wf(8, -1), 1.5], [w(9, 2), 0.2], [w(9, 6), -1.2], [wf(9, -1), -1.4]] });
-E.obj('equipo', 'relleno', { t0: N[2].S - 0.1, t1: TC, x: 60, y: -455, w: 400, h: 44, pop: true, r: 60, rotulo: 'EQUIPO',
-  f: [[w(8, 5), 0.35], [wf(8, -1) + 0.2, 1, 'out'], [w(9, 6), 1], [w(9, 12) + 0.3, 0.25, 'inout']], barrido: [wf(8, -1) + 0.25], caja: [-200, -78, 400, 100] });
-E.sfx(w(8, 5), 'fill');
-const EQ = [{ id: 'g1', x: -40, c: 'gris' }, { id: 'g2', x: 90, c: 'gris' }, { id: 'clave', x: 240, c: 'claro' }];
-EQ.forEach((q, i) => { const sale = q.id === 'clave';
-  E.figura(q.id, { t0: w(8, 3) - 0.1 + i * 0.12, t1: sale ? w(9, 5) : TC, sale: sale ? 0.3 : 0.25, x: sale ? [[0, q.x], [w(9, 2), q.x], [w(9, 5), 400, 'inout']] : q.x,
-    talla: sale ? 320 : 280, color: q.c, dir: sale ? [[0, -1], [w(9, 2), 1]] : -1, cara: true,
-    luz: sale ? 1 : [[0, 1], [w(9, 8), 1], [w(9, 12) + 0.3, 0.45]],
-    poses: sale ? [[0, 'de_pie'], [w(8, 5), 'celebrar'], [w(9, 2), 'andar']] : [[0, 'de_pie'], [w(8, 5), 'celebrar'], [w(9, 6) + i * 0.1, i ? 'encoger' : 'manos_cabeza']],
-    sonrisa: sale ? 1 : [[0, 0.6], [w(9, 6), -1]] }); });
-E.obj('cuida', 'corazon', { t0: w(8, 5) - 0.05, t1: w(9, 2), sale: 0.2, x: 240, y: -380, r: 34, pop: true, s: [[w(8, 5), 1], [w(8, 7), 1.25, 'back'], [w(8, 8) + 0.2, 1]], caja: [-40, -40, 80, 80] });
-E.obj('ch3', 'chispas', { t0: wf(8, -1) + 0.2, t1: wf(8, -1) + 1.0, x: 60, y: -455, r0: 120, r1: 230, inspeccion: false });
-E.golpe(wf(8, -1) + 0.2, 0.04);
-E.obj('rotSeVa', 'rotulo', { t0: w(9, 6) - 0.05, t1: TC, x: 60, y: -360, texto: 'SE NOTA', size: 28, col: ROJO, peso: 700, pop: true, caja: [-75, -16, 150, 32] });
-E.temblor(w(9, 7), 12, 0.4); E.golpe(w(9, 7), 0.05);
+// ---------- 3 · cuida a esos pocos ----------
+// 9: La(0) tercera(1) si(2) diriges(3) un(4) equipo(5) cuida(6) a(7) esos(8) pocos(9)
+// 10: Cuando(0) se(1) va(2) uno(3) no(4) se(5) va(6) una(7) persona(8) se(9) va(10) medio(11) departamento(12)
+E.numero(3, N[2].T, N[2].S, { desde: 'preg2', hacia: 'preg3' });
+E.figura('yo3', { t0: N[2].S - 0.1, t1: TC, sale: 0.2, x: YX, talla: TALLA, cara: true,
+  poses: [[0, 'de_pie'], [w(9, 2), 'senalar'], [w(9, 6), 'ofrecer'], [w(10, 0), 'pensar'], [w(10, 9), 'manos_cabeza']],
+  sonrisa: [[0, 0.4], [w(9, 6), 1], [w(10, 0), 0], [w(10, 9), -1.3]] });
+E.obj('preg3', 'rotulo', { t0: N[2].S - 0.1, t1: TC, x: 140, y: -460, texto: 'CUIDA A ESOS POCOS', size: 40, col: AM, peso: 700, pop: true, sobrevive: true, caja: [-220, -24, 440, 48] });
+E.obj('ofi3b', 'oficina', { t0: w(9, 3), t1: TC, sale: 0.2, x: 140, y: -240, pop: true, n: [[w(9, 3), 0], [w(9, 5) + 0.3, 15, 'lin']], lit: [[w(9, 7), 0], [w(9, 8), 1]],
+  fuera: [[w(10, 1), 0], [w(10, 3) + 0.3, 1, 'in']], apag: [[w(10, 11), 0], [w(10, 11) + 0.1, 1]], caja: [-165, -122, 330, 236] });
+E.sfx(w(9, 3), 'fill'); E.sfx(w(9, 8), 'fill'); E.sfx(w(10, 1), 'whoosh');
+E.obj('dep3', 'contador', { t0: w(10, 4), t1: TC, sale: 0.2, x: 140, y: -390, size: 40, pre: 'DEPARTAMENTO: ', suf: ' %', miles: false, pop: true,
+  v: [[w(10, 4), 100], [w(10, 10), 100], [w(10, 12) + 0.3, 50, 'out']], caja: [-210, -24, 420, 48] });
+E.obj('bDep3', 'barra', { t0: w(10, 4), t1: TC, sale: 0.2, x: 140, y: -90, w: 320, h: 34, pop: true, f: [[w(10, 4), 1], [w(10, 10), 1], [w(10, 12) + 0.3, 0.5, 'out']], caja: [-160, -17, 320, 34] });
+E.sfx(w(10, 4), 'fill'); E.temblor(w(10, 11), 10, 0.3); E.golpe(w(10, 11), 0.06);
 
 // ---------- cierre: resumen y envío ----------
-// 10: El(0) trabajo(1) nunca(2) se(3) reparte(4) a(5) partes(6) iguales(7)
-// 11: Mándaselo(0) a(1) ese(2) compañero(3) que(4) saca(5) adelante(6) medio(7) departamento(8)
-E.obj('rayosC', 'rayos', { t0: TC, t1: w(11, 0), capa: 'pantalla', x: 540, y: 960, r: 520, z: -2, p: [[TC, 0], [w(10, 4), 1, 'out']], inspeccion: false, sinDim: true });
-E.obj('resumen', 'resumen', { t0: TC, t1: w(11, 0), capa: 'pantalla', x: 540, y: 960, items: ['Esos diez', 'Da resultado', 'Esos pocos'], gap: 270,
-  p: [[TC, 0], [TC + 0.8, 3, 'lin']], barrido: [w(10, 6)], caja: [-400, -60, 800, 200] });
-E.obj('confC', 'confeti', { t0: wf(10, -1), t1: wf(10, -1) + 1.9, capa: 'pantalla', x: 540, y: 900, dur: 1.8, n: 50, inspeccion: false });
-E.destello(wf(10, -1), 0.22); E.golpe(wf(10, -1), 0.04);
-E.figura('yoF', { t0: w(11, 0), t1: D + 1, x: -110, cara: true, poses: [[0, 'de_pie'], [w(11, 1), 'senalar']] });
-E.obj('enviar', 'enviar', { t0: w(11, 1), t1: D + 1, x: 120, y: -360, r: 64, pop: true, barrido: [w(11, 8)], vuelo: [[wf(11, -1), 0], [wf(11, -1) + 0.5, 1, 'in']] });
+// 11: El(0) trabajo(1) nunca(2) se(3) reparte(4) a(5) partes(6) iguales(7) El(8) sueldo(9) casi(10) siempre(11) sí(12)
+// 12: Mándaselo(0) a(1) ese(2) compañero(3) que(4) saca(5) adelante(6) medio(7) departamento(8)
+E.obj('rayosC', 'rayos', { t0: TC, t1: w(12, 0), capa: 'pantalla', x: 540, y: 960, r: 520, z: -2, p: [[TC, 0], [w(11, 4), 1, 'out']], inspeccion: false, sinDim: true });
+E.obj('resumen', 'resumen', { t0: TC, t1: w(12, 0), capa: 'pantalla', x: 540, y: 960, items: ['¿Quiénes son?', 'Lo que rinde', 'Cuídalos'], gap: 280,
+  p: [[TC, 0], [TC + 0.8, 3, 'lin']], barrido: [wf(11, -1)], caja: [-410, -60, 820, 200] });
+E.obj('confC', 'confeti', { t0: w(11, 8), t1: w(11, 8) + 1.9, capa: 'pantalla', x: 540, y: 900, dur: 1.8, n: 50, inspeccion: false });
+E.destello(w(11, 8), 0.22); E.golpe(w(11, 8), 0.04);
+E.figura('yoF', { t0: w(12, 0), t1: D + 1, x: -110, cara: true, poses: [[0, 'de_pie'], [w(12, 1), 'senalar']] });
+E.obj('enviar', 'enviar', { t0: w(12, 1), t1: D + 1, x: 120, y: -360, r: 64, pop: true, barrido: [w(12, 8)], vuelo: [[wf(12, -1), 0], [wf(12, -1) + 0.5, 1, 'in']] });
