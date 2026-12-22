@@ -1,4 +1,4 @@
-# Panel de reels (se regenera solo; 2026-12-21T18:10+01:00)
+# Panel de reels (se regenera solo; 2026-12-22T16:17+01:00)
 
 | Reel | Título | Estado | Versión | Issue | Publicación |
 |---|---|---|---|---|---|
