@@ -1,160 +1,176 @@
-// L64 · Los 66 días de un hábito (estilo B; reglas 15, 20, 21, 24)
-// Idea visual: una barra de «días» que el muñeco cree que se llena en 21 y en realidad pide 66; el contador rueda de 21 a 66.
-// Cada regla tiene su objeto que se rellena: el bloque enorme que se encoge y el temporizador de diez minutos, el reloj
-// con la semana que se completa sola y la cadena de días con un hueco que se retoma y no cambia el resultado.
-// Contadores que suman: los días (21 → 66) y el año 2009. Regla 20: «Tres semanas y listo.» en bocadillo del amigo (gris).
+// L64 · 66 días, no 21 (estilo B; reglas 15, 20, 21, 24), escena hecha a mano el 23-12-2026.
+// Idea visual: desde el primer fotograma, el muñeco con la pesa y el calendario de enero que se va tachando; a mitad de
+// mes deja de tacharse y la pesa cae. «21 DÍAS» tachado → contador que sube a 66 con la curva del hábito (estudio de
+// Londres, 18 frente a más de 200). Punto 1: paseo de diez minutos frente a una hora de gimnasio (dos barras). Punto 2:
+// taza de café y cepillo + cadena «café → hábito». Punto 3: cadena de días con un hueco que no la rompe.
+// Regla 20: «Mañana sin falta.» va en bocadillo del muñeco; la voz solo narra.
+// Análisis del 22-12: primer segundo con la escena llena, nada de muñeco solo sobre negro.
 const w = E.w, wf = E.wf;
 const D = TIMING.duration;
-E.config({ fondo: 'negro', sub: 'dos', cursiva: true, subY: 690, polvo: true, gancho: { lineas: [0], escala: 1.25 },
-  progreso: { n: 3, estilo: 'puntos', aparece: w(2, 0), gap: 70, y: 360 } });
+const AM = '#e6ce46', ROJO = '#e4574f', CLARO = '#c9ccca', GRIS = '#8d9692';
+const YX = -370, TALLA = 430;
+const cl = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 
-const N = [3, 5, 7].map(li => ({ T: w(li, 0) - 0.05, S: w(li, 2) - 0.12 }));
+// ---------- objetos propios ----------
+// pesa (rot en radianes, para que se caiga)
+E.tipo('pesa', (c, o, t) => {
+  const r = E.kf(o.rot, t, 0); c.rotate(r);
+  lineaObj(c, 10, CLARO); c.beginPath(); c.moveTo(-70, 0); c.lineTo(70, 0); c.stroke();
+  c.fillStyle = CLARO; [-1, 1].forEach(s => { c.fillRect(s * 70 - 14, -38, 28, 76); c.fillRect(s * 70 + s * 14 - (s > 0 ? 0 : 14), -26, 14, 52); });
+});
+// calendario de 31 días; tachados = días tachados (decimal); titulo
+E.tipo('calendario', (c, o, t) => {
+  const n = E.kf(o.tachados, t, 0);
+  c.fillStyle = '#e9ebea'; c.fillRect(-150, -130, 300, 260); c.fillStyle = ROJO; c.fillRect(-150, -130, 300, 46);
+  texto(c, o.titulo || 'ENERO', 0, -107, 28, '#fff', 800, 'center');
+  for (let d = 0; d < 31; d++) { const x = -125 + (d % 7) * 41.5, y = -62 + Math.floor(d / 7) * 40;
+    c.fillStyle = '#c3c7c5'; c.fillRect(x - 15, y - 14, 30, 28);
+    const k = cl(n - d); if (k > 0) { lineaObj(c, 5, ROJO); c.beginPath(); c.moveTo(x - 11, y - 10); c.lineTo(x - 11 + 22 * k, y + 10 * (2 * k - 1)); c.stroke(); } }
+});
+// curva del hábito: sube y se aplana; p 0..1 dibuja; marca en el día 66
+E.tipo('curva', (c, o, t) => {
+  const p = cl(E.kf(o.p, t, 0)), W = 360, H = 200;
+  lineaObj(c, 4, GRIS); c.beginPath(); c.moveTo(-W / 2, -H / 2); c.lineTo(-W / 2, H / 2); c.lineTo(W / 2, H / 2); c.stroke();
+  const f = x => H / 2 - H * 0.92 * (1 - Math.exp(-x / 0.3));
+  lineaObj(c, 8, AM); c.beginPath(); for (let i = 0; i <= 60 * p; i++) { const x = i / 60; i ? c.lineTo(-W / 2 + W * x, f(x)) : c.moveTo(-W / 2, f(0)); } c.stroke();
+  if (p > 0.66 && o.marca) { const x = 0.66; lineaObj(c, 4, CLARO); c.setLineDash([8, 8]); c.beginPath(); c.moveTo(-W / 2 + W * x, H / 2); c.lineTo(-W / 2 + W * x, f(x)); c.stroke(); c.setLineDash([]);
+    c.fillStyle = AM; c.beginPath(); c.arc(-W / 2 + W * x, f(x), 12, 0, 7); c.fill(); }
+});
+// taza de café
+E.tipo('cafe', (c, o, t) => {
+  c.fillStyle = '#e9ebea'; c.beginPath(); c.roundRect(-40, -40, 80, 80, 10); c.fill();
+  lineaObj(c, 8, '#e9ebea'); c.beginPath(); c.arc(44, 0, 18, -1.3, 1.3); c.stroke();
+  c.fillStyle = '#7a5a2e'; c.fillRect(-32, -34, 64, 12);
+  const h = (t * 1.5) % 1; lineaObj(c, 5, GRIS); c.globalAlpha *= 1 - h; [-14, 10].forEach(x => { c.beginPath(); c.moveTo(x, -50 - h * 30); c.quadraticCurveTo(x + 10, -64 - h * 30, x, -80 - h * 30); c.stroke(); });
+});
+// cepillo de dientes
+E.tipo('cepillo', (c, o, t) => {
+  c.rotate(-0.5); c.fillStyle = '#5bb4d8'; c.beginPath(); c.roundRect(-70, -9, 120, 18, 9); c.fill();
+  c.fillStyle = '#e9ebea'; c.fillRect(46, -22, 34, 14);
+});
+// cadena de días: n eslabones encendidos (decimal); hueco = índice que falta
+E.tipo('cadena', (c, o, t) => {
+  const n = E.kf(o.n, t, 0), N = o.total || 7, g = o.gap || 64, hueco = o.hueco;
+  for (let i = 0; i < N; i++) { const x = (i - (N - 1) / 2) * g, k = cl(n - i);
+    if (i === hueco) { lineaObj(c, 5, ROJO); c.setLineDash([6, 6]); c.beginPath(); c.arc(x, 0, 24, 0, 7); c.stroke(); c.setLineDash([]); continue; }
+    lineaObj(c, 6, k > 0 ? AM : '#3a3d3c'); c.beginPath(); c.arc(x, 0, 24, 0, 7); c.stroke();
+    if (k > 0) { c.fillStyle = AM; c.globalAlpha *= k; c.beginPath(); c.arc(x, 0, 12, 0, 7); c.fill(); c.globalAlpha /= k; } }
+});
+// raya roja que tacha (p 0..1)
+E.tipo('tachon', (c, o, t) => {
+  const W = o.w || 200, p = cl(E.kf(o.p, t, 0)); if (p <= 0) return; lineaObj(c, 9, ROJO);
+  c.beginPath(); c.moveTo(-W / 2, 4); c.lineTo(-W / 2 + W * p, -4); c.stroke();
+});
+
+E.config({ fondo: 'negro', sub: 'dos', cursiva: true, subY: 690, polvo: true, gancho: { lineas: [0], escala: 1.2 },
+  progreso: { n: 3, estilo: 'puntos', aparece: w(4, 0), gap: 70, y: 360 } });
+
+const N = [5, 7, 9].map(li => ({ T: w(li, 0) - 0.05, S: w(li, 2) - 0.12 }));
 const fin = k => N[k].T + 0.45;
-const TC = w(9, 0) - 0.1;   // resumen
-const ROJO = '#e4574f';
-const GRIS = '#9a9c9b';
-const AM = '#e6ce46';
+const TC = w(11, 0) - 0.1;
 
 E.camara([
-  [0, [0, -380, 1.04]], [w(0, 6), [10, -385, 1.06]], [w(0, 12), [-20, -390, 1.07]], [w(1, 0), [0, -380, 1.02]], [w(1, 8), [0, -385, 1.04]],
-  [w(1, 17), [20, -390, 1.06]], [w(2, 0), [0, -380, 1.02]], [w(2, 6), [10, -385, 1.04]], [N[0].T, [10, -390, 1.06]],
-  [N[0].S - 0.05, [0, -380, 1], 'lin'], [w(4, 0), [15, -385, 1.04]], [w(4, 5), [-10, -385, 1.05]], [N[1].T, [0, -390, 1.06]],
-  [N[1].S - 0.05, [0, -380, 1], 'lin'], [w(6, 0), [-15, -385, 1.04]], [w(6, 7), [15, -385, 1.05]], [N[2].T, [0, -390, 1.05]],
-  [N[2].S - 0.05, [0, -380, 1], 'lin'], [w(8, 0), [-10, -385, 1.04]], [w(8, 5), [10, -385, 1.05]], [TC - 0.1, [0, -385, 1.04]], [TC, [0, -390, 1.05]],
+  [0, [0, -380, 1.06]], [w(0, 6), [10, -390, 1.08]], [w(1, 0), [-5, -380, 1.03]], [w(1, 11), [5, -390, 1.07]],
+  [w(2, 0), [0, -380, 1.03]], [w(2, 14), [-5, -390, 1.06]], [w(3, 0), [5, -385, 1.04]], [w(3, 7), [-5, -390, 1.07]], [w(4, 0), [0, -385, 1.04]],
+  [N[0].T, [5, -390, 1.06]],
+  [N[0].S - 0.05, [0, -380, 1], 'lin'], [w(5, 6), [10, -385, 1.04]], [w(6, 0), [-10, -385, 1.06]], [w(6, 8), [5, -390, 1.05]], [N[1].T, [0, -390, 1.06]],
+  [N[1].S - 0.05, [0, -380, 1], 'lin'], [w(7, 5), [-10, -385, 1.04]], [w(8, 0), [10, -390, 1.06]], [w(8, 8), [-5, -385, 1.05]], [N[2].T, [0, -390, 1.05]],
+  [N[2].S - 0.05, [0, -380, 1], 'lin'], [w(9, 4), [-10, -385, 1.04]], [w(10, 0), [10, -390, 1.06]], [w(10, 10), [-5, -385, 1.07]], [TC - 0.1, [0, -385, 1.04]], [TC, [0, -390, 1.05]],
 ]);
 
 // ---------- gancho ----------
-// 0: Un(0) hábito(1) no(2) se(3) crea(4) en(5) 21(6) días(7) De(8) media(9) hacen(10) falta(11) 66(12)   [bocadillo del amigo «Tres semanas y listo.»]
-// el muñeco empuja; el contador de días rueda desde el principio y se para en 21 con la barra a un tercio; en «66» rueda
-// hasta 66 y la barra se llena entera
-E.figura('yo', { t0: 0, t1: w(1, 0), sale: 0.25, x: -330, talla: 330, cara: true,
-  poses: [[0, 'coger'], [w(0, 2), 'encoger'], [w(0, 6), 'pensar'], [w(0, 8), 'senalar'], [w(0, 12), 'manos_cabeza']],
-  sonrisa: [[0, 0.8], [w(0, 2), -0.3], [w(0, 8), 0.2], [w(0, 12), -1.2]] });
-E.figura('amigo0', { t0: 0, t1: w(1, 0), sale: 0.25, x: 400, talla: 280, color: 'gris', dir: -1, cara: true,
-  poses: [[0, 'ofrecer'], [w(0, 2), 'encoger'], [w(0, 12), 'manos_cabeza']], sonrisa: [[0, 1.2], [w(0, 2), 0.2], [w(0, 12), -0.8]] });
-E.obj('bocaH', 'bocadillo', { t0: 0, t1: w(0, 9), sale: 0.25, x: 300, y: -440, w: 350, h: 76, texto: 'Tres semanas y listo.', size: 29,
-  on: [[0, 1], [w(0, 2), 1], [w(0, 4), 0.2]], luz: [[0, 1], [w(0, 2), 1], [w(0, 4) + 0.3, 0.55]], caja: [-175, -38, 350, 102] });
-E.obj('dias0', 'contador', { t0: 0, t1: w(1, 0), sale: 0.25, x: 0, y: -300, size: 120, miles: false,
-  v: [[0, 0], [w(0, 6) + 0.35, 21, 'out'], [w(0, 12), 21], [w(0, 12) + 0.55, 66, 'out']], barrido: [w(0, 12) + 0.6], caja: [-110, -60, 220, 120] });
-E.obj('rotDias', 'rotulo', { t0: 0, t1: w(1, 0), sale: 0.25, x: 0, y: -215, texto: 'DÍAS', size: 28, col: GRIS, caja: [-50, -16, 100, 32] });
-E.obj('barra0', 'barra', { t0: 0, t1: w(1, 0), sale: 0.25, x: 0, y: -100, w: 320, h: 44, rotMarca: '21',
-  f: [[0, 0.04], [w(0, 6) + 0.35, 21 / 66, 'out'], [w(0, 12), 21 / 66], [w(0, 12) + 0.55, 1, 'out']],
-  marca: [[0, -1], [w(0, 6) + 0.3, -1], [w(0, 6) + 0.35, 21 / 66]], caja: [-160, -90, 320, 138] });
-E.sfx(0.1, 'fill'); E.sfx(w(0, 12), 'fill');
-E.temblor(w(0, 7) + 0.1, 8, 0.3);
-E.obj('chDias', 'chispas', { t0: w(0, 12) + 0.55, t1: w(0, 12) + 1.3, x: 0, y: -300, r0: 110, r1: 220, inspeccion: false });
-E.obj('chBarra', 'chispas', { t0: w(0, 12) + 0.55, t1: w(0, 12) + 1.3, x: 148, y: -100, r0: 30, r1: 100, inspeccion: false });
-E.golpe(w(0, 12), 0.05); E.destello(w(0, 12) + 0.5, 0.15);
+// 0: Te(0) apuntas(1) al(2) gimnasio(3) en(4) enero(5) A(6) finales(7) de(8) mes(9) ya(10) no(11) vas(12)
+// 1: Te(0) habían(1) dicho(2) que(3) un(4) hábito(5) se(6) coge(7) en(8) 21(9) días(10) Esa(11) cuenta(12) está(13) mal(14)
+// 2: En(0) una(1) universidad(2) de(3) Londres(4) siguieron(5) a(6) gente(7) que(8) intentaba(9) coger(10) un(11) hábito(12) nuevo(13) De(14) media(15) tardaron(16) 66(17) días(18)
+// 3: Hubo(0) quien(1) lo(2) consiguió(3) en(4) 18(5) días(6) y(7) quien(8) tardó(9) más(10) de(11) 200(12)
+// 4: Tres(0) reglas(1) para(2) llegar(3) al(4) día(5) 66(6)
+E.figura('yo', { t0: 0, t1: N[0].T, sale: 0.25, x: YX, talla: TALLA, cara: true,
+  poses: [[0, 'levantar'], [w(0, 6), 'levantar'], [w(0, 10), 'triste'], [w(1, 0), 'pensar'], [w(1, 11), 'encoger'],
+    [w(2, 0), 'senalar'], [w(2, 14), 'manos_cabeza'], [w(3, 0), 'senalar'], [w(3, 7), 'encoger'], [w(4, 0), 'senalar']],
+  sonrisa: [[0, 1.2], [w(0, 10), -1], [w(1, 0), 0], [w(1, 11), -0.6], [w(2, 0), 0.4], [w(2, 14), -1], [w(3, 0), 0.4], [w(4, 0), 0.8]] });
+E.obj('pesa0', 'pesa', { t0: 0, t1: w(1, 0), sale: 0.2, x: 140, y: -60, pop: true, rot: [[w(0, 10), 0], [w(0, 12) + 0.3, 1.3, 'out']], caja: [-90, -60, 180, 120] });
+E.obj('cal0', 'calendario', { t0: 0, t1: w(1, 9), sale: 0.2, x: 140, y: -270, pop: true, tachados: [[0.1, 0], [w(0, 5) + 0.3, 9, 'lin'], [w(0, 9), 13, 'out']], caja: [-152, -132, 304, 264] });
+E.obj('boca0', 'bocadillo', { t0: w(0, 7), t1: w(1, 3), sale: 0.2, x: -150, y: -480, w: 250, h: 70, texto: 'Mañana sin falta.', size: 22, pop: true,
+  on: [[w(0, 7), 0], [w(0, 7) + 0.3, 1]], caja: [-125, -35, 250, 96] });
+E.sfx(0.1, 'fill'); E.sfx(w(0, 5), 'fill'); E.golpe(w(0, 12) + 0.3, 0.05); E.temblor(w(0, 12) + 0.3, 6, 0.2);
+// «un hábito se coge en 21 días. Esa cuenta está mal.»
+E.obj('d21', 'rotulo', { t0: w(1, 9), t1: w(2, 14), sale: 0.2, x: 140, y: -300, texto: '21 DÍAS', size: 72, col: CLARO, peso: 800, pop: true, caja: [-150, -40, 300, 80] });
+E.obj('tach1', 'tachon', { t0: w(1, 11), t1: w(2, 14), sale: 0.2, x: 140, y: -300, w: 300, p: [[w(1, 12), 0], [w(1, 14) + 0.2, 1, 'out']], inspeccion: false });
+E.obj('mal1', 'rotulo', { t0: w(1, 13), t1: w(2, 0), sale: 0.2, x: 140, y: -190, texto: 'MAL', size: 48, col: ROJO, peso: 800, pop: true, caja: [-60, -28, 120, 56] });
+E.sfx(w(1, 9), 'fill'); E.golpe(w(1, 14), 0.05);
+E.obj('lon2', 'rotulo', { t0: w(2, 2), t1: w(3, 0), sale: 0.2, x: 140, y: -420, texto: 'UNIVERSIDAD DE LONDRES', size: 30, col: AM, peso: 800, pop: true, caja: [-250, -18, 500, 36] });
+E.sfx(w(2, 2), 'fill');
+E.obj('cur2', 'curva', { t0: w(2, 5), t1: w(4, 0), sale: 0.2, x: 140, y: -150, marca: true, pop: true, p: [[w(2, 5), 0], [w(2, 17) + 0.3, 1, 'inout']], caja: [-185, -105, 370, 210] });
+E.obj('n66', 'contador', { t0: w(2, 14), t1: w(4, 0), sale: 0.2, x: 140, y: -320, size: 64, suf: ' DÍAS', miles: false, pop: true, v: [[w(2, 14), 21], [w(2, 17) + 0.4, 66, 'out']], caja: [-140, -36, 280, 72] });
+E.obj('ch2', 'chispas', { t0: w(2, 17) + 0.4, t1: w(2, 17) + 1.2, x: 140, y: -320, r0: 160, r1: 240, inspeccion: false });
+E.sfx(w(2, 5), 'fill'); E.destello(w(2, 17) + 0.4, 0.1);
+E.obj('r18', 'contador', { t0: w(3, 4), t1: w(4, 0), sale: 0.2, x: 50, y: -390, size: 36, pre: 'DE ', miles: false, col: CLARO, pop: true, v: [[w(3, 4), 0], [w(3, 6), 18, 'out']], caja: [-75, -22, 150, 44] });
+E.obj('r200', 'contador', { t0: w(3, 9), t1: w(4, 0), sale: 0.2, x: 250, y: -390, size: 36, pre: 'A ', suf: '+', miles: false, col: ROJO, pop: true, v: [[w(3, 9), 18], [w(3, 12) + 0.3, 200, 'out']], caja: [-80, -22, 160, 44] });
+E.sfx(w(3, 4), 'fill'); E.sfx(w(3, 9), 'fill');
+// «Tres reglas»
+[0, 1, 2].forEach(i => { const a = w(4, 0) + 0.3 + i * 0.13;
+  E.obj('q' + (i + 1), 'moneda', { t0: a, t1: i === 0 ? fin(0) : N[0].T - 0.05, sale: 0.2, sobrevive: i === 0, x: 30 + i * 120, y: -440, r: 40, n: '!', pop: true, sfx: i === 0,
+    s: i === 0 ? [[0, 1], [wf(4, -1), 1], [wf(4, -1) + 0.3, 1.3, 'back']] : 1, luz: i === 0 ? 1 : [[0, 1], [wf(4, -1), 1], [wf(4, -1) + 0.3, 0.4]], caja: [-40, -40, 80, 80] }); });
+E.obj('dia4', 'rotulo', { t0: w(4, 3), t1: N[0].T - 0.05, sale: 0.2, x: 150, y: -260, texto: 'DÍA 66', size: 60, col: AM, peso: 800, pop: true, caja: [-120, -34, 240, 68] });
+E.destello(wf(4, -1), 0.12);
 
-// 1: Lo(0) midieron(1) en(2) 2009(3) en(4) una(5) universidad(6) de(7) Londres(8) a(9) unos(10) les(11) bastaron(12) 18(13) días(14) y(15) otros(16) necesitaron(17) más(18) de(19) 200(20)
-E.figura('yo1', { t0: w(1, 0) - 0.05, t1: w(2, 0), sale: 0.25, x: [[0, -380], [w(1, 16), -380], [wf(1, -1), -320, 'inout']], talla: 320, cara: true,
-  poses: [[0, 'de_pie'], [w(1, 1), 'senalar'], [w(1, 6), 'pensar'], [w(1, 10), 'de_pie'], [w(1, 16), 'andar'], [wf(1, -1), 'celebrar']],
-  sonrisa: [[0, 0.3], [w(1, 1), 0.7], [w(1, 16), -0.2], [wf(1, -1), 1.4]] });
-E.obj('anio', 'contador', { t0: w(1, 0), t1: w(1, 9), sale: 0.25, x: 150, y: -350, size: 110, miles: false, pop: true,
-  v: [[w(1, 1), 0], [w(1, 3) + 0.45, 2009, 'out']], barrido: [w(1, 3) + 0.5], caja: [-150, -55, 300, 110] });
-E.obj('chAnio', 'chispas', { t0: w(1, 3) + 0.45, t1: w(1, 3) + 1.2, x: 150, y: -350, r0: 140, r1: 240, inspeccion: false });
-E.golpe(w(1, 3) + 0.45, 0.04);
-E.obj('rotUni', 'rotulo', { t0: w(1, 6) - 0.1, t1: w(1, 9), sale: 0.2, x: 150, y: -460, texto: 'UNIVERSIDAD DE LONDRES', size: 26, col: GRIS, pop: true, caja: [-210, -16, 420, 32] });
-E.obj('estudio1', 'papeles', { t0: w(1, 1), t1: w(1, 9), sale: 0.25, x: 150, y: -14, n: 6, k: [[w(1, 1), 0], [w(1, 8), 6, 'lin']], caja: [-95, -110, 190, 125] });
-E.obj('relA', 'relleno', { t0: w(1, 9), t1: w(2, 0) - 0.1, sale: 0.25, x: 110, y: -420, w: 340, h: 40, pop: true, rotulo: '18 DÍAS',
-  f: [[w(1, 12), 0], [w(1, 14) + 0.2, 0.09, 'out']], caja: [-170, -54, 340, 74] });
-E.obj('relB', 'relleno', { t0: w(1, 9) + 0.15, t1: w(2, 0) - 0.1, sale: 0.25, x: 110, y: -290, w: 340, h: 40, pop: true, rotulo: 'MÁS DE 200',
-  f: [[w(1, 16), 0], [wf(1, -1) + 0.3, 1, 'lin']], barrido: [wf(1, -1) + 0.35], caja: [-170, -54, 340, 74] });
-E.sfx(w(1, 12), 'fill'); E.sfx(w(1, 16), 'fill');
-E.figura('unos', { t0: w(1, 9), t1: w(2, 0), sale: 0.25, x: 420, talla: 220, color: 'gris', dir: -1, cara: true,
-  poses: [[0, 'de_pie'], [w(1, 13), 'celebrar'], [w(1, 16), 'de_pie']], sonrisa: [[0, 0.5], [w(1, 13), 1.5]] });
-E.obj('chA', 'chispas', { t0: w(1, 14) + 0.2, t1: w(1, 14) + 0.9, x: 110 - 162 + 324 * 0.09, y: -420, r0: 20, r1: 70, inspeccion: false });
-E.obj('chB', 'chispas', { t0: wf(1, -1) + 0.3, t1: wf(1, -1) + 1.0, x: 270, y: -290, r0: 30, r1: 110, inspeccion: false });
-E.golpe(wf(1, -1) + 0.3, 0.04);
+// ---------- 1 · tan pequeño que no te cueste nada ----------
+// 5: La(0) primera(1) que(2) sea(3) tan(4) pequeño(5) que(6) no(7) te(8) cueste(9) nada(10)
+// 6: Es(0) más(1) fácil(2) mantener(3) diez(4) minutos(5) de(6) paseo(7) que(8) una(9) hora(10) de(11) gimnasio(12)
+E.numero(1, N[0].T, N[0].S, { desde: 'q1', hacia: 'preg1' });
+E.figura('yo1', { t0: N[0].S - 0.1, t1: fin(1), x: YX, talla: TALLA, cara: true,
+  poses: [[0, 'de_pie'], [w(5, 4), 'senalar'], [w(5, 9), 'celebrar'], [w(6, 0), 'pensar'], [w(6, 4), 'senalar'], [w(6, 9), 'manos_cabeza']],
+  sonrisa: [[0, 0.4], [w(5, 9), 1.4], [w(6, 0), 0.4], [w(6, 9), -0.8]] });
+E.obj('preg1', 'rotulo', { t0: N[0].S - 0.1, t1: fin(1), x: 140, y: -460, texto: 'QUE SEA PEQUEÑO', size: 40, col: AM, peso: 700, pop: true, sobrevive: true, caja: [-225, -24, 450, 48] });
+E.obj('pesa1', 'pesa', { t0: w(5, 4), t1: w(6, 0), sale: 0.2, x: 140, y: -250, pop: true, s: [[w(5, 4), 1], [w(5, 6) + 0.3, 0.45, 'back']], caja: [-90, -60, 180, 120] });
+E.obj('cero1', 'rotulo', { t0: w(5, 9), t1: w(6, 0), sale: 0.2, x: 140, y: -360, texto: 'ESFUERZO: CASI CERO', size: 30, col: CLARO, peso: 700, pop: true, caja: [-210, -18, 420, 36] });
+E.sfx(w(5, 4), 'fill'); E.sfx(w(5, 9), 'fill');
+E.obj('pas1', 'contador', { t0: w(6, 3), t1: fin(1), sale: 0.2, x: 140, y: -380, size: 34, pre: 'PASEO: ', suf: ' MIN', miles: false, pop: true, v: [[w(6, 3), 0], [w(6, 5) + 0.2, 10, 'out']], caja: [-140, -21, 280, 42] });
+E.obj('bPas1', 'barra', { t0: w(6, 3), t1: fin(1), sale: 0.2, x: 140, y: -320, w: 340, h: 36, pop: true, f: [[w(6, 3), 0], [w(6, 5) + 0.2, 0.17, 'out']], caja: [-170, -18, 340, 36] });
+E.obj('gim1', 'contador', { t0: w(6, 9), t1: fin(1), sale: 0.2, x: 140, y: -230, size: 34, pre: 'GIMNASIO: ', suf: ' MIN', miles: false, col: ROJO, pop: true, v: [[w(6, 9), 0], [w(6, 12) + 0.3, 60, 'out']], caja: [-175, -21, 350, 42] });
+E.obj('bGim1', 'barra', { t0: w(6, 9), t1: fin(1), sale: 0.2, x: 140, y: -170, w: 340, h: 36, pop: true, f: [[w(6, 9), 0], [w(6, 12) + 0.3, 1, 'out']], caja: [-170, -18, 340, 36] });
+E.sfx(w(6, 3), 'fill'); E.sfx(w(6, 9), 'fill'); E.golpe(w(6, 12) + 0.3, 0.05);
 
-// 2: Tres(0) reglas(1) para(2) aguantar(3) hasta(4) que(5) salga(6) solo(7)
-E.figura('yo2', { t0: w(2, 0) - 0.05, t1: fin(0), x: -360, talla: 320, cara: true,
-  poses: [[0, 'de_pie'], [w(2, 0), 'senalar'], [w(2, 3), 'coger'], [w(2, 6), 'celebrar']],
-  sonrisa: [[0, 0.5], [w(2, 3), 0], [w(2, 6), 1.5]] });
-[0, 1, 2].forEach(i => { const a = w(2, 0) + i * 0.13;
-  E.obj('m' + (i + 1), 'moneda', { t0: a, t1: i === 0 ? fin(0) : N[0].T - 0.05, sale: 0.2, sobrevive: i === 0, x: 30 + i * 100, y: -450, r: 32, n: '', pop: true, sfx: i === 0,
-    s: i === 0 ? [[0, 1], [wf(2, -1), 1], [wf(2, -1) + 0.3, 1.3, 'back']] : 1, luz: i === 0 ? 1 : [[0, 1], [wf(2, -1), 1], [wf(2, -1) + 0.3, 0.4]], caja: [-32, -32, 64, 64] }); });
-E.obj('aguanta', 'relleno', { t0: w(2, 1), t1: N[0].T, sale: 0.2, x: 110, y: -280, w: 360, h: 44, pop: true, rotulo: 'AGUANTAR',
-  f: [[w(2, 3), 0], [w(2, 7) + 0.2, 1, 'inout']], caja: [-180, -56, 360, 78] });
-E.sfx(w(2, 3), 'fill');
-E.obj('chAg', 'chispas', { t0: w(2, 7) + 0.2, t1: w(2, 7) + 0.9, x: 280, y: -280, r0: 30, r1: 110, inspeccion: false });
-E.destello(wf(2, -1), 0.12);
+// ---------- 2 · únelo a algo que ya haces ----------
+// 7: La(0) segunda(1) únelo(2) a(3) algo(4) que(5) ya(6) haces(7)
+// 8: Después(0) del(1) café(2) o(3) al(4) lavarte(5) los(6) dientes(7) Así(8) no(9) dependes(10) de(11) acordarte(12)
+E.numero(2, N[1].T, N[1].S, { desde: 'preg1', hacia: 'preg2' });
+E.figura('yo2', { t0: N[1].S - 0.1, t1: fin(2), x: YX, talla: TALLA, cara: true,
+  poses: [[0, 'de_pie'], [w(7, 2), 'ofrecer'], [w(8, 0), 'coger'], [w(8, 4), 'senalar'], [w(8, 8), 'celebrar']],
+  sonrisa: [[0, 0.6], [w(7, 2), 1], [w(8, 8), 1.4]] });
+E.obj('preg2', 'rotulo', { t0: N[1].S - 0.1, t1: fin(2), x: 140, y: -460, texto: 'ÚNELO A ALGO', size: 42, col: AM, peso: 700, pop: true, sobrevive: true, caja: [-180, -25, 360, 50] });
+E.obj('cad2', 'cadena', { t0: w(7, 2), t1: w(8, 0), sale: 0.2, x: 140, y: -300, total: 2, gap: 210, pop: true, n: [[w(7, 2), 0], [w(7, 7) + 0.3, 2, 'lin']], inspeccion: false });
+E.obj('ya2', 'rotulo', { t0: w(7, 4), t1: w(8, 0), sale: 0.2, x: 35, y: -230, texto: 'YA LO HACES', size: 22, col: CLARO, peso: 700, pop: true, caja: [-100, -13, 200, 26] });
+E.obj('nu2', 'rotulo', { t0: w(7, 6), t1: w(8, 0), sale: 0.2, x: 245, y: -230, texto: 'NUEVO', size: 22, col: AM, peso: 800, pop: true, caja: [-55, -13, 110, 26] });
+E.sfx(w(7, 2), 'fill'); E.sfx(w(7, 6), 'fill');
+E.obj('caf2', 'cafe', { t0: w(8, 1), t1: fin(2), sale: 0.2, x: 40, y: -290, pop: true, caja: [-62, -84, 124, 128] });
+E.obj('cep2', 'cepillo', { t0: w(8, 5), t1: fin(2), sale: 0.2, x: 250, y: -290, pop: true, caja: [-75, -55, 150, 110] });
+E.obj('fl2', 'flecha', { t0: w(8, 8), t1: fin(2), sale: 0.2, de: [140, -200], hasta: [140, -130], w: 6, p: [[w(8, 8), 0], [w(8, 9) + 0.2, 1, 'out']], inspeccion: false });
+E.obj('auto2', 'rotulo', { t0: w(8, 9), t1: fin(2), sale: 0.2, x: 140, y: -90, texto: 'SIN ACORDARTE', size: 34, col: AM, peso: 800, pop: true, caja: [-170, -20, 340, 40] });
+E.sfx(w(8, 1), 'fill'); E.sfx(w(8, 5), 'fill'); E.sfx(w(8, 9), 'fill'); E.destello(w(8, 12), 0.08);
 
-// ---------- 1 · que sea pequeño ----------
-// 3: La(0) primera(1) que(2) sea(3) pequeño(4)
-// 4: Diez(0) minutos(1) al(2) día(3) se(4) aguantan(5) mejor(6) que(7) una(8) hora(9)
-E.numero(1, N[0].T, N[0].S, { desde: 'm1', hacia: 'blq' });
-E.figura('yoP1', { t0: N[0].S - 0.1, t1: fin(1), x: -355, cara: true,
-  poses: [[0, 'de_pie'], [w(3, 2), 'encoger'], [w(3, 4), 'coger'], [w(4, 0), 'senalar'], [w(4, 4), 'celebrar'], [w(4, 8), 'apartarse'], [wf(4, -1) + 0.3, 'de_pie']],
-  sonrisa: [[0, 0.2], [w(3, 2), -0.4], [w(3, 4) + 0.4, 1.2], [w(4, 4), 1.5], [w(4, 8), -0.3]] });
-// el bloque enorme se encoge y se vuelve amarillo («que sea pequeño»)
-E.obj('blq', 'bloques', { t0: N[0].S - 0.1, t1: fin(1), x: 120, n: 1, w: 300, h: 200, r: 90, refl: true,
-  y: [[0, -100], [w(3, 4), -100], [w(3, 4) + 0.4, -35, 'back']], s: [[0, 1], [w(3, 4), 1], [w(3, 4) + 0.4, 0.35, 'back']],
-  hechos: [[0, 0], [w(3, 4) + 0.3, 0], [w(3, 4) + 0.7, 1, 'out']], caja: [-150, -100, 300, 200] });
-E.obj('pulsoB', 'pulso', { t0: w(3, 4) + 0.4, t1: w(3, 4) + 1.0, x: 120, y: -35, r0: 30, r1: 120, inspeccion: false });
-E.sfx(w(3, 4) + 0.4, 'pop');
-// diez minutos: el temporizador se rellena cada día de la semana
-E.obj('tmp', 'temporizador', { t0: w(4, 0) - 0.1, t1: fin(1), x: 120, y: -320, r: 85, texto: '10', sub: 'MIN', pop: true, sobrevive: true,
-  p: [[w(4, 1), 0], [w(4, 5), 1, 'lin']], caja: [-104, -104, 208, 208] });
-E.sfx(w(4, 1), 'fill');
-E.obj('sem', 'dias', { t0: w(4, 1), t1: fin(1), x: 120, y: -470, letras: ['L', 'M', 'X', 'J', 'V'], gap: 84, pop: true,
-  luz: [[w(4, 2), -1], [w(4, 5) + 0.2, 4, 'lin']], caja: [-200, -32, 400, 64] });
-E.obj('chT', 'chispas', { t0: w(4, 6) + 0.3, t1: w(4, 6) + 1.0, x: 120, y: -320, r0: 110, r1: 200, inspeccion: false });
-E.golpe(w(4, 6) + 0.3, 0.04);
-// «mejor que una hora»: el bloque gris de una hora, pesado, a un lado
-E.obj('hora', 'bloques', { t0: w(4, 8) - 0.1, t1: fin(1), x: 380, y: -110, n: 1, w: 120, h: 220, pop: true, refl: true, caja: [-60, -110, 120, 220] });
-E.obj('rotHora', 'rotulo', { t0: w(4, 8), t1: fin(1), x: 380, y: -265, texto: 'UNA HORA', size: 26, col: GRIS, pop: true, caja: [-80, -16, 160, 32] });
-E.temblor(w(4, 9), 8, 0.3);
-
-// ---------- 2 · siempre a la misma hora ----------
-// 5: La(0) segunda(1) siempre(2) a(3) la(4) misma(5) hora(6)
-// 6: Después(0) del(1) café(2) o(3) al(4) llegar(5) a(6) casa(7) Así(8) no(9) tienes(10) que(11) acordarte(12)
-E.numero(2, N[1].T, N[1].S, { desde: 'tmp', hacia: 'reloj' });
-E.figura('yoP2', { t0: N[1].S - 0.1, t1: fin(2), x: [[0, -360], [w(6, 4), -360], [w(6, 7), -300, 'inout']], cara: true,
-  poses: [[0, 'de_pie'], [w(5, 2), 'senalar'], [w(6, 0), 'coger'], [w(6, 3), 'de_pie'], [w(6, 4), 'andar'], [w(6, 7), 'de_pie'], [w(6, 9), 'pensar'], [w(6, 12), 'celebrar']],
-  sonrisa: [[0, 0.3], [w(5, 2), 0.9], [w(6, 0), 1.2], [w(6, 9), 0], [w(6, 12), 1.5]] });
-E.obj('reloj', 'relojAm', { t0: N[1].S - 0.1, t1: fin(2), x: 80, y: -330, r: 100, texto: ' ', pop: true,
-  p: [[w(5, 2), 0], [w(5, 6) + 0.2, 0.75, 'out']], luz: [[0, 1], [w(6, 0), 1], [w(6, 0) + 0.3, 0.6]], caja: [-100, -100, 200, 200] });
-E.obj('sem7', 'bloques', { t0: w(5, 2) - 0.1, t1: fin(2), x: 80, y: -160, n: 7, w: 380, h: 40, parte: 1, pop: true, sobrevive: true, r: 70,
-  hechos: [[w(5, 2), 0], [w(5, 6) + 0.2, 3, 'lin'], [w(6, 8), 3], [wf(6, -1), 7, 'lin']], barrido: [wf(6, -1) + 0.1], caja: [-190, -30, 380, 60] });
-E.sfx(w(5, 2), 'fill'); E.sfx(w(6, 8), 'fill');
-E.obj('rotMom', 'rotulo', { t0: w(6, 0) - 0.1, t1: w(6, 8) + 0.2, sale: 0.2, x: 80, y: -470, texto: [[0, 'DESPUÉS DEL CAFÉ'], [w(6, 3), 'AL LLEGAR A CASA']], size: 28, col: AM, pop: true, caja: [-180, -16, 360, 32] });
-E.obj('puerta', 'puerta', { t0: w(6, 3) - 0.1, t1: fin(2), x: 390, w: 140, h: 250, pop: true, refl: true, p: [[w(6, 5), 0], [w(6, 7) + 0.3, 0.6, 'out']], caja: [-70, -250, 140, 250] });
-E.obj('maraña2', 'maraña', { t0: w(6, 9), t1: wf(6, -1) + 0.2, sale: 0.2, x: -170, y: -430, r: 40, p: [[w(6, 9), 0], [w(6, 10) + 0.2, 1, 'out'], [w(6, 12), 1], [wf(6, -1), 0, 'in']],
-  rot: [[w(6, 9), 0], [wf(6, -1), 0.8, 'lin']], caja: [-55, -32, 110, 64] });
-E.obj('ch2', 'chispas', { t0: wf(6, -1), t1: wf(6, -1) + 0.8, x: 80, y: -160, r0: 120, r1: 220, inspeccion: false });
-E.golpe(wf(6, -1), 0.04);
-
-// ---------- 3 · si fallas un día, retómalo al día siguiente ----------
-// 7: La(0) tercera(1) si(2) fallas(3) un(4) día(5) retómalo(6) al(7) día(8) siguiente(9)
-// 8: En(0) el(1) estudio(2) saltarse(3) un(4) día(5) no(6) cambió(7) el(8) resultado(9)
-E.numero(3, N[2].T, N[2].S, { desde: 'sem7', hacia: 'pz0' });
-E.figura('yoP3', { t0: N[2].S - 0.1, t1: TC, x: -360, cara: true,
-  poses: [[0, 'de_pie'], [w(7, 3), 'triste'], [w(7, 6), 'levantar'], [w(7, 8), 'senalar'], [w(8, 0), 'pensar'], [w(8, 6), 'senalar'], [wf(8, -1) + 0.2, 'celebrar']],
-  sonrisa: [[0, 0.3], [w(7, 3), -1.3], [w(7, 6), 1], [w(8, 0), 0.4], [wf(8, -1) + 0.2, 1.5]] });
-const ON = [N[2].S + 0.15, N[2].S + 0.4, -1, w(7, 6), w(7, 8), w(7, 9), wf(7, -1) + 0.1];
-ON.forEach((a, i) => { const x = 110 + (i - 3) * 72;
-  E.obj('pz' + i, 'pieza', { t0: N[2].S - 0.1 + i * 0.06, t1: a < 0 ? w(7, 3) + 0.05 : TC, sale: 0.15, x, y: -440, r: 26, pop: true,
-    on: a < 0 ? 0 : [[a, 0], [a + 0.2, 1, 'out']], caja: [-26, -26, 52, 52] });
-  if (a > 0) E.sfx(a, 'pop'); });
-E.obj('fallo', 'rotulo', { t0: w(7, 3) + 0.1, t1: TC, x: 110 - 72, y: -440, texto: 'X', size: 40, col: ROJO, peso: 800, pop: true, caja: [-18, -22, 36, 44] });
-E.temblor(w(7, 3) + 0.1, 10, 0.35);
-E.obj('pulsoR', 'pulso', { t0: w(7, 6), t1: w(7, 6) + 0.6, x: 110, y: -440, r0: 30, r1: 110, inspeccion: false });
-E.obj('rotEst', 'rotulo', { t0: w(8, 0) - 0.1, t1: TC, x: 110, y: -330, texto: 'EN EL ESTUDIO', size: 28, col: GRIS, pop: true, caja: [-130, -16, 260, 32] });
-E.obj('pulsoF', 'pulso', { t0: w(8, 3), t1: w(8, 3) + 0.6, x: 38, y: -440, r0: 26, r1: 90, inspeccion: false });
-E.obj('res', 'relleno', { t0: w(8, 2), t1: TC, x: 110, y: -200, w: 380, h: 44, pop: true, rotulo: 'EL RESULTADO',
-  f: [[w(8, 5), 0], [wf(8, -1) + 0.2, 1, 'out']], barrido: [wf(8, -1) + 0.25], caja: [-190, -56, 380, 78] });
-E.sfx(w(8, 5), 'fill');
-E.obj('chR', 'chispas', { t0: wf(8, -1) + 0.2, t1: wf(8, -1) + 1.0, x: 290, y: -200, r0: 40, r1: 120, inspeccion: false });
-E.golpe(wf(8, -1) + 0.2, 0.04);
+// ---------- 3 · si fallas un día, no pasa nada ----------
+// 9: La(0) tercera(1) si(2) fallas(3) un(4) día(5) no(6) pasa(7) nada(8)
+// 10: En(0) el(1) estudio(2) saltarse(3) un(4) día(5) apenas(6) cambió(7) el(8) resultado(9) Lo(10) que(11) estropea(12) el(13) hábito(14) es(15) dejarlo(16) por(17) un(18) día(19) malo(20)
+E.numero(3, N[2].T, N[2].S, { desde: 'preg2', hacia: 'preg3' });
+E.figura('yo3', { t0: N[2].S - 0.1, t1: TC, sale: 0.2, x: YX, talla: TALLA, cara: true,
+  poses: [[0, 'de_pie'], [w(9, 2), 'encoger'], [w(9, 6), 'celebrar'], [w(10, 0), 'senalar'], [w(10, 10), 'pensar'], [w(10, 16), 'manos_cabeza']],
+  sonrisa: [[0, 0.4], [w(9, 2), -0.4], [w(9, 6), 1.2], [w(10, 10), 0], [w(10, 16), -1.2]] });
+E.obj('preg3', 'rotulo', { t0: N[2].S - 0.1, t1: TC, x: 140, y: -460, texto: 'UN FALLO NO CUENTA', size: 38, col: AM, peso: 700, pop: true, sobrevive: true, caja: [-250, -23, 500, 46] });
+E.obj('cad3', 'cadena', { t0: w(9, 2), t1: w(10, 10), sale: 0.2, x: 140, y: -340, total: 7, hueco: 3, pop: true, n: [[w(9, 2), 0], [w(9, 8) + 0.3, 7, 'lin']], inspeccion: false });
+E.obj('ok3', 'rotulo', { t0: w(10, 6), t1: w(10, 10), sale: 0.2, x: 140, y: -250, texto: 'CASI IGUAL', size: 40, col: AM, peso: 800, pop: true, caja: [-140, -24, 280, 48] });
+E.sfx(w(9, 2), 'fill'); E.sfx(w(9, 6), 'fill'); E.sfx(w(10, 6), 'fill');
+E.obj('cad3b', 'cadena', { t0: w(10, 10), t1: TC, sale: 0.2, x: 140, y: -340, total: 7, pop: true, n: [[w(10, 10), 3], [w(10, 16), 3], [w(10, 20) + 0.4, 0, 'in']], inspeccion: false });
+E.obj('fin3', 'rotulo', { t0: w(10, 16), t1: TC, sale: 0.2, x: 140, y: -250, texto: 'DEJARLO', size: 44, col: ROJO, peso: 800, pop: true, caja: [-120, -26, 240, 52] });
+E.sfx(w(10, 16), 'fill'); E.temblor(w(10, 20), 8, 0.3);
 
 // ---------- cierre: resumen y envío ----------
-// 9: No(0) te(1) faltaba(2) fuerza(3) de(4) voluntad(5) te(6) faltaban(7) semanas(8)
-// 10: Mándaselo(0) a(1) ese(2) amigo(3) que(4) lo(5) deja(6) a(7) las(8) tres(9) semanas(10)
-E.obj('rayosC', 'rayos', { t0: TC, t1: w(10, 0), capa: 'pantalla', x: 540, y: 960, r: 520, z: -2, p: [[TC, 0], [w(9, 5), 1, 'out']], inspeccion: false, sinDim: true });
-E.obj('resumen', 'resumen', { t0: TC, t1: w(10, 0), capa: 'pantalla', x: 540, y: 960, items: ['Pequeño', 'Misma hora', 'Retómalo'], gap: 270,
-  p: [[TC, 0], [TC + 0.8, 3, 'lin']], barrido: [w(9, 7)], caja: [-400, -60, 800, 200] });
-E.obj('confC', 'confeti', { t0: wf(9, -1), t1: wf(9, -1) + 1.9, capa: 'pantalla', x: 540, y: 900, dur: 1.8, n: 50, inspeccion: false });
-E.destello(wf(9, -1), 0.22); E.golpe(wf(9, -1), 0.04);
-E.figura('yoF', { t0: w(10, 0), t1: D + 1, x: -110, cara: true, poses: [[0, 'de_pie'], [w(10, 1), 'senalar']] });
-E.obj('enviar', 'enviar', { t0: w(10, 1), t1: D + 1, x: 120, y: -360, r: 64, pop: true, barrido: [w(10, 10)], vuelo: [[wf(10, -1), 0], [wf(10, -1) + 0.5, 1, 'in']] });
+// 11: No(0) te(1) faltaba(2) fuerza(3) de(4) voluntad(5) en(6) enero(7) Te(8) faltaba(9) más(10) de(11) un(12) mes(13)
+// 12: Mándaselo(0) a(1) ese(2) amigo(3) que(4) cada(5) enero(6) se(7) apunta(8) al(9) gimnasio(10)
+E.obj('rayosC', 'rayos', { t0: TC, t1: w(12, 0), capa: 'pantalla', x: 540, y: 960, r: 520, z: -2, p: [[TC, 0], [w(11, 8), 1, 'out']], inspeccion: false, sinDim: true });
+E.obj('resumen', 'resumen', { t0: TC, t1: w(12, 0), capa: 'pantalla', x: 540, y: 960, items: ['Hazlo pequeño', 'Únelo a algo', 'Un fallo no es nada'], gap: 280,
+  p: [[TC, 0], [TC + 0.8, 3, 'lin']], barrido: [wf(11, -1)], caja: [-410, -60, 820, 200] });
+E.obj('confC', 'confeti', { t0: w(11, 8), t1: w(11, 8) + 1.9, capa: 'pantalla', x: 540, y: 900, dur: 1.8, n: 50, inspeccion: false });
+E.destello(w(11, 8), 0.22); E.golpe(w(11, 8), 0.04);
+E.figura('yoF', { t0: w(12, 0), t1: D + 1, x: -110, cara: true, poses: [[0, 'de_pie'], [w(12, 1), 'senalar']] });
+E.obj('enviar', 'enviar', { t0: w(12, 1), t1: D + 1, x: 120, y: -360, r: 64, pop: true, barrido: [w(12, 10)], vuelo: [[wf(12, -1), 0], [wf(12, -1) + 0.5, 1, 'in']] });

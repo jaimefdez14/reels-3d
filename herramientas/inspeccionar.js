@@ -14,6 +14,14 @@ const { chromium } = require('playwright'); const path = require('path');
         if (cx - wd / 2 < 16 || cx + wd / 2 > 1064) out.push(`${it.id}: la etiqueta «${L[i]}» se sale de la pantalla`);
         if (i && (ws[i - 1] + wd) / 2 > g - 16) out.push(`${it.id}: «${L[i - 1]}» y «${L[i]}» se pisan (${Math.round((ws[i - 1] + wd) / 2)} px para un hueco de ${g})`); }); });
     return out; })).forEach(m => issues.push(m));
+  // rótulos: la caja declarada tiene que cubrir el texto de verdad; si no, el cruce de rectángulos no ve cuándo dos textos se tocan
+  // (L64, 23-12: «YA LO HACES» y «NUEVO» se juntaban con las dos cajas en verde)
+  (await p.evaluate(() => { const c = document.createElement('canvas').getContext('2d'); const out = [];
+    ITEMS.filter(it => it.tipo === 'rotulo' && typeof it.texto === 'string' && it.caja).forEach(it => {
+      c.font = `${it.peso || 600} ${it.size || 26}px ${typeof FONT !== 'undefined' ? FONT : 'Inter'}`; c.letterSpacing = (it.track ?? 4) + 'px';
+      const wd = c.measureText(it.texto).width, cw = it.caja[2] * (it.s && typeof it.s === 'number' ? it.s : 1);
+      if (wd > cw + 6) out.push(`${it.id}: la caja (${Math.round(cw)} px) es más estrecha que su texto «${it.texto}» (${Math.round(wd)} px); ensánchala`); });
+    return out; })).forEach(m => issues.push(m));
   const ov = (a, c, pad = 0) => !(a.x + a.w + pad < c.x || c.x + c.w + pad < a.x || a.y + a.h + pad < c.y || c.y + c.h + pad < a.y);
   for (let t = 0; t < D; t += step) {
     const f = await p.evaluate((t) => window.inspect(t), +t.toFixed(2));

@@ -26,6 +26,12 @@ flojo: ha cambiado la distribución.**
 
 ## 2. Causas, de más a menos probable
 
+> **Actualización 23-12:** Jaime ha comprobado el Estado de la cuenta en la app: «Tu perfil cumple todas nuestras
+> normas», sin contenido suprimido ni límites de recomendaciones (los cinco apartados en verde). **La causa 1 queda
+> descartada como restricción formal.** Lo que queda es que el algoritmo ha dejado de dar la prueba inicial a no
+> seguidores por sus propias señales (calendario, repetición de la plantilla, duración y gancho: causas 2 y 3), y eso
+> sí depende de nosotros. El plan del §4 sigue igual, sin la comprobación de la app.
+
 1. **Instagram ha dejado de recomendar la cuenta (o la ha limitado).** Encaja con todo: alcance de solo seguidores,
    tasa de salto normal y un corte en una fecha concreta. Detonantes posibles, sin poder confirmarlo desde la API:
    - 66 reels en seis semanas, dos al día;
