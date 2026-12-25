@@ -1,5 +1,8 @@
 # Por qué han caído los últimos reels (22-12-2026)
 
+> **Corregido el 25-12 en `docs/ANALISIS-RECETA-2026-12-25.md`:** no es verdad que los reels solo lleguen a los seguidores,
+> ni que los ganchos con cifra pasaran 14 de 14. Donde choquen, vale el del 25-12.
+
 Datos: `docs/metricas/2026-12-22.json` (65 reels con métricas) y las métricas de la cuenta (alcance diario, seguidores
 frente a no seguidores) sacadas el 22-12 con `META_PAGE_TOKEN_3D`. «Pasa» significa 800 visualizaciones o más.
 

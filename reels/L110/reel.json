@@ -1,0 +1,64 @@
+{
+ "id": "L110",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "25 o 30 años de hipoteca",
+ "tema": "Dinero",
+ "idea": "25-12-2026: Secuela de L77 (hipoteca). Cuentas: 200.000 € al 3 % fijo; 25 años: 948,42 €/mes y 84.527 € de intereses; 30 años: 843,21 €/mes y 103.555 €. Diferencia: 105 €/mes y 19.028 €. Guion en texto, sin voz ni escena; pendiente del OK de Jaime.",
+ "situacion": "En el banco te ofrecen alargar el plazo para que la cuota baje.",
+ "lines": [
+  {
+   "show": "Pagar 105 euros menos al mes de hipoteca / *puede costarte 19.000 euros.*",
+   "pause": 0.45,
+   "bocadillo": "Así me queda una cuota más baja."
+  },
+  {
+   "show": "Es la diferencia entre firmar / a treinta años o a veinticinco.",
+   "pause": 0.3
+  },
+  {
+   "show": "En una hipoteca de 200.000 euros al 3 %, / baja la cuota, / *pero la pagas cinco años más.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres cosas que mirar antes de firmar.",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *pide la cuota a varios plazos.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Y que te pongan al lado / *el total que acabarás pagando.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *elige el plazo más corto que puedas pagar.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Eso sí, con margen: / *si la cuota te ahoga, más vale un plazo largo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *si firmas a treinta, amortiza cuando puedas.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Y pide que te quiten años, no cuota: / *así ahorras más intereses.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La hipoteca con la cuota más baja / *suele ser la más cara.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese amigo / *que está mirando pisos.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Pagar 105 euros menos al mes de hipoteca puede costarte 19.000 euros. Es la diferencia entre firmar a 30 años o a 25, con 200.000 euros al 3 % fijo. Tres cosas antes de firmar.\n\n#hipoteca #vivienda #dinero",
+ "revision_castellano": "25-12-2026: un corrector nativo y un lector en frío (8/10); aplicados solo los errores (regla 25)."
+}
