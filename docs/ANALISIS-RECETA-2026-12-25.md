@@ -66,6 +66,8 @@ afecta a mucha gente y se comparte: 10,7 envíos por cada 1.000 visualizaciones.
 | Miércoles 30 | L111, principio de Dilbert | Hermano de L41: ascienden al que no toca |
 | Jueves 31 | L94, pensamiento de grupo (ya escrito) | Paradoja de equipos: gente muy lista que decide muy mal |
 
+L94 todavía tiene que pasar el corrector nativo, el lector en frío y la comprobación de datos.
+
 **No se publican tal cual** L66, L71, L75, L88 y L90: pasan de 53 s y abren con escena. Se reescriben con la receta (la voz
 habría que pagarla otra vez) o se guardan.
 
