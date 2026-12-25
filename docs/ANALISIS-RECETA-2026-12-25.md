@@ -55,6 +55,8 @@ afecta a mucha gente y se comparte: 10,7 envíos por cada 1.000 visualizaciones.
 
 ## 5. Plan
 
+> **Cambio:** L109 se publicó la noche del 25 al 26-12, hacia medianoche, porque Jaime pidió publicar uno ya. Es mala hora: su dato vale menos para la prueba.
+
 **26 y 27-12:** no publicar.
 
 **Del 28 al 31-12, cuatro reels, uno al día a las 08:30:**
