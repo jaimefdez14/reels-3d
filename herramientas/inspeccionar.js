@@ -22,6 +22,8 @@ const { chromium } = require('playwright'); const path = require('path');
       const wd = c.measureText(it.texto).width, cw = it.caja[2] * (it.s && typeof it.s === 'number' ? it.s : 1);
       if (wd > cw + 6) out.push(`${it.id}: la caja (${Math.round(cw)} px) es más estrecha que su texto «${it.texto}» (${Math.round(wd)} px); ensánchala`); });
     return out; })).forEach(m => issues.push(m));
+  // rótulos sobre el cuerpo de un personaje (L109, 25-12: «NADIE LA CRITICA» cruzaba las piernas de dos compañeros con todo en verde)
+  const rotulos = new Set(await p.evaluate(() => ITEMS.filter(it => it.tipo === 'rotulo' || it.tipo === 'contador').map(it => it.id)));
   const ov = (a, c, pad = 0) => !(a.x + a.w + pad < c.x || c.x + c.w + pad < a.x || a.y + a.h + pad < c.y || c.y + c.h + pad < a.y);
   for (let t = 0; t < D; t += step) {
     const f = await p.evaluate((t) => window.inspect(t), +t.toFixed(2));
@@ -32,6 +34,7 @@ const { chromium } = require('playwright'); const path = require('path');
       if (f.caption && ov(r, f.caption)) add('cap' + q.id, `${q.id}: pisa el titular`);
       if (q.ring) continue; // el anillo rodea a propósito al personaje; solo se comprueba que quepa y no pise el titular
       for (const o of f.props) if (o !== q && !o.ring && o.id < q.id && ov(r, o.rect)) add('pp' + q.id + o.id, `${q.id} pisa a ${o.id}`);
+      if (rotulos.has(q.id)) for (const b of (f.bodies || [])) { const k = b.rect || b, c = { x: k.x + k.w * 0.2, y: k.y + 6, w: k.w * 0.6, h: k.h - 12 }; if (ov(r, c)) add('rb' + q.id + b.id, `${q.id}: el texto pisa el cuerpo de ${b.id}`); }
       for (const h of f.heads) if (ov(r, h)) add('hd' + q.id + h.id, `${q.id}: pisa la cabeza de ${h.id}`);
     }
     for (const h of f.heads) if (f.caption && ov(h, f.caption)) add('hc' + h.id, `la cabeza de ${h.id} entra en el titular`);
