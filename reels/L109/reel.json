@@ -3,7 +3,7 @@
  "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
  "titulo": "Bloqueo de producción",
  "tema": "Trabajo",
- "idea": "25-12-2026: Hermano de L52 (Ringelmann): paradoja sobre grupos, concepto con nombre antes de 5 s. Taylor, Berry y Block, Yale, 1958; Diehl y Stroebe, 1987. Guion en texto, sin voz ni escena; pendiente del OK de Jaime.",
+ "idea": "25-12-2026: Hermano de L52 (Ringelmann): paradoja sobre grupos, concepto con nombre antes de 5 s. Taylor, Berry y Block, Yale, 1958; Diehl y Stroebe, 1987. Voz ElevenLabs grabada el 25-12 (OK de Jaime); falta la escena.",
  "situacion": "Reunión de lluvia de ideas en la que hablan dos y los demás callan.",
  "lines": [
   {
@@ -13,50 +13,50 @@
   },
   {
    "show": "Se llama bloqueo de producción: / mientras uno habla, los demás esperan / *y se les va la idea.*",
-   "pause": 0.3
+   "pause": 0.23
   },
   {
    "show": "En 1958 lo comprobaron en Yale: / pensando por separado / *salieron más ideas que en grupo.*",
-   "pause": 0.3
+   "pause": 0.23
   },
   {
    "show": "Tres cambios para tu próxima reunión.",
-   "pause": 0.3
+   "pause": 0.23
   },
   {
    "show": "El primero: // *que cada uno apunte sus ideas por su cuenta.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
+   "pause": 0.23,
+   "pausa_media": 0.4
   },
   {
    "show": "Diez minutos en silencio, / *antes de que hable nadie.*",
-   "pause": 0.3
+   "pause": 0.23
   },
   {
    "show": "El segundo: // *leedlas sin decir de quién es cada una.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
+   "pause": 0.23,
+   "pausa_media": 0.4
   },
   {
    "show": "Si se sabe cuál es la del jefe, / *nadie se atreve a criticarla.*",
-   "pause": 0.3
+   "pause": 0.23
   },
   {
    "show": "El tercero: // *usad la reunión solo para elegir.*",
-   "pause": 0.3,
-   "pausa_media": 0.45
+   "pause": 0.23,
+   "pausa_media": 0.4
   },
   {
    "show": "Buscar ideas, cada uno por su lado. / *Elegir, entre todos.*",
-   "pause": 0.3
+   "pause": 0.23
   },
   {
    "show": "La mejor idea de la reunión / *puede ser la de quien no ha dicho nada.*",
-   "pause": 0.3
+   "pause": 0.23
   },
   {
    "show": "Mándaselo a ese jefe / *que siempre pide ideas delante de todos.*",
-   "pause": 0.3
+   "pause": 0.23
   }
  ],
  "texto_publicacion": "En una reunión salen menos ideas que si cada uno las piensa por su cuenta. Se llama bloqueo de producción: mientras uno habla, los demás esperan y se les va la idea. Tres cambios para tu próxima reunión.\n\n#trabajo #reuniones #equipos",
