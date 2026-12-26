@@ -7,16 +7,20 @@
  "situacion": "Calculas el tiempo con margen y aun así no llegas.",
  "lines": [
   {
-   "show": "Todo tarda más de lo que crees, / *aunque ya cuentes con que tarde más.*",
+   "show": "Todo tarda más de lo que crees, / *incluso cuando ya cuentas con el retraso.*",
    "pause": 0.45,
    "bocadillo": "Esta vez me sobra tiempo."
   },
   {
-   "show": "Se llama ley de Hofstadter. / *La escribió un científico en 1979, en un libro famoso.*",
+   "show": "Se llama ley de Hofstadter, / *por el científico que la formuló en 1979.*",
    "pause": 0.3
   },
   {
-   "show": "Por mucho margen que le des, / *siempre se queda corto.* / *Tres reglas para llegar a tiempo.*",
+   "show": "Unos universitarios calcularon que acabarían / su trabajo de fin de carrera en 34 días. / *De media, tardaron 55.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres reglas para llegar a tiempo.",
    "pause": 0.3
   },
   {
@@ -25,40 +29,42 @@
    "pausa_media": 0.45
   },
   {
-   "show": "No cuánto crees que vas a tardar: / *cuánto tardaste de verdad.*",
+   "show": "No lo que crees que vas a tardar: / *lo que tardaste de verdad.*",
    "pause": 0.3
   },
   {
-   "show": "La segunda: // *divide la tarea.*",
+   "show": "La segunda: // *divide el trabajo en partes.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Lo pequeño se calcula mejor / *que lo grande.*",
+   "show": "Cuando las pones por escrito, / *aparecen las que se te olvidaban.*",
    "pause": 0.3
   },
   {
-   "show": "La tercera: // *promete tarde y entrega pronto.*",
+   "show": "La tercera: // *cuando des una fecha, deja margen.*",
    "pause": 0.3,
    "pausa_media": 0.45
   },
   {
-   "show": "Llegar antes de lo prometido / *se recuerda más que el esfuerzo.*",
+   "show": "Si acabas antes, quedas bien. / *Y si surge algo, aún puedes llegar.*",
    "pause": 0.3
   },
   {
-   "show": "El tiempo no se calcula: / *se mide.*",
+   "show": "No te falta tiempo: / *te sobra optimismo.*",
    "pause": 0.3
   },
   {
-   "show": "Mándaselo a ese compañero / *que siempre dice que está casi.*",
+   "show": "Mándaselo a ese compañero / *que siempre dice que ya casi está.*",
    "pause": 0.3
   }
  ],
- "texto_publicacion": "Todo tarda más de lo que crees, aunque ya cuentes con que tarde más. Se llama ley de Hofstadter. Tres reglas para llegar a tiempo.\n\n#productividad #trabajo #organizacion #proyectos",
+ "texto_publicacion": "Todo tarda más de lo que crees, incluso cuando ya cuentas con el retraso. Se llama ley de Hofstadter. Tres reglas para llegar a tiempo.\n\n#trabajo #productividad #organizacion",
  "puntuacion": {
   "nota_juez": 5,
   "elegido": false,
   "fecha": "04-12-2026"
- }
+ },
+ "datos": "Hofstadter, Gödel, Escher, Bach (1979). Buehler, Griffin y Ross (1994): 33,9 días previstos, 55,5 reales de media.",
+ "revision_26_12": "Reescrito con la receta de docs/ANALISIS-RECETA-2026-12-25.md (molde de L109)."
 }
