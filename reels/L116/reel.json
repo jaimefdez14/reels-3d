@@ -1,0 +1,64 @@
+{
+ "id": "L116",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La otra ley de Parkinson",
+ "tema": "Trabajo",
+ "idea": "L116, 26-12-2026: Jaime «graba los próximos 10 vídeos… los que más índice de posible viralidad tengan». Molde de L52/L41/L55 (docs/ANALISIS-RECETA-2026-12-25.md).",
+ "situacion": "Hay menos trabajo que hace dos años y han nombrado a otro coordinador.",
+ "datos": "C. N. Parkinson, The Economist, 19-11-1955: de 1914 a 1928, grandes buques de guerra de 62 a 20 (−67,74 %), funcionarios del Almirantazgo de 2.000 a 3.569 (+78,45 %).",
+ "lines": [
+  {
+   "show": "En una empresa puede haber cada vez menos trabajo / *y cada vez más jefes.*",
+   "pause": 0.45,
+   "bocadillo": "Hace falta otro coordinador."
+  },
+  {
+   "show": "Es la ley de Parkinson, / *y el ejemplo clásico es la marina británica.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Entre 1914 y 1928 se quedó / con un tercio de sus grandes barcos de guerra. / *Y con un 78 % más de funcionarios.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres preguntas para saber si pasa en tu empresa.",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *¿cuántas personas tienen que aprobar algo pequeño?*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si hacen falta cinco, / *sobran cuatro.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *¿quién lee el informe que haces cada semana?*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Una semana, no lo mandes. / *Si nadie lo pide, es que nadie lo leía.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *¿qué pasaría si no se hiciera la reunión de los lunes?*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si la respuesta es que nada, / *esa reunión sobra.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Que todos estén ocupados / *no significa que haya mucho trabajo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que tiene tres jefes para un solo trabajo.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "En una empresa puede haber cada vez menos trabajo y cada vez más jefes. Es la ley de Parkinson, y el ejemplo clásico es la marina británica. Tres preguntas para saber si pasa en tu empresa.\n\n#trabajo #empresa #reuniones"
+}

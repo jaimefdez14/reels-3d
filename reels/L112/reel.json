@@ -1,0 +1,64 @@
+{
+ "id": "L112",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El castigo al rendimiento",
+ "tema": "Trabajo",
+ "idea": "L112, 26-12-2026: Jaime «graba los próximos 10 vídeos… los que más índice de posible viralidad tengan». Molde de L52/L41/L55 (docs/ANALISIS-RECETA-2026-12-25.md).",
+ "situacion": "Haces bien lo tuyo y te cae también lo de los demás.",
+ "datos": "Koval, vanDellen, Fitzsimons y Ranby (2015), J. Pers. Soc. Psychol. 108(5): a quien parece tener más autocontrol se le asigna más trabajo (estudio 3). «Castigo al rendimiento» es el nombre popular (performance punishment), no el del estudio.",
+ "lines": [
+  {
+   "show": "Cuanto mejor trabajas, / *más trabajo te dan.*",
+   "pause": 0.45,
+   "bocadillo": "Tú lo haces en un momento."
+  },
+  {
+   "show": "Lo llaman el castigo por rendir bien: / quien cumple / *acaba cargando con lo de los demás.*",
+   "pause": 0.3
+  },
+  {
+   "show": "En 2015 lo estudiaron en la Universidad de Duke: / a quien veían más responsable / *le daban más trabajo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres reglas para que no te carguen con todo.",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *no digas que sí en el momento.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Contesta que miras cómo vas de trabajo / *y que mañana le dices algo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *pregúntale a tu jefe qué dejas para después.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si entra algo nuevo, / *otra cosa tiene que esperar.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *apunta lo que haces de más.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Esa lista te servirá / *el día que pidas una subida.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Trabajar bien / *no debería salirte caro.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese compañero / *al que siempre le cae todo.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Cuanto mejor trabajas, más trabajo te dan. Lo llaman el castigo por rendir bien: quien cumple acaba cargando con lo de los demás. Tres reglas para que no te carguen con todo.\n\n#trabajo #jefes #empresa"
+}

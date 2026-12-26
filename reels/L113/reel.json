@@ -1,0 +1,64 @@
+{
+ "id": "L113",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El efecto mar Muerto",
+ "tema": "Trabajo",
+ "idea": "L113, 26-12-2026: Jaime «graba los próximos 10 vídeos… los que más índice de posible viralidad tengan». Molde de L52/L41/L55 (docs/ANALISIS-RECETA-2026-12-25.md).",
+ "situacion": "En tu empresa se han ido tres buenos en un año y nadie pregunta por qué.",
+ "datos": "Bruce F. Webster, «The Wetware Crisis: the Dead Sea effect» (abril de 2008). Es una observación, no un estudio.",
+ "lines": [
+  {
+   "show": "Cuando una empresa va mal, / *los primeros en irse son los mejores.*",
+   "pause": 0.45,
+   "bocadillo": "Me ha salido otra cosa."
+  },
+  {
+   "show": "Se llama efecto mar Muerto: / los buenos se evaporan, como el agua, / *y queda la sal.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Lo explicó un informático en 2008: / los que más valen / *son los que antes encuentran otro trabajo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Tres señales de que esto ya pasa en tu empresa.",
+   "pause": 0.3
+  },
+  {
+   "show": "La primera: // *se va alguien bueno y nadie pregunta por qué.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Se busca a otro / *y se sigue como si nada.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La segunda: // *su trabajo se reparte entre los que quedan.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Y los que quedan / *también empiezan a mirar ofertas.*",
+   "pause": 0.3
+  },
+  {
+   "show": "La tercera: // *solo le suben el sueldo a quien amenaza con irse.*",
+   "pause": 0.3,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "El que cumple y no protesta / *sigue cobrando lo mismo.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Y si ya no se va nadie, / *puede que los buenos ya se hayan ido.*",
+   "pause": 0.3
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que ya está mirando ofertas.*",
+   "pause": 0.3
+  }
+ ],
+ "texto_publicacion": "Cuando una empresa va mal, los primeros en irse son los mejores. Se llama efecto mar Muerto: los buenos se evaporan, como el agua, y queda la sal. Tres señales de que esto ya pasa en tu empresa.\n\n#trabajo #empresa #talento"
+}
