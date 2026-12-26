@@ -14,50 +14,50 @@
   },
   {
    "show": "Se llama ley de Cunningham: / cuesta menos corregir / *que empezar de cero.*",
-   "pause": 0.3
+   "pause": 0.2
   },
   {
    "show": "La contó en 2010 un antiguo directivo de Intel. / Se pensó para internet, / *pero en el trabajo pasa lo mismo.*",
-   "pause": 0.3
+   "pause": 0.2
   },
   {
    "show": "Tres formas de aprovecharlo.",
-   "pause": 0.3
+   "pause": 0.2
   },
   {
    "show": "La primera: // *manda un borrador, no una pregunta.*",
-   "pause": 0.3,
+   "pause": 0.2,
    "pausa_media": 0.45
   },
   {
    "show": "Una hoja en blanco no la rellena nadie. / *Un borrador lo corrige cualquiera.*",
-   "pause": 0.3
+   "pause": 0.2
   },
   {
    "show": "La segunda: // *propón tú la fecha.*",
-   "pause": 0.3,
+   "pause": 0.2,
    "pausa_media": 0.45
   },
   {
    "show": "Escribe que la reunión es el martes a las diez. / *El que no pueda te lo dirá enseguida.*",
-   "pause": 0.3
+   "pause": 0.2
   },
   {
    "show": "La tercera: // *di qué harás si nadie contesta.*",
-   "pause": 0.3,
+   "pause": 0.2,
    "pausa_media": 0.45
   },
   {
    "show": "Por ejemplo, que el jueves / envías el borrador tal como está. / *Verás qué rápido te responden.*",
-   "pause": 0.3
+   "pause": 0.2
   },
   {
    "show": "Si quieres que te ayuden, / *enséñales algo que puedan corregir.*",
-   "pause": 0.3
+   "pause": 0.2
   },
   {
    "show": "Mándaselo a ese compañero / *al que nunca le contestan los correos.*",
-   "pause": 0.3
+   "pause": 0.2
   }
  ],
  "texto_publicacion": "Si preguntas algo, no contesta nadie. Si das un dato mal, te corrigen todos. Se llama ley de Cunningham: cuesta menos corregir que empezar de cero. Tres formas de aprovecharlo.\n\n#trabajo #comunicacion #productividad"
