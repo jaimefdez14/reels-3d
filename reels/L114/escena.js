@@ -63,6 +63,8 @@ E.tipo('esfera', (c, o, t) => { const p = cl(E.kf(o.p, t, 0)), r = o.r || 84; c.
 E.tipo('ojo', (c, o, t) => { const b = Math.sin(t * 1.7 + (o.fase || 0)) > 0.96 ? 0.1 : 1; c.save(); c.scale(1, b); c.fillStyle = PAPEL; c.beginPath(); c.moveTo(-44, 0); c.quadraticCurveTo(0, -46, 44, 0); c.quadraticCurveTo(0, 46, -44, 0); c.fill(); c.fillStyle = AM; c.beginPath(); c.arc(o.mira || 0, 0, 17, 0, 7); c.fill(); c.fillStyle = TINTA; c.beginPath(); c.arc(o.mira || 0, 0, 8, 0, 7); c.fill(); c.restore(); });
 E.tipo('mancha', (c, o, t) => { const k = cl((t - o.t0) / 0.2); c.fillStyle = '#f3f5f3'; c.beginPath(); c.ellipse(0, 0, 20 * k, 11 * k, 0, 0, 7); c.fill(); c.beginPath(); c.arc(11 * k, 12 * k, 6 * k, 0, 7); c.fill(); c.beginPath(); c.arc(-9 * k, 17 * k, 5 * k, 0, 7); c.fill(); });
 
+E.tipo('monton', (c, o, t) => { const k = E.kf(o.k, t, 1); for (let i = 0; i < o.n; i++) { const v = cl(k - i); if (v <= 0) continue; c.save(); c.globalAlpha *= v; c.translate(Math.sin(i * 2.1) * 12, -i * 16 - (1 - v) * 60); c.rotate(Math.sin(i * 1.7) * 0.06); c.fillStyle = i === o.n - 1 ? AM : (i % 2 ? '#c9cfcc' : PAPEL); lineaObj(c, 2, '#6d7672'); c.beginPath(); c.roundRect(-76, -12, 152, 15, 4); c.fill(); c.stroke(); c.restore(); } });
+
 // ---------- bloques que se repiten ----------
 const YO = (id, k, poses, sonrisa) => k < 0 ? E.figura(id, { t0: 0, t1: N[0].T, sale: 0.25, x: YX, talla: TALLA, cara: true, poses, sonrisa }) : E.figura(id, { t0: N[k].S - 0.1, t1: fin(k), sale: 0.2, x: YX, talla: TALLA, cara: true, poses, sonrisa });
 const NOMBRE = (texto, t) => { const z = Math.min(40, Math.floor(610 / (texto.length * 0.82))); R('nom1', texto, t, w(2, 0), 140, -480, z); CH('chN', t + 0.25, 140, -480, 200, 290); E.golpe(t + 0.25, 0.05); E.destello(t + 0.25, 0.1); };
@@ -83,7 +85,7 @@ G('je0', w(0, 2), w(1, 0), 390, 330, [[0, 'senalar']], { dir: -1, color: 'claro'
 NOMBRE('EL JEFE GAVIOTA', w(1, 2));
 E.obj('ga1', 'gaviota', { t0: w(1, 3), t1: wf(1, -1) + 0.1, sale: 0.3, x: [[w(1, 3), 400], [w(1, 6), 230, 'out'], [w(1, 10), 150, 'inout'], [w(1, 13), 40, 'inout'], [wf(1, -1), 360, 'in']], y: [[w(1, 3), -350], [w(1, 6), -318, 'out'], [w(1, 13), -318], [wf(1, -1), -350, 'in']], caja: [-108, -80, 200, 122] });
 [-40, 130, 300].forEach((x, i) => { G('g1' + i, w(1, 4) + i * 0.08, w(2, 0), x, 220, [[0, 'de_pie'], [w(1, 7), 'manos_cabeza'], [w(1, 11), 'apartarse'], [w(1, 14), 'triste']], { sonrisa: [[0, 0.4], [w(1, 7), -1.2]] }); E.obj('ma' + i, 'mancha', { t0: w(1, 11) + i * 0.15, t1: w(2, 0), sale: 0.2, x: x + 4, y: -206, z: 6, inspeccion: false }); E.sfx(w(1, 11) + i * 0.15, 'pop'); });
-R('bl1', '¡BLA, BLA!', w(1, 7), w(1, 10), 390, -425, 26, CLARO); E.temblor(w(1, 8), 9, 0.5); pop(w(1, 3), w(1, 7), w(1, 14));
+R('bl1', '¡BLA, BLA!', w(1, 7), w(1, 10), -115, -330, 32, CLARO); E.temblor(w(1, 8), 9, 0.5); pop(w(1, 3), w(1, 7), w(1, 14));
 ANIO('UN LIBRO DE ', 1985, w(2, 6));
 O('li2', 'libro', w(2, 3), w(3, 0), 140, -130, 210, 250, { lineas: ['CÓMO', 'DIRIGIR', 'EQUIPOS'], tam: 30, y0: -20 }); O('ga2', 'gaviota', w(2, 9), w(3, 0), 130, -297, 200, 90, { quieta: true, e: 0.95, caja: [-105, -60, 200, 98], toca: ['li2'] }); pop(w(2, 3), w(2, 9)); CH('ch2', w(2, 13), 140, -200, 150, 230);
 MONEDAS('SI TE HA TOCADO UNO');

@@ -63,6 +63,8 @@ E.tipo('esfera', (c, o, t) => { const p = cl(E.kf(o.p, t, 0)), r = o.r || 84; c.
 E.tipo('ojo', (c, o, t) => { const b = Math.sin(t * 1.7 + (o.fase || 0)) > 0.96 ? 0.1 : 1; c.save(); c.scale(1, b); c.fillStyle = PAPEL; c.beginPath(); c.moveTo(-44, 0); c.quadraticCurveTo(0, -46, 44, 0); c.quadraticCurveTo(0, 46, -44, 0); c.fill(); c.fillStyle = AM; c.beginPath(); c.arc(o.mira || 0, 0, 17, 0, 7); c.fill(); c.fillStyle = TINTA; c.beginPath(); c.arc(o.mira || 0, 0, 8, 0, 7); c.fill(); c.restore(); });
 E.tipo('mancha', (c, o, t) => { const k = cl((t - o.t0) / 0.2); c.fillStyle = '#f3f5f3'; c.beginPath(); c.ellipse(0, 0, 20 * k, 11 * k, 0, 0, 7); c.fill(); c.beginPath(); c.arc(11 * k, 12 * k, 6 * k, 0, 7); c.fill(); c.beginPath(); c.arc(-9 * k, 17 * k, 5 * k, 0, 7); c.fill(); });
 
+E.tipo('monton', (c, o, t) => { const k = E.kf(o.k, t, 1); for (let i = 0; i < o.n; i++) { const v = cl(k - i); if (v <= 0) continue; c.save(); c.globalAlpha *= v; c.translate(Math.sin(i * 2.1) * 12, -i * 16 - (1 - v) * 60); c.rotate(Math.sin(i * 1.7) * 0.06); c.fillStyle = i === o.n - 1 ? AM : (i % 2 ? '#c9cfcc' : PAPEL); lineaObj(c, 2, '#6d7672'); c.beginPath(); c.roundRect(-76, -12, 152, 15, 4); c.fill(); c.stroke(); c.restore(); } });
+
 // ---------- bloques que se repiten ----------
 const YO = (id, k, poses, sonrisa) => k < 0 ? E.figura(id, { t0: 0, t1: N[0].T, sale: 0.25, x: YX, talla: TALLA, cara: true, poses, sonrisa }) : E.figura(id, { t0: N[k].S - 0.1, t1: fin(k), sale: 0.2, x: YX, talla: TALLA, cara: true, poses, sonrisa });
 const NOMBRE = (texto, t) => { const z = Math.min(40, Math.floor(610 / (texto.length * 0.82))); R('nom1', texto, t, w(2, 0), 140, -480, z); CH('chN', t + 0.25, 140, -480, 200, 290); E.golpe(t + 0.25, 0.05); E.destello(t + 0.25, 0.1); };
@@ -83,10 +85,10 @@ REL('re0', 0.02, w(1, 0), -20, -472, 330, 'LA EMPRESA', [[0, 0.8], [w(0, 1), 0.8
 [300, 200].forEach((x, i) => { const a = w(0, 5) + i * 0.7; const X = [[0, x], [a, x], [a + 0.7, 410, 'lin']]; G('m0' + i, 0, a + 0.75, X, 230, [[0, 'de_pie'], [a, 'andar']], { color: 'claro', sonrisa: 1, toca: ['pu0'] }); O('bm' + i, 'bombilla', 0, a + 0.75, X, -290, 54, 68, { pop: false }); pop(a); });
 BOCA('boca0', w(0, 5), w(1, 0), 290, -395, 'Me ha salido otra cosa.'); E.temblor(w(0, 11), 8, 0.3);
 NOMBRE('EFECTO MAR MUERTO', w(1, 2));
-O('la1', 'lago', w(1, 3), w(2, 0), 140, -40, 430, 160, { h: [[w(1, 3), 1], [w(1, 6), 1], [w(1, 13), 0.12, 'lin']], sal: [[w(1, 11), 0], [w(1, 15) + 0.2, 1, 'lin']], caja: [-215, -160, 430, 165] }); R('bu1', 'LOS BUENOS SE VAN', w(1, 6), w(2, 0), 140, -400, 34); R('sa1', 'QUEDA LA SAL', w(1, 13), w(2, 0), 140, -350, 28, CLARO); pop(w(1, 3), w(1, 8), w(1, 13)); E.golpe(w(1, 15), 0.04);
-ANIO('LO EXPLICARON EN ', 2008, w(2, 5));
-[-40, 140, 340].forEach((x, i) => { const b = i === 1; G('g2' + i, w(2, 2) + i * 0.1, w(3, 0), x, b ? 270 : 230, [[0, 'pensar'], [w(2, 13), b ? 'celebrar' : 'encoger']], { color: b ? 'claro' : 'gris', sonrisa: [[0, 0.2], [w(2, 13), b ? 1.4 : -0.6]] }); O('b2' + i, 'bombilla', w(2, 6) + i * 0.1, w(2, 12), x, b ? -335 : -295, 54, 68, { on: b ? 1 : 0 }); });
-[30, 140, 250].forEach((x, i) => O('of' + i, 'hoja', w(2, 13) + i * 0.3, w(3, 0), x, -370, 92, 116, { p: 1, marca: 1 })); pop(w(2, 6), w(2, 13), w(2, 13) + 0.3, w(2, 13) + 0.6); R('of2', 'OFERTAS', w(2, 14), w(3, 0), 380, -370, 28, CLARO); CH('ch2', w(2, 16), 140, -370, 90, 170);
+O('la1', 'lago', w(1, 1), w(2, 0), 140, -40, 430, 160, { h: [[w(1, 3), 1], [w(1, 6), 1], [w(1, 13), 0.12, 'lin']], sal: [[w(1, 11), 0], [w(1, 15) + 0.2, 1, 'lin']], caja: [-215, -160, 430, 165] }); R('bu1', 'LOS BUENOS SE VAN', w(1, 6), w(2, 0), 140, -400, 34); R('sa1', 'QUEDA LA SAL', w(1, 13), w(2, 0), 140, -350, 28, CLARO); pop(w(1, 3), w(1, 8), w(1, 13)); E.golpe(w(1, 15), 0.04);
+ANIO('AÑO ', 2008, w(2, 5));
+[-40, 140, 340].forEach((x, i) => { const b = i === 1; G('g2' + i, w(2, 0) + 0.3 + i * 0.2, w(3, 0), x, b ? 270 : 230, [[0, 'pensar'], [w(2, 13), b ? 'celebrar' : 'encoger']], { color: b ? 'claro' : 'gris', sonrisa: [[0, 0.2], [w(2, 13), b ? 1.4 : -0.6]] }); O('b2' + i, 'bombilla', w(2, 6) + i * 0.1, w(2, 12), x, b ? -335 : -295, 54, 68, { on: b ? 1 : 0 }); });
+[30, 140, 250].forEach((x, i) => O('of' + i, 'hoja', w(2, 13) + i * 0.3, w(3, 0), x, -370, 92, 116, { p: 1, marca: 1 })); pop(w(2, 6), w(2, 13), w(2, 13) + 0.3, w(2, 13) + 0.6); R('of2', 'OFERTAS', w(2, 14), w(3, 0), 408, -370, 28, CLARO); CH('ch2', w(2, 16), 140, -370, 90, 170);
 MONEDAS('¿PASA EN TU EMPRESA?');
 PUNTO(0, 'NADIE PREGUNTA POR QUÉ');
 YO('yo1', 0, [[0, 'pensar'], [w(4, 6), 'encoger'], [w(5, 0), 'senalar'], [w(5, 6), 'encoger']], [[0, 0], [w(4, 6), -0.6]]);

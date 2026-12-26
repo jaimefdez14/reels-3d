@@ -137,7 +137,8 @@ function figGeom(P) {
   const footOff = (h, k) => { const k1 = seg([0, 0], th, h); return seg(k1, sh, h - k); };
   const fF = footOff(P.hf, P.kf), fB = footOff(P.hb, P.kb);
   const drop = Math.max(fF[1], fB[1]);
-  const hip = [0, hipH !== null ? -hipH : -drop - (P.bob || 0)];
+  // al sentarse o levantarse, las poses de pie no tienen «sit» (llega como 0): la cadera nunca baja de lo que piden las piernas
+  const hip = [0, -Math.max(drop, hipH || 0) - (P.bob || 0)];
   return { hip, th, sh, ua, fa };
 }
 function drawFigura(c, it, t, alphaMul) {

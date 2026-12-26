@@ -63,6 +63,8 @@ E.tipo('esfera', (c, o, t) => { const p = cl(E.kf(o.p, t, 0)), r = o.r || 84; c.
 E.tipo('ojo', (c, o, t) => { const b = Math.sin(t * 1.7 + (o.fase || 0)) > 0.96 ? 0.1 : 1; c.save(); c.scale(1, b); c.fillStyle = PAPEL; c.beginPath(); c.moveTo(-44, 0); c.quadraticCurveTo(0, -46, 44, 0); c.quadraticCurveTo(0, 46, -44, 0); c.fill(); c.fillStyle = AM; c.beginPath(); c.arc(o.mira || 0, 0, 17, 0, 7); c.fill(); c.fillStyle = TINTA; c.beginPath(); c.arc(o.mira || 0, 0, 8, 0, 7); c.fill(); c.restore(); });
 E.tipo('mancha', (c, o, t) => { const k = cl((t - o.t0) / 0.2); c.fillStyle = '#f3f5f3'; c.beginPath(); c.ellipse(0, 0, 20 * k, 11 * k, 0, 0, 7); c.fill(); c.beginPath(); c.arc(11 * k, 12 * k, 6 * k, 0, 7); c.fill(); c.beginPath(); c.arc(-9 * k, 17 * k, 5 * k, 0, 7); c.fill(); });
 
+E.tipo('monton', (c, o, t) => { const k = E.kf(o.k, t, 1); for (let i = 0; i < o.n; i++) { const v = cl(k - i); if (v <= 0) continue; c.save(); c.globalAlpha *= v; c.translate(Math.sin(i * 2.1) * 12, -i * 16 - (1 - v) * 60); c.rotate(Math.sin(i * 1.7) * 0.06); c.fillStyle = i === o.n - 1 ? AM : (i % 2 ? '#c9cfcc' : PAPEL); lineaObj(c, 2, '#6d7672'); c.beginPath(); c.roundRect(-76, -12, 152, 15, 4); c.fill(); c.stroke(); c.restore(); } });
+
 // ---------- bloques que se repiten ----------
 const YO = (id, k, poses, sonrisa) => k < 0 ? E.figura(id, { t0: 0, t1: N[0].T, sale: 0.25, x: YX, talla: TALLA, cara: true, poses, sonrisa }) : E.figura(id, { t0: N[k].S - 0.1, t1: fin(k), sale: 0.2, x: YX, talla: TALLA, cara: true, poses, sonrisa });
 const NOMBRE = (texto, t) => { const z = Math.min(40, Math.floor(610 / (texto.length * 0.82))); R('nom1', texto, t, w(2, 0), 140, -480, z); CH('chN', t + 0.25, 140, -480, 200, 290); E.golpe(t + 0.25, 0.05); E.destello(t + 0.25, 0.1); };
@@ -92,10 +94,10 @@ YO('yo1', 0, [[0, 'ofrecer'], [w(5, 0), 'pensar'], [w(5, 4), 'encoger']], [[0, 0
 K('fi4', w(4, 3), fin(0), 160, -390, 48, 330, [[w(4, 3), 0], [w(4, 8), 5, 'lin'], [w(5, 4), 5], [w(5, 5) + 0.2, 1, 'inout']], { pre: 'FIRMAS: ' }); E.golpe(w(5, 5) + 0.2, 0.05);
 PUNTO(1, '¿QUIÉN LEE EL INFORME?');
 YO('yo2', 1, [[0, 'escribir'], [w(7, 0), 'encoger'], [w(7, 11), 'manos_cabeza']], [[0, 0.3], [w(7, 11), -0.6]]);
-E.obj('pi6', 'papeles', { t0: w(6, 3), t1: fin(1), sale: 0.2, x: -80, y: -20, n: 10, k: [[w(6, 3), 1], [w(6, 9) + 0.3, 10, 'lin'], [w(7, 0), 10]], caja: [-90, -170, 180, 190] }); [120, 260, 400].forEach((x, i) => G('g6' + i, w(6, 3) + i * 0.1, fin(1), x, 250, [[0, 'de_pie'], [w(6, 8), 'apartarse'], [w(7, 5), 'encoger']], { dir: i % 2 ? -1 : 1, sonrisa: 0 }));
+E.obj('pi6', 'monton', { t0: w(6, 3), t1: fin(1), sale: 0.2, x: -80, y: -20, n: 10, k: [[w(6, 3), 1], [w(6, 9) + 0.3, 10, 'lin'], [w(7, 0), 10]], caja: [-90, -170, 180, 190] }); [120, 260, 400].forEach((x, i) => G('g6' + i, w(6, 3) + i * 0.1, fin(1), x, 250, [[0, 'de_pie'], [w(6, 8), 'apartarse'], [w(7, 5), 'encoger']], { dir: i % 2 ? -1 : 1, sonrisa: 0 }));
 K('le6', w(6, 4), w(7, 9), 140, -360, 48, 380, 0, { pre: 'LECTORES: ' }); R('sm7', 'ESTA SEMANA, NO', w(7, 1), w(7, 9), 140, -300, 30, CLARO); SELLO('se7', w(7, 11), fin(1), 200, -345, 'NADIE'); pop(w(6, 3), w(6, 6), w(7, 1));
 PUNTO(2, '¿Y SIN ESA REUNIÓN?');
 YO('yo3', 2, [[0, 'pensar'], [w(9, 0), 'encoger'], [w(9, 8), 'celebrar']], [[0, 0], [w(9, 8), 1.5]]);
-O('di8', 'dia', w(8, 3), fin(2), 0, -350, 190, 140, { ancho: 190, cab: 'REUNIÓN', txt: 'LUN', on: [[0, 1], [w(9, 8), 1], [w(9, 8) + 0.1, 0]] }); [-90, 35, 160, 285, 410].forEach((x, i) => G('g8' + i, w(8, 4) + i * 0.1, fin(2), x, 215, [[0, 'encoger'], [w(9, 0), 'pensar'], [w(9, 8), 'celebrar']], { sonrisa: [[0, -0.5], [w(9, 8), 1.4]] }));
-ASPA('as9', w(9, 8), fin(2), 0, -340, 62); K('hl9', w(9, 5), fin(2), 290, -350, 40, 330, [[w(9, 6), 0], [w(9, 8) + 0.4, 5, 'lin']], { pre: 'HORAS LIBRES: ', size: 34 }); pop(w(8, 3), w(9, 5)); E.golpe(w(9, 8) + 0.1, 0.06); E.destello(w(9, 8) + 0.1, 0.12);
+O('di8', 'dia', w(8, 3), fin(2), 0, -350, 190, 140, { ancho: 190, cab: 'REUNIÓN', txt: 'LUN', on: [[0, 1], [w(9, 8), 1], [w(9, 8) + 0.1, 0]] }); [-90, 35, 160, 285, 410].forEach((x, i) => G('g8' + i, w(8, 2) + 0.2 + i * 0.1, fin(2), x, 215, [[0, 'encoger'], [w(9, 0), 'pensar'], [w(9, 8), 'celebrar']], { sonrisa: [[0, -0.5], [w(9, 8), 1.4]] }));
+ASPA('as9', w(9, 8), fin(2), 0, -340, 62); K('hl9', w(9, 5), fin(2), 290, -350, 48, 330, [[w(9, 6), 0], [w(9, 8) + 0.4, 5, 'lin']], { pre: 'LIBRES: ' }); pop(w(8, 3), w(9, 5)); E.golpe(w(9, 8) + 0.1, 0.06); E.destello(w(9, 8) + 0.1, 0.12);
 CIERRE(['Quién aprueba', 'Quién lo lee', 'Qué reunión'], 5);
