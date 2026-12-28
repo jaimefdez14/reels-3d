@@ -49,7 +49,13 @@ def eleven_api(text, antes='', despues=''):
                                           'speed': SPEED}}).encode()
     req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{ELEVEN}/with-timestamps?output_format=pcm_24000',
                                  data=body, headers={'xi-api-key': os.environ['ELEVENLABS_API_KEY'], 'Content-Type': 'application/json'})
-    d = json.load(urllib.request.urlopen(req, timeout=180))
+    import time, urllib.error
+    for k in range(6):   # 429 = demasiadas peticiones a la vez: esperar; cualquier otro error (saldo incluido), parar
+        try: d = json.load(urllib.request.urlopen(req, timeout=180)); break
+        except urllib.error.HTTPError as e:
+            cuerpo = e.read().decode()[:400]
+            if e.code != 429 or k == 5: sys.exit(f'ElevenLabs {e.code}: {cuerpo}')
+            print('  429:', cuerpo[:160]); time.sleep(4 * (k + 1))
     x = np.frombuffer(base64.b64decode(d['audio_base64']), dtype='<i2').astype(np.float32) / 32768
     al = d.get('normalized_alignment') if d.get('alignment') is None else d['alignment']
     ch, st, en = al['characters'], al['character_start_times_seconds'], al['character_end_times_seconds']
