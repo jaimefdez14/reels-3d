@@ -5,7 +5,7 @@
  "tema": "Dinero",
  "idea": "L123, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
  "datos": "Cálculo propio, 7 % anual efectivo, 100 €/mes: 25-35 años y esperar hasta los 65 = 130.209 €; 35-65 años = 116.945 €. Aportado: 12.000 € y 36.000 €. Rentabilidad supuesta, no garantizada.",
- "texto_publicacion": "Quien invierte diez años puede acabar con más dinero que quien invierte treinta. Ana invierte cien euros al mes de los 25 a los 35, y para. Luis empieza cuando ella lo deja y sigue treinta años. Tres reglas para que te pase lo que a Ana.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#ahorro #inversion #finanzaspersonales",
+ "texto_publicacion": "Quien invierte diez años puede acabar con más dinero que quien invierte treinta. Ana invierte cien euros al mes de los 25 a los 35, y para. Luis empieza cuando ella lo deja y pone lo mismo durante treinta años. Tres reglas para que te pase lo que a Ana.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#ahorro #inversion #finanzaspersonales",
  "lines": [
   {
    "show": "Quien invierte diez años / puede acabar con más dinero / *que quien invierte treinta.*",
@@ -13,7 +13,7 @@
    "bocadillo": "Ya ahorraré cuando gane más."
   },
   {
-   "show": "Ana invierte cien euros al mes / de los 25 a los 35, y para. / *Luis empieza cuando ella lo deja / y sigue treinta años.*",
+   "show": "Ana invierte cien euros al mes / de los 25 a los 35, y para. / *Luis empieza cuando ella lo deja / y pone lo mismo durante treinta años.*",
    "pause": 0.25
   },
   {
@@ -30,7 +30,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Es el interés compuesto: / *cuanto antes entra el dinero, / más veces se multiplica.*",
+   "show": "Se llama interés compuesto: / *cuanto antes entra el dinero, / más veces se multiplica.*",
    "pause": 0.25
   },
   {
@@ -43,7 +43,7 @@
    "pause": 0.25
   },
   {
-   "show": "La tercera: // *no lo toques cuando baje.*",
+   "show": "La tercera: // *si la bolsa baja, no lo toques.*",
    "pause": 0.25,
    "pausa_media": 0.45
   },

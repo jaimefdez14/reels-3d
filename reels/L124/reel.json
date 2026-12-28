@@ -5,15 +5,15 @@
  "tema": "Dinero",
  "idea": "L124, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
  "datos": "Cálculo propio: 10.000 € a 30 años, 7 % = 76.123 €; 5 % neto = 43.219 € (−43 %). SPIVA: a largo plazo la mayoría de los fondos activos no bate a su índice.",
- "texto_publicacion": "Una comisión del 2 % puede dejarte sin casi la mitad de tu dinero. 10.000 euros al 7 % son 76.000 en treinta años. Con esa comisión, 43.000. Tres cosas que mirar en tu fondo.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#inversion #fondos #ahorro",
+ "texto_publicacion": "Una comisión del 2 % en tu fondo puede llevarse casi la mitad de lo que ibas a tener. 10.000 euros que rindan un 7 % al año son 76.000 en treinta años. Con esa comisión, 43.000. Tres cosas que mirar antes de elegir un fondo.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#inversion #fondos #ahorro",
  "lines": [
   {
-   "show": "Una comisión del 2 % / *puede dejarte sin casi la mitad de tu dinero.*",
+   "show": "Una comisión del 2 % en tu fondo / *puede llevarse casi la mitad / de lo que ibas a tener.*",
    "pause": 0.45,
    "bocadillo": "Solo es un 2 %."
   },
   {
-   "show": "10.000 euros al 7 % / son 76.000 en treinta años. / *Con esa comisión, 43.000.*",
+   "show": "10.000 euros que rindan un 7 % al año / son 76.000 en treinta años. / *Con esa comisión, 43.000.*",
    "pause": 0.25
   },
   {
@@ -21,7 +21,7 @@
    "pause": 0.25
   },
   {
-   "show": "Tres cosas que mirar en tu fondo.",
+   "show": "Tres cosas que mirar antes de elegir un fondo.",
    "pause": 0.25
   },
   {
@@ -34,7 +34,7 @@
    "pause": 0.25
   },
   {
-   "show": "La segunda: // *si gana más que su índice.*",
+   "show": "La segunda: // *si gana más que la media del mercado.*",
    "pause": 0.25,
    "pausa_media": 0.45
   },
@@ -43,12 +43,12 @@
    "pause": 0.25
   },
   {
-   "show": "La tercera: // *lo que cobra, / comparado con un fondo indexado.*",
+   "show": "La tercera: // *lo que cobra un fondo indexado.*",
    "pause": 0.25,
    "pausa_media": 0.45
   },
   {
-   "show": "Muchos indexados cobran / *diez veces menos.*",
+   "show": "Se limita a copiar al mercado / *y suele cobrar diez veces menos.*",
    "pause": 0.25
   },
   {

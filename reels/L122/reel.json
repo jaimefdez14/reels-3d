@@ -5,7 +5,7 @@
  "tema": "Dinero",
  "idea": "L122, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
  "datos": "Cálculo propio: 2.000 € al año × 40 años = 80.000 €; con subidas del 2 % anual, 120.804 €.",
- "texto_publicacion": "No negociar tu primer sueldo puede costarte 80.000 euros. La cuenta es sencilla: 2.000 euros menos al año, durante cuarenta años de trabajo. Tres reglas para negociar un sueldo.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#sueldo #entrevista #dinero",
+ "texto_publicacion": "No negociar tu primer sueldo puede costarte 80.000 euros. Imagina que, negociando, sacas 2.000 euros más al año. Tres reglas para negociar un sueldo.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#sueldo #entrevista #dinero",
  "lines": [
   {
    "show": "No negociar tu primer sueldo / *puede costarte 80.000 euros.*",
@@ -13,11 +13,11 @@
    "bocadillo": "Lo que ustedes consideren."
   },
   {
-   "show": "La cuenta es sencilla: / 2.000 euros menos al año, / *durante cuarenta años de trabajo.*",
+   "show": "Imagina que, negociando, / *sacas 2.000 euros más al año.*",
    "pause": 0.25
   },
   {
-   "show": "Y es peor, porque cada subida / se calcula sobre lo que ya cobras. / *Con un 2 % al año, son más de 120.000.*",
+   "show": "En cuarenta años de trabajo, son 80.000. / Y si cada año te suben un 2 %, / *pasan de 120.000.*",
    "pause": 0.25
   },
   {

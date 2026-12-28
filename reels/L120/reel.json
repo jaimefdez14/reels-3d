@@ -5,7 +5,7 @@
  "tema": "Trabajo",
  "idea": "L120, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
  "datos": "HiPPO: highest paid person's opinion. Szatmari, Deichmann y van den Ende (Rotterdam School of Management, 2014): el rango del jefe de proyecto ayuda hasta cierto punto y luego perjudica; los de más rango fracasaban más.",
- "texto_publicacion": "En una reunión no gana la mejor idea: gana la del que más cobra. Se llama efecto hipopótamo: cuando opina el que manda, los demás se callan. Tres reglas para tu próxima reunión.\n\n#trabajo #reuniones #jefes",
+ "texto_publicacion": "En una reunión no gana la mejor idea: gana la del que más cobra. Se llama efecto hipopótamo, por unas siglas en inglés: cuando opina el que manda, los demás se callan. Tres reglas para tu próxima reunión.\n\n#trabajo #reuniones #jefes",
  "lines": [
   {
    "show": "En una reunión no gana la mejor idea: / *gana la del que más cobra.*",
@@ -13,11 +13,11 @@
    "bocadillo": "Yo lo veo de otra manera."
   },
   {
-   "show": "Se llama efecto hipopótamo: / cuando opina el que manda, / *los demás se callan.*",
+   "show": "Se llama efecto hipopótamo, / por unas siglas en inglés: / cuando opina el que manda, / *los demás se callan.*",
    "pause": 0.25
   },
   {
-   "show": "En 2014 lo estudiaron en Róterdam: / los proyectos que dirigían los de más rango / *fracasaban más.*",
+   "show": "En 2014 lo estudiaron en Róterdam: / los proyectos con un alto cargo al frente / *fracasaban más que los otros.*",
    "pause": 0.25
   },
   {
@@ -39,7 +39,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "Así se vota la idea, / *no el cargo de quien la propone.*",
+   "show": "Así se juzga la idea, / *no el cargo de quien la propone.*",
    "pause": 0.25
   },
   {

@@ -5,7 +5,7 @@
  "tema": "Dinero",
  "idea": "L125, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
  "datos": "IRPF: tipo marginal, escala de 2026 sin cambios (24 % hasta 20.200 €, 30 % hasta 35.200 €, de referencia). 1.000 € brutos más al 30 % con 6,5 % de cotización: unos 654 € netos. Excepción: ayudas y deducciones con límite de renta.",
- "texto_publicacion": "Hay gente que rechaza una subida de sueldo por miedo a cobrar menos. Es un error: al subir de tramo, el impuesto más alto solo se aplica a la parte que supera el límite. Tres cuentas antes de decir que no.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#irpf #sueldo #impuestos",
+ "texto_publicacion": "Hay gente que rechaza una subida de sueldo por miedo a cobrar menos. Es un error: el impuesto va por tramos, y el porcentaje más alto solo se aplica a lo que pasa del límite. Tres cuentas antes de decir que no.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#irpf #sueldo #impuestos",
  "lines": [
   {
    "show": "Hay gente que rechaza una subida de sueldo / *por miedo a cobrar menos.*",
@@ -13,7 +13,7 @@
    "bocadillo": "No me compensa."
   },
   {
-   "show": "Es un error: / al subir de tramo, el impuesto más alto / *solo se aplica a la parte que supera el límite.*",
+   "show": "Es un error: / el impuesto va por tramos, / y el porcentaje más alto / *solo se aplica a lo que pasa del límite.*",
    "pause": 0.25
   },
   {
@@ -30,7 +30,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "De 1.000 euros más, con un tipo del 30 %, / *te quedan más de 600.*",
+   "show": "De 1.000 euros más, / quitando impuestos y cotización, / *te quedan unos 650.*",
    "pause": 0.25
   },
   {
@@ -52,7 +52,7 @@
    "pause": 0.25
   },
   {
-   "show": "Hacienda se lleva una parte de la subida. / *Nunca la subida entera.*",
+   "show": "El impuesto se lleva una parte de la subida. / *Nunca la subida entera.*",
    "pause": 0.25
   },
   {

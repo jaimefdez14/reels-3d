@@ -30,7 +30,7 @@
    "pausa_media": 0.45
   },
   {
-   "show": "A veinte euros el décimo, / *uno a la semana son más de mil euros.*",
+   "show": "Un décimo de veinte euros cada semana / *son más de mil euros al año.*",
    "pause": 0.25
   },
   {
@@ -43,12 +43,12 @@
    "pause": 0.25
   },
   {
-   "show": "La tercera: // *qué harías con ese dinero.*",
+   "show": "La tercera: // *qué harías con lo que juegas.*",
    "pause": 0.25,
    "pausa_media": 0.45
   },
   {
-   "show": "Mil euros al año, al 7 %, / *en treinta años pasan de 90.000.*",
+   "show": "Si inviertes mil euros al año y te dan un 7 %, / *en treinta años tienes más de 90.000.*",
    "pause": 0.25
   },
   {

@@ -5,7 +5,7 @@
  "tema": "Trabajo",
  "idea": "L137, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
  "datos": "Indefensión aprendida: Seligman y Maier (1967), Failure to Escape Traumatic Shock; unos dos tercios de los perros sin control no intentaban escapar.",
- "texto_publicacion": "Un jefe que lo corrige todo acaba con un equipo que no decide nada. Se llama indefensión aprendida: si hagas lo que hagas está mal, dejas de intentarlo. Tres reglas si tienes gente a tu cargo.\n\n#jefes #liderazgo #equipo",
+ "texto_publicacion": "Un jefe que lo corrige todo acaba con un equipo que no decide nada. Se llama indefensión aprendida: cuando todo lo que haces está mal, dejas de intentarlo. Tres reglas si tienes gente a tu cargo.\n\n#jefes #liderazgo #equipo",
  "lines": [
   {
    "show": "Un jefe que lo corrige todo / *acaba con un equipo que no decide nada.*",
@@ -13,11 +13,11 @@
    "bocadillo": "Dame, que ya lo hago yo."
   },
   {
-   "show": "Se llama indefensión aprendida: / si hagas lo que hagas está mal, / *dejas de intentarlo.*",
+   "show": "Se llama indefensión aprendida: / cuando todo lo que haces está mal, / *dejas de intentarlo.*",
    "pause": 0.25
   },
   {
-   "show": "Se descubrió en 1967 con perros: / muchos de los que no habían podido evitar las descargas, / *después ni intentaban escapar.*",
+   "show": "En 1967, a unos perros les daban descargas / que no podían evitar. / *Cuando ya podían escapar, / muchos ni lo intentaban.*",
    "pause": 0.25
   },
   {
@@ -52,7 +52,7 @@
    "pause": 0.25
   },
   {
-   "show": "No es que no tengan iniciativa. / *Es que se la has quitado.*",
+   "show": "No es que llegaran sin iniciativa. / *Es que se la has quitado.*",
    "pause": 0.25
   },
   {

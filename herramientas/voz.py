@@ -29,20 +29,22 @@ if not ELEVEN and not CONTAR:
     model = kokoro_onnx.Kokoro(os.path.join(base, 'models', 'kokoro-v1.0.onnx'), os.path.join(base, 'voices', 'voices-v1.0.bin'))
 
 
-def eleven(text):
+def eleven(text, antes='', despues=''):
     """Una toma con ElevenLabs: (muestras float32 a 24 kHz, [(inicio, fin) por palabra de text.split()]). Con caché."""
     f = os.path.join(TOMAS, clave(text))
     if os.path.exists(f + '.wav'):
         x, _ = sf.read(f + '.wav', dtype='float32'); return x, [tuple(z) for z in json.load(open(f + '.json'))]
-    x, spans = eleven_api(text)
+    x, spans = eleven_api(text, antes, despues)
     sf.write(f + '.wav', x, SR, subtype='PCM_16'); json.dump(spans, open(f + '.json', 'w'))
     print('  (de pago)', len(text), 'caracteres')
     return x, spans
 
 
-def eleven_api(text):
+def eleven_api(text, antes='', despues=''):
     import base64, urllib.request
-    body = json.dumps({'text': text, 'model_id': 'eleven_multilingual_v2',
+    # el texto de alrededor no se lee ni se cobra: enlaza la entonación de una toma con la siguiente (28-12-2026)
+    ctx = {k: v for k, v in (('previous_text', antes), ('next_text', despues)) if v}
+    body = json.dumps({**ctx, 'text': text, 'model_id': 'eleven_multilingual_v2',
                        'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75, 'style': 0.0, 'use_speaker_boost': True,
                                           'speed': SPEED}}).encode()
     req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{ELEVEN}/with-timestamps?output_format=pcm_24000',
@@ -149,7 +151,7 @@ for tk in takes:
     texts = [sg[1] for sg in tk]
     spoken = re.sub(r'[«»“”]', '', ' '.join(texts))
     if ELEVEN:
-        raw, spans = eleven(spoken)
+        q = takes.index(tk); raw, spans = eleven(spoken, ' '.join(hablado(z) for z in takes[max(0, q - 2):q]), ' '.join(hablado(z) for z in takes[q + 1:q + 2]))
         idx = np.where(np.abs(raw) > 0.01)[0]; a0 = max(0, idx[0] - int(0.04 * SR)) / SR if len(idx) else 0.0
         x = level(trim(raw)); dur = len(x) / SR
         k0 = 0
