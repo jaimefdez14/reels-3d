@@ -98,6 +98,6 @@ G('je6', w(6, 3), fin(1), 410, 310, [[0, 'de_pie'], [w(6, 7), 'ofrecer'], [w(7, 
 PUNTO(2, 'NADA SE DECIDE HOY');
 YO('yo3', 2, [[0, 'encoger'], [w(9, 0), 'pensar'], [w(9, 5), 'senalar'], [w(9, 9), 'ofrecer']], 0.7);
 O('hoy8', 'dia', w(8, 3), fin(2), -20, -350, 170, 140, { ancho: 170, cab: 'DECISIÓN', txt: 'HOY', on: [[0, 1], [w(9, 3), 1], [w(9, 4), 0]], luz: [[0, 1], [w(9, 4), 1], [w(9, 5), 0.4]] }); ASPA('as8', w(8, 6), fin(2), -20, -330, 50);
-O('man9', 'dia', w(9, 4), fin(2), 285, -350, 210, 140, { ancho: 210, cab: 'DECISIÓN', txt: 'MAÑANA', tam: 40 }); E.obj('fl9', 'flecha', { t0: w(9, 2), t1: fin(2), sale: 0.2, x: 0, y: 0, de: [80, -340], hasta: [140, -340], curva: 0, p: [[w(9, 2), 0], [w(9, 4), 1, 'out']], caja: [80, -352, 80, 24] });
+O('man9', 'dia', w(9, 4), fin(2), 285, -350, 210, 140, { ancho: 210, cab: 'DECISIÓN', txt: 'MAÑANA', tam: 40 }); E.obj('fl9', 'flecha', { t0: w(9, 2), t1: fin(2), sale: 0.2, x: 0, y: 0, de: [80, -340], hasta: [132, -340], curva: 0, p: [[w(9, 2), 0], [w(9, 4), 1, 'out']], caja: [80, -352, 80, 24] });
 [-20, 125, 270, 415].forEach((x, i) => G('g9' + i, w(8, 2) + 0.2 + i * 0.12, fin(2), x, 180, [[0, 'de_pie'], [w(8, 4), 'levantar'], [w(8, 6), 'encoger'], [w(9, 1), 'pensar'], [w(9, 7) + i * 0.15, 'levantar']], { sonrisa: 0.5 })); K('du9', w(9, 9), fin(2), 130, -225, 40, 280, [[w(9, 9), 0], [w(9, 13), 4, 'lin']], { pre: 'DUDAS: ' }); pop(w(8, 3), w(8, 6), w(9, 4)); E.golpe(w(8, 6), 0.04);
 CIERRE(['Uno en contra', 'Jefe al final', 'Otro día'], 7);
