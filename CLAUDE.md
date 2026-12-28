@@ -238,6 +238,12 @@ diseños encima de otros diseños». Desde entonces, **nada se le envía sin pas
     interacción conmigo. Genera todos». Vale como OK a la voz de pago de esos 30 (con la cifra de caracteres dicha antes de
     grabar), no a publicarlos: cada publicación sigue necesitando su OK. Selección en `docs/TANDA-30-2026-12-28.md`.
     **Terminada el 28-12:** los 30 están en `listos/`, con voz y sin publicar. Para publicar, se sigue el orden de ese documento.
+32. **Dos al día, programados, del 29-12 al 12-01 (28-12-2026).** Jaime: «puedes programar 2 por día durante los próximos 15
+    días? y asegurarte de que van a salir?». Es su OK para publicar los 30 de la regla 31. Calendario en `calendario.json`
+    (08:24 y 18:24, Madrid); lo ejecuta `python3 herramientas/programado.py` desde un aviso programado a las 08:24, 09:24, 18:24 y
+    19:24 (los segundos son de repuesto). El script no repite, publica como mucho uno por vez, deja 3 h entre dos y anota el enlace
+    en la regla 22. Si Jaime quiere cambiar el orden o parar uno, se edita `calendario.json`. No publicar a mano otro de esa lista sin
+    pasar por el script.
 
 ## Pendiente de Jaime
 
