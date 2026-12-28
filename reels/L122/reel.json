@@ -1,0 +1,63 @@
+{
+ "id": "L122",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "Tu primer sueldo",
+ "tema": "Dinero",
+ "idea": "L122, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Cálculo propio: 2.000 € al año × 40 años = 80.000 €; con subidas del 2 % anual, 120.804 €.",
+ "texto_publicacion": "No negociar tu primer sueldo puede costarte 80.000 euros. La cuenta es sencilla: 2.000 euros menos al año, durante cuarenta años de trabajo. Tres reglas para negociar un sueldo.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#sueldo #entrevista #dinero",
+ "lines": [
+  {
+   "show": "No negociar tu primer sueldo / *puede costarte 80.000 euros.*",
+   "pause": 0.45,
+   "bocadillo": "Lo que ustedes consideren."
+  },
+  {
+   "show": "La cuenta es sencilla: / 2.000 euros menos al año, / *durante cuarenta años de trabajo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Y es peor, porque cada subida / se calcula sobre lo que ya cobras. / *Con un 2 % al año, son más de 120.000.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres reglas para negociar un sueldo.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *pregunta qué sueldo tienen previsto.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "A veces es más / *de lo que ibas a pedir.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *di una sola cifra, no una horquilla.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si das dos, / *te ofrecerán la más baja.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *después de decir tu cifra, no añadas nada.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "El que rellena el silencio / *casi siempre rebaja.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Son cinco minutos incómodos. / *Y cuarenta años cobrando la diferencia.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese amigo / *que tiene una entrevista esta semana.*",
+   "pause": 0.25
+  }
+ ]
+}

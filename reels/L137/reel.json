@@ -1,0 +1,63 @@
+{
+ "id": "L137",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El jefe que lo corrige todo",
+ "tema": "Trabajo",
+ "idea": "L137, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Indefensión aprendida: Seligman y Maier (1967), Failure to Escape Traumatic Shock; unos dos tercios de los perros sin control no intentaban escapar.",
+ "texto_publicacion": "Un jefe que lo corrige todo acaba con un equipo que no decide nada. Se llama indefensión aprendida: si hagas lo que hagas está mal, dejas de intentarlo. Tres reglas si tienes gente a tu cargo.\n\n#jefes #liderazgo #equipo",
+ "lines": [
+  {
+   "show": "Un jefe que lo corrige todo / *acaba con un equipo que no decide nada.*",
+   "pause": 0.45,
+   "bocadillo": "Dame, que ya lo hago yo."
+  },
+  {
+   "show": "Se llama indefensión aprendida: / si hagas lo que hagas está mal, / *dejas de intentarlo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Se descubrió en 1967 con perros: / muchos de los que no habían podido evitar las descargas, / *después ni intentaban escapar.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres reglas si tienes gente a tu cargo.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *corrige lo importante, / no cada detalle.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si les cambias hasta las comas, / *la próxima vez te entregarán el trabajo a medias.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *si te preguntan qué hacer, / pregúntales qué harían ellos.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Casi siempre / *ya lo saben.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *deja que decidan algo sin ti.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Algo pequeño. / *Y no lo cambies después.*",
+   "pause": 0.25
+  },
+  {
+   "show": "No es que no tengan iniciativa. / *Es que se la has quitado.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese jefe / *que lo revisa todo tres veces.*",
+   "pause": 0.25
+  }
+ ]
+}

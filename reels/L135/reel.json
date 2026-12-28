@@ -1,0 +1,63 @@
+{
+ "id": "L135",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El correo de las once de la noche",
+ "tema": "Trabajo",
+ "idea": "L135, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Giurge y Bohns (2021), Organizational Behavior and Human Decision Processes: ocho experimentos, 4.004 participantes; quien recibe un correo no urgente fuera de horario sobreestima la prisa; una nota aclaratoria reduce el sesgo.",
+ "texto_publicacion": "Un correo del jefe a las once de la noche parece urgente aunque no lo sea. Se llama sesgo de urgencia: el que lo recibe siente mucha más prisa que el que lo manda. Tres reglas para que nadie se desvele.\n\n#trabajo #jefes #desconexion",
+ "lines": [
+  {
+   "show": "Un correo del jefe a las once de la noche / *parece urgente aunque no lo sea.*",
+   "pause": 0.45,
+   "bocadillo": "Cuando puedas."
+  },
+  {
+   "show": "Se llama sesgo de urgencia: / el que lo recibe siente mucha más prisa / *que el que lo manda.*",
+   "pause": 0.25
+  },
+  {
+   "show": "En 2021 lo comprobaron / *con más de 4.000 personas.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres reglas para que nadie se desvele.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *si lo escribes de noche, prográmalo.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Que salga a las nueve de la mañana. / *Son dos clics.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *di para cuándo lo necesitas.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Con poner que no corre prisa, / *ya se duerme mejor.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *lo urgente, por teléfono.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si no merece una llamada, / *puede esperar a mañana.*",
+   "pause": 0.25
+  },
+  {
+   "show": "El que lo manda se va a dormir. / *El que lo lee se queda despierto.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese jefe / *que escribe a las once de la noche.*",
+   "pause": 0.25
+  }
+ ]
+}

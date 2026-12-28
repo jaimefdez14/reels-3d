@@ -1,0 +1,63 @@
+{
+ "id": "L131",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La reunión de ocho horas",
+ "tema": "Trabajo",
+ "idea": "L131, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "8 personas × 1 h × 46 semanas = 368 h = 46 jornadas. Bain (HBR, 2014): 300.000 horas al año para sostener una reunión semanal del comité ejecutivo de una gran empresa.",
+ "texto_publicacion": "Una reunión de una hora con ocho personas no dura una hora: dura ocho. Si es todas las semanas, en un año son más de 360 horas. Dos meses de trabajo de una persona. Tres preguntas antes de convocar otra.\n\n#reuniones #trabajo #productividad",
+ "lines": [
+  {
+   "show": "Una reunión de una hora con ocho personas / *no dura una hora: dura ocho.*",
+   "pause": 0.45,
+   "bocadillo": "Es solo una hora."
+  },
+  {
+   "show": "Si es todas las semanas, / en un año son más de 360 horas. / *Dos meses de trabajo de una persona.*",
+   "pause": 0.25
+  },
+  {
+   "show": "En una gran empresa echaron la cuenta / de una sola reunión semanal, / con todo lo que había que preparar: / *300.000 horas al año.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres preguntas antes de convocar otra.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *¿qué hay que decidir?*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si no hay nada que decidir, / *basta con un correo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *¿quién sobra?*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "El que solo va a escuchar / *puede leer el resumen.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *¿cabe en media hora?*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si reservas una hora, / *se gastará la hora entera.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Para gastar 200 euros hay que pedir permiso. / *Para convocar a ocho personas, no.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese jefe / *que todo lo arregla con una reunión.*",
+   "pause": 0.25
+  }
+ ]
+}

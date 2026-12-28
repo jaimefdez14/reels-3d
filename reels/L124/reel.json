@@ -1,0 +1,63 @@
+{
+ "id": "L124",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La comisión del 2 %",
+ "tema": "Dinero",
+ "idea": "L124, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Cálculo propio: 10.000 € a 30 años, 7 % = 76.123 €; 5 % neto = 43.219 € (−43 %). SPIVA: a largo plazo la mayoría de los fondos activos no bate a su índice.",
+ "texto_publicacion": "Una comisión del 2 % puede dejarte sin casi la mitad de tu dinero. 10.000 euros al 7 % son 76.000 en treinta años. Con esa comisión, 43.000. Tres cosas que mirar en tu fondo.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#inversion #fondos #ahorro",
+ "lines": [
+  {
+   "show": "Una comisión del 2 % / *puede dejarte sin casi la mitad de tu dinero.*",
+   "pause": 0.45,
+   "bocadillo": "Solo es un 2 %."
+  },
+  {
+   "show": "10.000 euros al 7 % / son 76.000 en treinta años. / *Con esa comisión, 43.000.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Porque no te la cobran sobre lo que ganas: / te la cobran sobre el total de lo que tienes, / *todos los años.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres cosas que mirar en tu fondo.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *los gastos corrientes.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Son lo que te cobran en total cada año. / *Vienen en la ficha del fondo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *si gana más que su índice.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "A largo plazo, / *la mayoría de los fondos no lo consigue.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *lo que cobra, / comparado con un fondo indexado.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Muchos indexados cobran / *diez veces menos.*",
+   "pause": 0.25
+  },
+  {
+   "show": "En el banco te cuentan lo que puedes ganar. / *Pregunta lo que te van a cobrar.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese familiar / *que tiene un fondo en el banco de siempre.*",
+   "pause": 0.25
+  }
+ ]
+}

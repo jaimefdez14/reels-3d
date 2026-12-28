@@ -1,0 +1,63 @@
+{
+ "id": "L119",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El trabajador tóxico",
+ "tema": "Trabajo",
+ "idea": "L119, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Housman y Minor (2015), HBS WP 16-057, más de 50.000 empleados de 11 empresas: evitar a un trabajador tóxico, 12.489 $; un trabajador del 1 % mejor, 5.303 $.",
+ "texto_publicacion": "Librarse del peor compañero compensa más que fichar al mejor. Se llama trabajador tóxico: rinde mucho, pero quema a los que tiene al lado. Tres señales para reconocerlo.\n\n#trabajo #equipo #jefes",
+ "lines": [
+  {
+   "show": "Librarse del peor compañero / *compensa más que fichar al mejor.*",
+   "pause": 0.45,
+   "bocadillo": "Si es que vende mucho."
+  },
+  {
+   "show": "Se llama trabajador tóxico: / rinde mucho, / *pero quema a los que tiene al lado.*",
+   "pause": 0.25
+  },
+  {
+   "show": "En 2015 lo midieron en Harvard con 50.000 empleados: / evitar a uno tóxico / *valía el doble que contratar a una estrella.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres señales para reconocerlo.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *habla mal del que no está.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Hoy te lo cuenta a ti. / *Mañana habla de ti.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *los aciertos son suyos / y los fallos, de otro.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Nunca le oirás / *reconocer un error.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *la gente pide cambiarse de equipo.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si se van tres del mismo sitio, / *el problema es el que se queda.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Por mucho que venda, / *no compensa perder a todos los demás.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que lo sufre cada día contigo.*",
+   "pause": 0.25
+  }
+ ]
+}

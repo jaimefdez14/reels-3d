@@ -1,0 +1,63 @@
+{
+ "id": "L121",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El castigo a la lealtad",
+ "tema": "Trabajo",
+ "idea": "L121, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Bidwell (2011), Administrative Science Quarterly, división de un banco de inversión, 2003-2009: los contratados de fuera cobran un 18 % más que los ascendidos y reciben peores evaluaciones los dos primeros años.",
+ "texto_publicacion": "El nuevo cobra más que tú y al principio lo hace peor. Lo llaman el castigo a la lealtad: al que se queda le pagan menos que al que llega. Tres pasos antes de pedir una subida.\n\n#sueldo #trabajo #empresa",
+ "lines": [
+  {
+   "show": "El nuevo cobra más que tú / *y al principio lo hace peor.*",
+   "pause": 0.45,
+   "bocadillo": "Bienvenido al equipo."
+  },
+  {
+   "show": "Lo llaman el castigo a la lealtad: / al que se queda / *le pagan menos que al que llega.*",
+   "pause": 0.25
+  },
+  {
+   "show": "En 2011 lo midieron en un banco: / a los de fuera les pagaban un 18 % más, / *y rendían peor los dos primeros años.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres pasos antes de pedir una subida.",
+   "pause": 0.25
+  },
+  {
+   "show": "El primero: // *mira cuánto ofrecen / por un puesto como el tuyo.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Las ofertas de empleo te dicen / *lo que pagarían hoy por ti.*",
+   "pause": 0.25
+  },
+  {
+   "show": "El segundo: // *calcula lo que costaría sustituirte.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Buscar a alguien, enseñarle / *y esperar a que rinda como tú.*",
+   "pause": 0.25
+  },
+  {
+   "show": "El tercero: // *haz una entrevista, / aunque no quieras irte.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Se negocia mejor / *cuando tienes otra opción.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Llevar muchos años en una empresa / *no hace que te paguen más.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que acaba de enterarse / de lo que cobra el nuevo.*",
+   "pause": 0.25
+  }
+ ]
+}

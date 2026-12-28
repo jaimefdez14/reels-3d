@@ -1,0 +1,63 @@
+{
+ "id": "L126",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "Los 60.000 euros antes del piso",
+ "tema": "Dinero",
+ "idea": "L126, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Entrada del 20 % (40.000 €) + 10 % de gastos (20.000 €). ITP general de vivienda usada: Madrid 6 %, Cataluña 10 %. 60.000 € a 500 €/mes = 120 meses.",
+ "texto_publicacion": "Para comprar un piso de 200.000 euros necesitas 60.000 ahorrados. El banco casi nunca te lo presta todo: los primeros 40.000 euros los pones tú. Tres cosas que mirar antes de buscar.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#vivienda #hipoteca #ahorro",
+ "lines": [
+  {
+   "show": "Para comprar un piso de 200.000 euros / *necesitas 60.000 ahorrados.*",
+   "pause": 0.45,
+   "bocadillo": "Con la hipoteca me llega."
+  },
+  {
+   "show": "El banco casi nunca te lo presta todo: / *los primeros 40.000 euros los pones tú.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Y unos 20.000 más / se van en impuestos, notaría y registro. / *Y ese dinero no paga ni un metro del piso.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres cosas que mirar antes de buscar.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *el impuesto de tu comunidad.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Por ese mismo piso, de segunda mano, / en Cataluña pagas 8.000 euros más / *que en Madrid.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *si te rebajan ese impuesto por edad.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Muchas comunidades cobran menos / *a los compradores jóvenes.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *cuánto te queda después de firmar.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si te quedas a cero, / *la primera avería la pagas a plazos.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Para reunir ese dinero, / ahorrando quinientos euros al mes, / *hacen falta diez años.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a esa pareja / *que ya está mirando pisos.*",
+   "pause": 0.25
+  }
+ ]
+}

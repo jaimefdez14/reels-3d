@@ -1,0 +1,63 @@
+{
+ "id": "L133",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "Los trabajos absurdos",
+ "tema": "Trabajo",
+ "idea": "L133, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "David Graeber (2013 y 2018). YouGov, agosto de 2015, 849 trabajadores británicos: el 37 % cree que su trabajo no aporta nada significativo al mundo.",
+ "texto_publicacion": "Uno de cada tres trabajadores cree que su trabajo no sirve para nada. Son los trabajos absurdos, como los llamó el antropólogo David Graeber: si desaparecieran mañana, no lo notaría nadie. Tres pruebas para saber si tu trabajo es absurdo.\n\n#trabajo #empleo #oficina",
+ "lines": [
+  {
+   "show": "Uno de cada tres trabajadores / *cree que su trabajo no sirve para nada.*",
+   "pause": 0.45,
+   "bocadillo": "Coordino sinergias."
+  },
+  {
+   "show": "Son los trabajos absurdos, / como los llamó el antropólogo David Graeber: / si desaparecieran mañana, / *no lo notaría nadie.*",
+   "pause": 0.25
+  },
+  {
+   "show": "En 2015 lo preguntaron en el Reino Unido: / el 37 % contestó / *que el suyo no aportaba nada al mundo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres pruebas para saber si tu trabajo es absurdo.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *deja de mandar el informe de siempre.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si en un mes nadie lo pide, / *no hacía falta.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *explica lo que haces en una frase.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si necesitas cinco minutos / y tres palabras en inglés, / *mala señal.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *busca a quien necesita lo que haces.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si hay alguien esperándolo, / *tu trabajo sirve.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Estar ocupado / *no es lo mismo que ser útil.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese amigo / *que no sabe explicar en qué trabaja.*",
+   "pause": 0.25
+  }
+ ]
+}

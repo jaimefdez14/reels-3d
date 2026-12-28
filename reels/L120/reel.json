@@ -1,0 +1,63 @@
+{
+ "id": "L120",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El efecto hipopótamo",
+ "tema": "Trabajo",
+ "idea": "L120, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "HiPPO: highest paid person's opinion. Szatmari, Deichmann y van den Ende (Rotterdam School of Management, 2014): el rango del jefe de proyecto ayuda hasta cierto punto y luego perjudica; los de más rango fracasaban más.",
+ "texto_publicacion": "En una reunión no gana la mejor idea: gana la del que más cobra. Se llama efecto hipopótamo: cuando opina el que manda, los demás se callan. Tres reglas para tu próxima reunión.\n\n#trabajo #reuniones #jefes",
+ "lines": [
+  {
+   "show": "En una reunión no gana la mejor idea: / *gana la del que más cobra.*",
+   "pause": 0.45,
+   "bocadillo": "Yo lo veo de otra manera."
+  },
+  {
+   "show": "Se llama efecto hipopótamo: / cuando opina el que manda, / *los demás se callan.*",
+   "pause": 0.25
+  },
+  {
+   "show": "En 2014 lo estudiaron en Róterdam: / los proyectos que dirigían los de más rango / *fracasaban más.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres reglas para tu próxima reunión.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *que el jefe hable el último.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si habla el primero, / *los demás le dan la razón.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *las ideas, por escrito y sin nombre.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Así se vota la idea, / *no el cargo de quien la propone.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *a toda opinión, pídele un dato.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "También a la del jefe. / *Sobre todo a la del jefe.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Cobrar más / *no te da la razón.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que siempre se calla su idea.*",
+   "pause": 0.25
+  }
+ ]
+}

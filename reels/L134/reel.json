@@ -1,0 +1,63 @@
+{
+ "id": "L134",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El trabajo sobre el trabajo",
+ "tema": "Trabajo",
+ "idea": "L134, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Asana, Anatomy of Work Index (2019), 10.223 trabajadores de oficina de varios países: 60 % del tiempo en «trabajo sobre el trabajo».",
+ "texto_publicacion": "Más de la mitad de tu jornada no es trabajar: es hablar del trabajo. Lo llaman el trabajo sobre el trabajo: correos, reuniones y explicar cómo vas. Tres reglas para recuperar horas.\n\n#productividad #trabajo #reuniones",
+ "lines": [
+  {
+   "show": "Más de la mitad de tu jornada / no es trabajar: / *es hablar del trabajo.*",
+   "pause": 0.45,
+   "bocadillo": "¿Cómo vas con lo mío?"
+  },
+  {
+   "show": "Lo llaman el trabajo sobre el trabajo: / correos, reuniones / *y explicar cómo vas.*",
+   "pause": 0.25
+  },
+  {
+   "show": "En 2019 preguntaron / a más de 10.000 trabajadores de oficina: / *se les iba en eso el 60 % del tiempo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres reglas para recuperar horas.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *un solo sitio donde se vea cómo va todo.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si está a la vista, / *nadie tiene que preguntar.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *el correo, dos veces al día.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Cada vez que lo abres, / *te cuesta volver a lo tuyo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *por la mañana, sin reuniones.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Dos horas seguidas / *cunden más que cuatro a ratos.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Puedes pasarte el día hablando del trabajo / *y no haber empezado el tuyo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese jefe / *que te pregunta cómo vas cada media hora.*",
+   "pause": 0.25
+  }
+ ]
+}

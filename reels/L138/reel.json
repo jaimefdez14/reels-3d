@@ -1,0 +1,63 @@
+{
+ "id": "L138",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La suma que pasa del 100 %",
+ "tema": "Trabajo",
+ "idea": "L138, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Ross y Sicoly (1979). Schroeder, Caruso y Epley (2016): equipos de ocho o más personas, la suma de contribuciones superaba el 140 % en algunos.",
+ "texto_publicacion": "Pregunta en un equipo cuánto ha hecho cada uno, y la suma pasará del 100 %. Se llama sesgo egocéntrico: ves todo lo que haces tú y casi nada de lo que hacen los demás. Tres reglas para no acabar discutiendo.\n\n#equipo #trabajo #pareja",
+ "lines": [
+  {
+   "show": "Pregunta en un equipo cuánto ha hecho cada uno, / *y la suma pasará del 100 %.*",
+   "pause": 0.45,
+   "bocadillo": "Lo he hecho casi todo yo."
+  },
+  {
+   "show": "Se llama sesgo egocéntrico: / ves todo lo que haces tú / *y casi nada de lo que hacen los demás.*",
+   "pause": 0.25
+  },
+  {
+   "show": "En algunos equipos de ocho personas o más, / *la suma pasaba del 140 %.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres reglas para no acabar discutiendo.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *apuntad entre todos quién hace cada cosa.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "De lo tuyo te acuerdas siempre. / *De lo de los demás, no.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *pregunta qué es lo que no has visto.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Detrás de lo tuyo / *suele haber horas de otra persona.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *da las gracias por algo concreto.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Se nota mucho / *quién se ha fijado.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Todos creen que hacen más que los demás. / *Y no pueden tener razón todos.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a esa persona / *que dice que en casa lo hace todo.*",
+   "pause": 0.25
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "L127",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La subida que es una bajada",
+ "tema": "Dinero",
+ "idea": "L127, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Ilusión monetaria: Irving Fisher, The Money Illusion (1928). 1,02/1,03 = −0,97 % real.",
+ "texto_publicacion": "Si te suben el sueldo un 2 % y los precios suben un 3, te lo han bajado. Se llama ilusión monetaria: miras la cifra de la nómina, no lo que puedes comprar con ella. Tres cosas que hacer antes de dar las gracias.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#sueldo #inflacion #nomina",
+ "lines": [
+  {
+   "show": "Si te suben el sueldo un 2 % / y los precios suben un 3, / *te lo han bajado.*",
+   "pause": 0.45,
+   "bocadillo": "¡Me han subido el sueldo!"
+  },
+  {
+   "show": "Se llama ilusión monetaria: / miras la cifra de la nómina, / *no lo que puedes comprar con ella.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Lo explicó en 1928 el economista Irving Fisher. / *Y sigue pasando cada enero.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres cosas que hacer antes de dar las gracias.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *compara tu subida con el IPC.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Es lo que han subido los precios en un año. / *Se busca en un minuto.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *mira tu nómina de hace tres años.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si todo ha subido un 10 % / y tu sueldo, un 5, / *hoy ganas menos que entonces.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *pide la subida en dos partes.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Una, para no perder. / *Otra, por lo que has mejorado.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Si tu sueldo sube menos que los precios, / *no es una subida.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que acaba de celebrar su subida.*",
+   "pause": 0.25
+  }
+ ]
+}

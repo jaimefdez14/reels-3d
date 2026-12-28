@@ -1,0 +1,63 @@
+{
+ "id": "L129",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La renuncia silenciosa",
+ "tema": "Trabajo",
+ "idea": "L129, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Gallup, State of the Global Workplace 2026 (datos de 2025): 10 % de trabajadores implicados en España, 12 % en Europa.",
+ "texto_publicacion": "Hay gente que ya ha dejado su trabajo y sigue yendo cada mañana. Se llama renuncia silenciosa: haces lo justo y ni una cosa más. Tres señales de que te está pasando.\n\n#trabajo #empresa #motivacion",
+ "lines": [
+  {
+   "show": "Hay gente que ya ha dejado su trabajo / *y sigue yendo cada mañana.*",
+   "pause": 0.45,
+   "bocadillo": "A mí ya me da igual."
+  },
+  {
+   "show": "Se llama renuncia silenciosa: / haces lo justo / *y ni una cosa más.*",
+   "pause": 0.25
+  },
+  {
+   "show": "En España, según Gallup, / solo uno de cada diez trabajadores / *está implicado en lo que hace.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres señales de que te está pasando.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *te da igual cómo salga tu trabajo.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Antes lo repasabas dos veces. / *Ahora lo mandas y ya está.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *ya no protestas.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "El que se queja todavía espera algo. / *Lo malo es cuando se calla.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *el domingo por la tarde / ya estás de mal humor.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Y el lunes / *ni siquiera ha empezado.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Nadie entra así en un trabajo. / *Algo pasó por el camino.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que antes era el primero en ofrecerse.*",
+   "pause": 0.25
+  }
+ ]
+}

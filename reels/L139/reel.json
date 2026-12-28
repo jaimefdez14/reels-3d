@@ -1,0 +1,63 @@
+{
+ "id": "L139",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La cuenta de la lotería",
+ "tema": "Dinero",
+ "idea": "L139, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "El Niño: 70 % de la emisión a premios, décimo de 20 €, 100.000 números. 20 € × 52 = 1.040 €. 1.040 € al año, 7 %, 30 años: unos 98.000 €. Para publicar antes del 6 de enero.",
+ "texto_publicacion": "De cada 20 euros que se juegan a la lotería, 6 no le tocan a nadie. El sorteo del Niño solo reparte en premios una parte de lo que se juega. El resto no vuelve. Tres cuentas antes de comprar otro décimo.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#loteria #loteriadelnino #ahorro",
+ "lines": [
+  {
+   "show": "De cada 20 euros que se juegan a la lotería, / *6 no le tocan a nadie.*",
+   "pause": 0.45,
+   "bocadillo": "Este año toca."
+  },
+  {
+   "show": "El sorteo del Niño solo reparte en premios / una parte de lo que se juega. / *El resto no vuelve.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Y la probabilidad de que tu número / se lleve el primer premio / *es de una entre 100.000.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres cuentas antes de comprar otro décimo.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *cuánto juegas en un año.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "A veinte euros el décimo, / *uno a la semana son más de mil euros.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *cuánto has ganado de verdad.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Recuperar lo que te costó el décimo / *no es ganar.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *qué harías con ese dinero.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Mil euros al año, al 7 %, / *en treinta años pasan de 90.000.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Como ilusión, un décimo sale barato. / *Como plan de ahorro, carísimo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese familiar / *que compra décimos para todos.*",
+   "pause": 0.25
+  }
+ ]
+}

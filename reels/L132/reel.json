@@ -1,0 +1,63 @@
+{
+ "id": "L132",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "La estupidez funcional",
+ "tema": "Trabajo",
+ "idea": "L132, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Alvesson y Spicer (2012), A Stupidity-Based Theory of Organizations, Journal of Management Studies 49(7).",
+ "texto_publicacion": "En muchas empresas, al que hace preguntas lo miran mal. Se llama estupidez funcional: gente muy lista que deja de pensar para no tener problemas. Tres señales de que pasa en tu empresa.\n\n#trabajo #empresa #jefes",
+ "lines": [
+  {
+   "show": "En muchas empresas, / *al que hace preguntas lo miran mal.*",
+   "pause": 0.45,
+   "bocadillo": "Aquí siempre se ha hecho así."
+  },
+  {
+   "show": "Se llama estupidez funcional: / gente muy lista que deja de pensar / *para no tener problemas.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Le pusieron nombre dos profesores en 2012. / Al principio todo va más rápido, / *hasta que llega el desastre.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres señales de que pasa en tu empresa.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *algo se hace así / porque siempre se ha hecho así.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Nadie recuerda el motivo, / *y nadie lo pregunta.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *al que avisa de un problema / lo llaman negativo.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "La próxima vez / *ya no avisará.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *se usan palabras / que nadie sabe explicar.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Todos dicen que sí con la cabeza / *y cada uno entiende una cosa.*",
+   "pause": 0.25
+  },
+  {
+   "show": "A nadie debería darle miedo / *hacer una pregunta.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que siempre pregunta por qué.*",
+   "pause": 0.25
+  }
+ ]
+}

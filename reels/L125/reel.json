@@ -1,0 +1,63 @@
+{
+ "id": "L125",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El miedo a subir de tramo",
+ "tema": "Dinero",
+ "idea": "L125, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "IRPF: tipo marginal, escala de 2026 sin cambios (24 % hasta 20.200 €, 30 % hasta 35.200 €, de referencia). 1.000 € brutos más al 30 % con 6,5 % de cotización: unos 654 € netos. Excepción: ayudas y deducciones con límite de renta.",
+ "texto_publicacion": "Hay gente que rechaza una subida de sueldo por miedo a cobrar menos. Es un error: al subir de tramo, el impuesto más alto solo se aplica a la parte que supera el límite. Tres cuentas antes de decir que no.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#irpf #sueldo #impuestos",
+ "lines": [
+  {
+   "show": "Hay gente que rechaza una subida de sueldo / *por miedo a cobrar menos.*",
+   "pause": 0.45,
+   "bocadillo": "No me compensa."
+  },
+  {
+   "show": "Es un error: / al subir de tramo, el impuesto más alto / *solo se aplica a la parte que supera el límite.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Se llama tipo marginal. / Si te pasas por 1.000 euros, / pagas más por esos 1.000, / *no por todo tu sueldo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres cuentas antes de decir que no.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *cuánto te queda limpio.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "De 1.000 euros más, con un tipo del 30 %, / *te quedan más de 600.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *qué ayudas puedes perder.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Algunas becas y deducciones / tienen un límite de ingresos. / *Eso sí hay que mirarlo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *cuánto te van a retener.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si durante el año te retienen de más, / *te lo devuelven en la declaración.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Hacienda se lleva una parte de la subida. / *Nunca la subida entera.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que no hace horas extra / por no subir de tramo.*",
+   "pause": 0.25
+  }
+ ]
+}

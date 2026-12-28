@@ -1,0 +1,63 @@
+{
+ "id": "L140",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El precio tachado",
+ "tema": "Dinero",
+ "idea": "L140, 28-12-2026: Jaime «necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales» (regla 31, docs/TANDA-30-2026-12-28.md).",
+ "datos": "Art. 20 de la Ley 7/1996, redacción del RDL 24/2021, en vigor desde mayo de 2022: precio anterior = el más bajo de los 30 días previos. OCU (2022): el 99 % de las rebajas de Black Friday analizadas no eran reales. Para publicar desde el 7 de enero.",
+ "texto_publicacion": "En rebajas, el precio tachado no puede ser el que quiera la tienda. Es ley desde 2022: tiene que ser el más bajo de los treinta días anteriores. Tres reglas para que no te engañen.\n\nCifras orientativas. No es asesoramiento financiero.\n\n#rebajas #ahorro #compras",
+ "lines": [
+  {
+   "show": "En rebajas, el precio tachado / *no puede ser el que quiera la tienda.*",
+   "pause": 0.45,
+   "bocadillo": "¡Me he ahorrado 110 euros!"
+  },
+  {
+   "show": "Es ley desde 2022: / tiene que ser el más bajo / *de los treinta días anteriores.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La OCU lo comprobó en un Black Friday: / de las rebajas que analizó, / *el 99 % no eran de verdad.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tres reglas para que no te engañen.",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *haz una captura del precio de hoy.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "El día que lo rebajen, / *compara.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *mira lo que pagas, / no lo que te ahorras.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Un abrigo rebajado a 90 euros / *te cuesta 90 euros.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *si ayer no lo querías, / hoy no lo necesitas.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Con la mitad de descuento, / *sigues pagando la otra mitad.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Con lo que no compras, / *te ahorras el 100 %.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese amigo / *que vuelve de rebajas / contando lo que se ha ahorrado.*",
+   "pause": 0.25
+  }
+ ]
+}
