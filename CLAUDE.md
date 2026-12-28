@@ -237,6 +237,7 @@ diseños encima de otros diseños». Desde entonces, **nada se le envía sin pas
     necesito los próximos 30 vídeos con mayor posibilidad de que se vuelvan virales… de manera autónoma… sin ningún tipo de
     interacción conmigo. Genera todos». Vale como OK a la voz de pago de esos 30 (con la cifra de caracteres dicha antes de
     grabar), no a publicarlos: cada publicación sigue necesitando su OK. Selección en `docs/TANDA-30-2026-12-28.md`.
+    **Terminada el 28-12:** los 30 están en `listos/`, con voz y sin publicar. Para publicar, se sigue el orden de ese documento.
 
 ## Pendiente de Jaime
 
