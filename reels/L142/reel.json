@@ -1,0 +1,66 @@
+{
+ "id": "L142",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "El día, la hora y el sitio",
+ "tema": "Hábitos",
+ "idea": "Reel nuevo y a medida para la destacada «Hábitos» del perfil. Jaime, 29-12-2026: «reels nuevos y a medida para cada uno. es una aprte muy importante».",
+ "datos": "Milne, Orbell y Sheeran (2002), British Journal of Health Psychology: 248 estudiantes; hicieron ejercicio esa semana el 38 % (control), el 35 % (motivación) y el 91 % (motivación + día, hora y sitio por escrito). Porcentajes confirmados en varias fuentes secundarias, no en el artículo.",
+ "lines": [
+  {
+   "show": "Con tener ganas no basta / *para coger un hábito.*",
+   "pause": 0.45,
+   "bocadillo": "De esta semana no pasa."
+  },
+  {
+   "show": "Lo comprobaron en 2002 / con 248 estudiantes británicos / *que tenían una semana para hacer ejercicio.*",
+   "pause": 0.25
+  },
+  {
+   "show": "A unos les explicaron / lo bueno que era para la salud. / *Hizo ejercicio el 35 %.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Otros, además, apuntaron / qué día, a qué hora y en qué sitio. / *Hizo ejercicio el 91 %.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Para no depender de las ganas, / *deja apuntadas tres cosas.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *el día y la hora.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Decir por la tarde no es poner una hora. / *Decir a las siete, sí.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *el sitio.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Deja preparado lo que necesites / *y solo te quedará ir.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *qué harás si ese día se complica.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si sales tarde de trabajar, / diez minutos en casa. / *Eso también cuenta.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Quien mantiene un hábito / no tiene más ganas que tú: / *ha dejado decidido cuándo y dónde.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Guárdate este vídeo / *y deja apuntadas hoy tus tres cosas.*",
+   "pause": 0.25
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "L143",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "Vender antes de tener",
+ "tema": "Emprender",
+ "idea": "Reel nuevo y a medida para la destacada «Emprender» del perfil. Jaime, 29-12-2026: «reels nuevos y a medida para cada uno. es una aprte muy importante».",
+ "datos": "Zappos: Nick Swinmurn, 1999. Fotografiaba zapatos en tiendas y los compraba a precio de tienda al recibir el pedido. Amazon anunció la compra en 2009 por unos 850-940 millones de dólares; al cierre, unos 1.200.",
+ "lines": [
+  {
+   "show": "Vendía zapatos por internet / *y no tenía ni un par.*",
+   "pause": 0.45,
+   "bocadillo": "¿Los tienes en el 42?"
+  },
+  {
+   "show": "En 1999, Nick Swinmurn / hizo fotos a los zapatos / de las tiendas de su ciudad / *y las puso en una web.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Cuando alguien pedía un par, / iba a la tienda, lo compraba / *y lo enviaba por correo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "No ganaba dinero, porque los compraba / a precio de tienda: / *quería comprobar si la idea funcionaba.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Diez años después, Amazon compró su empresa, Zappos, / *por unos mil millones de dólares.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Tú puedes probar tu idea / de la misma manera, / *en tres pasos.*",
+   "pause": 0.25
+  },
+  {
+   "show": "El primero: // *enseña el producto antes de tenerlo.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Una foto, un precio / *y un sitio donde hacer el pedido.*",
+   "pause": 0.25
+  },
+  {
+   "show": "El segundo: // *hazlo todo a mano.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Es más lento, / *pero no te gastas los ahorros antes de tiempo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "El tercero: // *cuenta los pedidos, no las felicitaciones.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si nadie compra, cambias de idea / *y no has perdido casi nada.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Nick no montó una tienda para ver si vendía: / *primero vendió y después montó la tienda.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese amigo / *que lleva meses pensando en montar algo.*",
+   "pause": 0.25
+  }
+ ]
+}

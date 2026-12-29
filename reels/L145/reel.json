@@ -1,0 +1,66 @@
+{
+ "id": "L145",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "Veinte años de experiencia",
+ "tema": "Crecer",
+ "idea": "Reel nuevo y a medida para la destacada «Crecer» del perfil. Jaime, 29-12-2026: «reels nuevos y a medida para cada uno. es una aprte muy importante».",
+ "datos": "Choudhry, Fletcher y Soumerai (2005), Annals of Internal Medicine 142:260-273 (Harvard): en 32 de 62 evaluaciones (52 %), a más años de ejercicio, peor resultado en todo lo medido. Práctica deliberada: K. Anders Ericsson.",
+ "lines": [
+  {
+   "show": "Llevar veinte años haciendo algo / *no quiere decir que lo hagas bien.*",
+   "pause": 0.45,
+   "bocadillo": "Yo siempre lo he hecho así."
+  },
+  {
+   "show": "En 2005, en Harvard revisaron / 62 estudios sobre médicos. / *En más de la mitad, / los que más años llevaban trabajaban peor.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Cuando algo ya te sale, / lo haces sin pensar / *y dejas de mejorar.*",
+   "pause": 0.25
+  },
+  {
+   "show": "El psicólogo Anders Ericsson / estudió a los que sí mejoran: / *practican justo lo que peor se les da.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Lo llamó práctica deliberada, / *y se hace en tres pasos.*",
+   "pause": 0.25
+  },
+  {
+   "show": "El primero: // *céntrate en una sola cosa.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si te cuesta hablar en público, / *ensaya solo el primer minuto.*",
+   "pause": 0.25
+  },
+  {
+   "show": "El segundo: // *pide que te corrijan.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Alguien que sepa más que tú / *ve en un minuto lo que tú no ves.*",
+   "pause": 0.25
+  },
+  {
+   "show": "El tercero: // *póntelo cada vez más difícil.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si ya te sale siempre a la primera, / *has dejado de aprender.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Hay quien tiene veinte años de experiencia / *y hay quien ha repetido el mismo año veinte veces.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese compañero / *que siempre lo ha hecho así.*",
+   "pause": 0.25
+  }
+ ]
+}

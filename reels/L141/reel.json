@@ -1,0 +1,66 @@
+{
+ "id": "L141",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "Tu Fase Zero",
+ "tema": "Fase Zero",
+ "idea": "Reel nuevo y a medida para la destacada «Fase Zero» del perfil. Jaime, 29-12-2026: «reels nuevos y a medida para cada uno. es una aprte muy importante».",
+ "datos": "Presentación de la cuenta; sin datos externos.",
+ "lines": [
+  {
+   "show": "Llevas meses diciendo que el lunes empiezas. / *Y ya van unos cuantos lunes.*",
+   "pause": 0.45,
+   "bocadillo": "El lunes empiezo."
+  },
+  {
+   "show": "Da igual que sea coger un hábito, / montar un negocio / *o cambiar de vida.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Si todavía no has dado el primer paso, / *estás en la Fase Zero.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Por ahí ha pasado / *todo el que ha sacado algo adelante.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Para salir de la Fase Zero / *solo hacen falta tres cosas.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *elige una sola cosa.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si empiezas cinco a la vez, / *en un mes ya no te queda ninguna.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *dedícale diez minutos al día.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Diez minutos los tienes / *hasta en un día malo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *apunta los días que lo haces.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Con diez días apuntados, / *ya has salido de la Fase Zero.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Aquí publicamos un vídeo al día / sobre hábitos, negocios y cómo emprender, / *para que des ese paso.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Síguenos. / *Y esta vez no esperes al lunes.*",
+   "pause": 0.25
+  }
+ ]
+}

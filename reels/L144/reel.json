@@ -1,0 +1,70 @@
+{
+ "id": "L144",
+ "estilo": "B (listas en negro, docs/SISTEMA-LISTA.md; regla 15: satisfying)",
+ "titulo": "Lo que cuesta un descuento",
+ "tema": "Negocios",
+ "idea": "Reel nuevo y a medida para la destacada «Negocios» del perfil. Jaime, 29-12-2026: «reels nuevos y a medida para cada uno. es una aprte muy importante».",
+ "datos": "Cuenta propia: precio 100, coste 70, margen 30. Con un 10 % de descuento el margen es 20: 10 ventas × 30 = 300 = 15 ventas × 20. Subiendo a 110, el margen es 40.",
+ "lines": [
+  {
+   "show": "Por bajar el precio un 10 %, / *te puede tocar vender un 50 % más.*",
+   "pause": 0.45,
+   "bocadillo": "Venga, te hago un descuento."
+  },
+  {
+   "show": "Vendes algo a 100 euros. / Hacerlo te cuesta 70 / *y te quedan 30.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Con el descuento cobras 90, / te cuesta lo mismo / *y te quedan 20.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Antes ganabas 300 euros con diez ventas. / *Ahora necesitas quince.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Lo que te queda en cada venta se llama margen, / *y de ahí sale tu sueldo.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Antes de bajar un precio, / *haz estas tres cosas.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La primera: // *calcula tu margen.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "A lo que cobras, / *réstale todo lo que te cuesta.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La segunda: // *si bajas el precio, quita algo.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Ofrece una versión más sencilla / *por menos dinero.*",
+   "pause": 0.25
+  },
+  {
+   "show": "La tercera: // *prueba a subir el precio.*",
+   "pause": 0.25,
+   "pausa_media": 0.45
+  },
+  {
+   "show": "Si te siguen comprando igual, / *es que cobrabas poco.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Vender más / *no siempre es ganar más.*",
+   "pause": 0.25
+  },
+  {
+   "show": "Mándaselo a ese amigo / *que le hace descuento a todo el mundo.*",
+   "pause": 0.25
+  }
+ ]
+}
