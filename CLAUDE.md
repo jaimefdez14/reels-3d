@@ -244,6 +244,11 @@ diseños encima de otros diseños». Desde entonces, **nada se le envía sin pas
     19:24 (los segundos son de repuesto). El script no repite, publica como mucho uno por vez, deja 3 h entre dos y anota el enlace
     en la regla 22. Si Jaime quiere cambiar el orden o parar uno, se edita `calendario.json`. No publicar a mano otro de esa lista sin
     pasar por el script.
+33. **La biografía manda en el perfil (29-12-2026).** Jaime rechazó unas destacadas sacadas de las métricas (Jefes, Hipoteca, Sueldo):
+    «no son representativas de lo que quiero con la cuenta, revisa la bio». La bio es «Negocios, hábitos y emprendimiento. Clips diarios
+    para ayudarte en tu Fase Zero de crecimiento.»: la cuenta es para quien empieza algo. Las destacadas, los reels fijados y la
+    presentación parten de esos temas; las métricas ayudan a elegir ejemplos, no a cambiar de qué va la cuenta. La bio no se toca.
+    Propuesta pendiente de su OK: Fase Zero, Hábitos, Emprender, Negocios y Crecer.
 
 ## Pendiente de Jaime
 
